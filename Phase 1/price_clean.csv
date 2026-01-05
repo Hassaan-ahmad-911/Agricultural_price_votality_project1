@@ -1,0 +1,5880 @@
+area,item,year,price
+Albania,Rice,1993,726.7
+Albania,Rice,1994,570.7
+Albania,Rice,1995,616
+Albania,Rice,1999,413.9
+Albania,Rice,2000,438.7
+Albania,Rice,2001,419.6
+Albania,Rice,2002,442.8
+Albania,Rice,2003,524.5
+Albania,Rice,2004,640
+Albania,Rice,2005,677.3
+Albania,Rice,2006,708.4
+Albania,Rice,2007,789.1
+Albania,Rice,2008,872.8
+Albania,Rice,2009,790.5
+Albania,Rice,2010,740.2
+Albania,Rice,2011,781
+Albania,Rice,2012,745.5
+Albania,Rice,2013,780.9
+Albania,Rice,2014,799.9
+Albania,Rice,2015,684.6
+Albania,Rice,2016,709.6
+Albania,Rice,2017,755.3
+Albania,Rice,2018,850.2
+Albania,Rice,2019,852.7
+Albania,Rice,2020,841.5
+Albania,Rice,2021,825
+Albania,Rice,2022,989.4
+Albania,Rice,2023,1025.2
+Albania,Wheat,1993,194.6
+Albania,Wheat,1994,215.6
+Albania,Wheat,1995,161.8
+Albania,Wheat,1996,334.9
+Albania,Wheat,1997,235
+Albania,Wheat,1998,199.2
+Albania,Wheat,1999,203.4
+Albania,Wheat,2000,194.8
+Albania,Wheat,2001,167.3
+Albania,Wheat,2002,181.2
+Albania,Wheat,2003,209.3
+Albania,Wheat,2004,250
+Albania,Wheat,2005,233.3
+Albania,Wheat,2006,249.7
+Albania,Wheat,2007,309.6
+Albania,Wheat,2008,429.1
+Albania,Wheat,2009,273.7
+Albania,Wheat,2010,279
+Albania,Wheat,2011,406.4
+Albania,Wheat,2012,360.5
+Albania,Wheat,2013,406.9
+Albania,Wheat,2014,360.3
+Albania,Wheat,2015,301.7
+Albania,Wheat,2016,296.9
+Albania,Wheat,2017,276.9
+Albania,Wheat,2018,294
+Albania,Wheat,2019,286.8
+Albania,Wheat,2020,294.6
+Albania,Wheat,2021,342.2
+Albania,Wheat,2022,437.8
+Albania,Wheat,2023,356
+Algeria,Rice,1991,270.7
+Algeria,Rice,1992,641.1
+Algeria,Rice,2003,356.8
+Algeria,Rice,2004,439.9
+Algeria,Rice,2005,416.6
+Algeria,Rice,2006,432.4
+Algeria,Rice,2007,511.9
+Algeria,Rice,2008,629.3
+Algeria,Rice,2009,525.9
+Algeria,Rice,2010,521.2
+Algeria,Rice,2011,566.1
+Algeria,Rice,2012,561.5
+Algeria,Rice,2013,571.3
+Algeria,Rice,2014,584.1
+Algeria,Rice,2015,395.2
+Algeria,Rice,2016,337.5
+Algeria,Rice,2017,351.5
+Algeria,Rice,2018,353.3
+Algeria,Rice,2019,339
+Algeria,Rice,2020,319.7
+Algeria,Rice,2021,301.2
+Algeria,Rice,2022,281.9
+Algeria,Rice,2023,293.9
+Algeria,Wheat,1991,292.3
+Algeria,Wheat,1992,469.4
+Algeria,Wheat,1993,439.1
+Algeria,Wheat,1994,292.4
+Algeria,Wheat,1995,398.6
+Algeria,Wheat,1996,347
+Algeria,Wheat,1997,329.2
+Algeria,Wheat,1998,323.5
+Algeria,Wheat,1999,285.4
+Algeria,Wheat,2000,252.5
+Algeria,Wheat,2001,246.1
+Algeria,Wheat,2002,238.4
+Algeria,Wheat,2003,245.5
+Algeria,Wheat,2004,263.7
+Algeria,Wheat,2005,259.3
+Algeria,Wheat,2006,275.3
+Algeria,Wheat,2007,303.1
+Algeria,Wheat,2008,696.8
+Algeria,Wheat,2009,619.4
+Algeria,Wheat,2010,605
+Algeria,Wheat,2011,617
+Algeria,Wheat,2012,580.4
+Algeria,Wheat,2013,567
+Algeria,Wheat,2014,558.5
+Algeria,Wheat,2015,446.9
+Algeria,Wheat,2016,411.2
+Algeria,Wheat,2017,405.5
+Algeria,Wheat,2018,386
+Algeria,Wheat,2019,377
+Algeria,Wheat,2020,355
+Algeria,Wheat,2021,333.2
+Algeria,Wheat,2022,314.3
+Algeria,Wheat,2023,331.8
+Angola,Rice,2010,425.4
+Angola,Rice,2011,441.8
+Angola,Rice,2012,708.1
+Angola,Rice,2013,430
+Angola,Rice,2014,422.2
+Angola,Rice,2015,401.3
+Angola,Rice,2016,298.4
+Angola,Rice,2017,298.3
+Angola,Rice,2018,227.8
+Angola,Rice,2019,165.1
+Angola,Rice,2020,108.2
+Angola,Rice,2021,103.3
+Angola,Rice,2022,149.3
+Angola,Rice,2023,98
+Argentina,Rice,1991,369.7
+Argentina,Rice,1992,242.3
+Argentina,Rice,1993,203.2
+Argentina,Rice,1994,245.2
+Argentina,Rice,1995,190
+Argentina,Rice,1996,210.1
+Argentina,Rice,1997,180.1
+Argentina,Rice,1998,220.1
+Argentina,Rice,1999,127.1
+Argentina,Rice,2000,116.1
+Argentina,Rice,2001,110.1
+Argentina,Rice,2002,125
+Argentina,Rice,2003,111.2
+Argentina,Rice,2004,203
+Argentina,Rice,2005,191.5
+Argentina,Rice,2006,191.9
+Argentina,Rice,2007,190.6
+Argentina,Rice,2008,282.1
+Argentina,Rice,2009,223.7
+Argentina,Rice,2010,263.6
+Argentina,Rice,2011,239.9
+Argentina,Rice,2012,262.5
+Argentina,Rice,2013,276
+Argentina,Rice,2014,260.1
+Argentina,Rice,2015,212.6
+Argentina,Rice,2016,185.1
+Argentina,Rice,2017,180
+Argentina,Rice,2018,160.8
+Argentina,Rice,2019,94
+Argentina,Rice,2020,67.8
+Argentina,Rice,2021,48.2
+Argentina,Rice,2022,44.2
+Argentina,Rice,2023,19.3
+Argentina,Wheat,1991,88.1
+Argentina,Wheat,1992,98.9
+Argentina,Wheat,1993,134.1
+Argentina,Wheat,1994,122.1
+Argentina,Wheat,1995,177
+Argentina,Wheat,1996,203.1
+Argentina,Wheat,1997,143.1
+Argentina,Wheat,1998,112.1
+Argentina,Wheat,1999,109.1
+Argentina,Wheat,2000,108.1
+Argentina,Wheat,2001,122.1
+Argentina,Wheat,2002,129.3
+Argentina,Wheat,2003,129.6
+Argentina,Wheat,2004,107.8
+Argentina,Wheat,2005,100.9
+Argentina,Wheat,2006,111.6
+Argentina,Wheat,2007,154.3
+Argentina,Wheat,2008,192.6
+Argentina,Wheat,2009,148.8
+Argentina,Wheat,2010,160.6
+Argentina,Wheat,2011,222.4
+Argentina,Wheat,2012,213.9
+Argentina,Wheat,2013,359
+Argentina,Wheat,2014,197
+Argentina,Wheat,2015,168.2
+Argentina,Wheat,2016,206.8
+Argentina,Wheat,2017,198.7
+Argentina,Wheat,2018,212.2
+Argentina,Wheat,2019,155.7
+Argentina,Wheat,2020,128.9
+Argentina,Wheat,2021,112.5
+Argentina,Wheat,2022,96.2
+Argentina,Wheat,2023,52
+Armenia,Wheat,1997,225.3
+Armenia,Wheat,1998,205.6
+Armenia,Wheat,1999,177.5
+Armenia,Wheat,2000,163.5
+Armenia,Wheat,2001,166
+Armenia,Wheat,2002,138.6
+Armenia,Wheat,2003,184.8
+Armenia,Wheat,2004,208.4
+Armenia,Wheat,2005,179.1
+Armenia,Wheat,2006,212.3
+Armenia,Wheat,2007,302.9
+Armenia,Wheat,2008,393.9
+Armenia,Wheat,2009,262.9
+Armenia,Wheat,2010,323.6
+Armenia,Wheat,2011,372.8
+Armenia,Wheat,2012,393.7
+Armenia,Wheat,2013,395.6
+Armenia,Wheat,2014,341.8
+Armenia,Wheat,2015,246.7
+Armenia,Wheat,2016,231.1
+Armenia,Wheat,2017,235.7
+Armenia,Wheat,2018,234.7
+Armenia,Wheat,2019,261.3
+Armenia,Wheat,2020,265.6
+Armenia,Wheat,2021,297.8
+Armenia,Wheat,2022,402.9
+Armenia,Wheat,2023,310.8
+Australia,Rice,1991,137.1
+Australia,Rice,1992,119.7
+Australia,Rice,1993,116.3
+Australia,Rice,1994,176.9
+Australia,Rice,1995,157.9
+Australia,Rice,1996,183.1
+Australia,Rice,1997,183.3
+Australia,Rice,1998,161.4
+Australia,Rice,1999,171
+Australia,Rice,2000,154.8
+Australia,Rice,2001,110.2
+Australia,Rice,2002,148.9
+Australia,Rice,2003,225.7
+Australia,Rice,2004,239
+Australia,Rice,2005,226.8
+Australia,Rice,2006,205.6
+Australia,Rice,2007,282.8
+Australia,Rice,2008,348.1
+Australia,Rice,2009,441.4
+Australia,Rice,2010,419.2
+Australia,Rice,2011,247.6
+Australia,Rice,2012,279.6
+Australia,Rice,2013,251
+Australia,Rice,2014,306.5
+Australia,Rice,2015,296.7
+Australia,Rice,2016,311.5
+Australia,Rice,2017,239.9
+Australia,Rice,2018,289.1
+Australia,Rice,2019,356.6
+Australia,Rice,2020,529.4
+Australia,Rice,2021,309.7
+Australia,Rice,2022,275.9
+Australia,Rice,2023,306.4
+Australia,Wheat,1991,102.8
+Australia,Wheat,1992,146.1
+Australia,Wheat,1993,123.1
+Australia,Wheat,1994,127.2
+Australia,Wheat,1995,175.7
+Australia,Wheat,1996,203.5
+Australia,Wheat,1997,157.3
+Australia,Wheat,1998,124.4
+Australia,Wheat,1999,120.6
+Australia,Wheat,2000,113.1
+Australia,Wheat,2001,120
+Australia,Wheat,2002,142.3
+Australia,Wheat,2003,172.5
+Australia,Wheat,2004,158.9
+Australia,Wheat,2005,150.4
+Australia,Wheat,2006,152.9
+Australia,Wheat,2007,202.5
+Australia,Wheat,2008,327.1
+Australia,Wheat,2009,219.2
+Australia,Wheat,2010,200
+Australia,Wheat,2011,265.1
+Australia,Wheat,2012,235
+Australia,Wheat,2013,302.2
+Australia,Wheat,2014,284.8
+Australia,Wheat,2015,225.4
+Australia,Wheat,2016,205.9
+Australia,Wheat,2017,177
+Australia,Wheat,2018,203.2
+Australia,Wheat,2019,244.7
+Australia,Wheat,2020,235.2
+Australia,Wheat,2021,231.8
+Australia,Wheat,2022,251.6
+Australia,Wheat,2023,218.3
+Austria,Wheat,1991,297.4
+Austria,Wheat,1992,301.5
+Austria,Wheat,1993,285.8
+Austria,Wheat,1994,270.4
+Austria,Wheat,1995,154.8
+Austria,Wheat,1996,166.5
+Austria,Wheat,1997,124.9
+Austria,Wheat,1998,122.1
+Austria,Wheat,1999,116.5
+Austria,Wheat,2000,101.8
+Austria,Wheat,2001,95.8
+Austria,Wheat,2002,92.2
+Austria,Wheat,2003,121.9
+Austria,Wheat,2004,109.3
+Austria,Wheat,2005,102
+Austria,Wheat,2006,131.7
+Austria,Wheat,2007,258.7
+Austria,Wheat,2008,197.8
+Austria,Wheat,2009,126.4
+Austria,Wheat,2010,243.7
+Austria,Wheat,2011,218.3
+Austria,Wheat,2012,271.1
+Austria,Wheat,2013,196.5
+Austria,Wheat,2014,179.1
+Austria,Wheat,2015,151.9
+Austria,Wheat,2016,127.2
+Austria,Wheat,2017,163.8
+Austria,Wheat,2018,181.9
+Austria,Wheat,2019,163.4
+Austria,Wheat,2020,170.2
+Austria,Wheat,2021,268.5
+Austria,Wheat,2022,295.5
+Austria,Wheat,2023,180.6
+Azerbaijan,Rice,1994,319.7
+Azerbaijan,Rice,1995,254.4
+Azerbaijan,Rice,1996,181.3
+Azerbaijan,Rice,1997,232.1
+Azerbaijan,Rice,1998,69.8
+Azerbaijan,Rice,1999,178.4
+Azerbaijan,Rice,2000,102.8
+Azerbaijan,Rice,2001,133.1
+Azerbaijan,Rice,2002,363.1
+Azerbaijan,Rice,2003,289.2
+Azerbaijan,Rice,2004,148.6
+Azerbaijan,Rice,2005,131.2
+Azerbaijan,Rice,2006,223.9
+Azerbaijan,Rice,2007,209.8
+Azerbaijan,Rice,2008,243.4
+Azerbaijan,Rice,2009,332.2
+Azerbaijan,Rice,2010,332.6
+Azerbaijan,Rice,2011,338.1
+Azerbaijan,Rice,2012,339.8
+Azerbaijan,Rice,2013,349.2
+Azerbaijan,Rice,2014,382.5
+Azerbaijan,Rice,2015,1171.2
+Azerbaijan,Rice,2016,1042.2
+Azerbaijan,Rice,2017,1015
+Azerbaijan,Rice,2018,1017.6
+Azerbaijan,Rice,2019,1370.6
+Azerbaijan,Rice,2020,1564.7
+Azerbaijan,Rice,2021,1617.6
+Azerbaijan,Rice,2022,1676.5
+Azerbaijan,Rice,2023,1894.1
+Azerbaijan,Wheat,1994,89.5
+Azerbaijan,Wheat,1995,111.8
+Azerbaijan,Wheat,1996,146.5
+Azerbaijan,Wheat,1997,121.7
+Azerbaijan,Wheat,1998,124.1
+Azerbaijan,Wheat,1999,120.1
+Azerbaijan,Wheat,2000,112.9
+Azerbaijan,Wheat,2001,102
+Azerbaijan,Wheat,2002,92.6
+Azerbaijan,Wheat,2003,118.1
+Azerbaijan,Wheat,2004,128.2
+Azerbaijan,Wheat,2005,131.2
+Azerbaijan,Wheat,2006,145.5
+Azerbaijan,Wheat,2007,199.3
+Azerbaijan,Wheat,2008,289.7
+Azerbaijan,Wheat,2009,274.9
+Azerbaijan,Wheat,2010,286.6
+Azerbaijan,Wheat,2011,343.2
+Azerbaijan,Wheat,2012,336
+Azerbaijan,Wheat,2013,368.4
+Azerbaijan,Wheat,2014,358.3
+Azerbaijan,Wheat,2015,273.3
+Azerbaijan,Wheat,2016,173
+Azerbaijan,Wheat,2017,154.5
+Azerbaijan,Wheat,2018,152.9
+Azerbaijan,Wheat,2019,158.8
+Azerbaijan,Wheat,2020,158.8
+Azerbaijan,Wheat,2021,182.4
+Azerbaijan,Wheat,2022,270.6
+Azerbaijan,Wheat,2023,217.6
+Bangladesh,Rice,1991,173
+Bangladesh,Rice,1992,162
+Bangladesh,Rice,1993,140.5
+Bangladesh,Rice,1994,153.2
+Bangladesh,Rice,1995,175.5
+Bangladesh,Rice,1996,131.1
+Bangladesh,Rice,1997,121.7
+Bangladesh,Rice,1998,136
+Bangladesh,Rice,1999,132
+Bangladesh,Rice,2000,118.5
+Bangladesh,Rice,2001,108.1
+Bangladesh,Rice,2002,114
+Bangladesh,Rice,2003,116.8
+Bangladesh,Rice,2004,123
+Bangladesh,Rice,2005,125.5
+Bangladesh,Rice,2006,139
+Bangladesh,Rice,2007,153
+Bangladesh,Rice,2008,171.3
+Bangladesh,Rice,2009,169.8
+Bangladesh,Rice,2010,177.2
+Bangladesh,Rice,2011,204.2
+Bangladesh,Rice,2012,210.6
+Bangladesh,Rice,2013,244.4
+Bangladesh,Rice,2014,238
+Bangladesh,Rice,2015,224.6
+Bangladesh,Rice,2016,217.7
+Bangladesh,Rice,2017,257.4
+Bangladesh,Rice,2018,280.7
+Bangladesh,Rice,2019,211.8
+Bangladesh,Rice,2020,215.5
+Bangladesh,Rice,2021,288.8
+Bangladesh,Rice,2022,280.4
+Bangladesh,Rice,2023,236.8
+Bangladesh,Wheat,1991,163.4
+Bangladesh,Wheat,1992,178.2
+Bangladesh,Wheat,1993,136
+Bangladesh,Wheat,1994,161.1
+Bangladesh,Wheat,1995,186.2
+Bangladesh,Wheat,1996,177.5
+Bangladesh,Wheat,1997,167.2
+Bangladesh,Wheat,1998,171.6
+Bangladesh,Wheat,1999,173.2
+Bangladesh,Wheat,2000,154.6
+Bangladesh,Wheat,2001,146.8
+Bangladesh,Wheat,2002,145.5
+Bangladesh,Wheat,2003,215
+Bangladesh,Wheat,2004,226.8
+Bangladesh,Wheat,2005,217.6
+Bangladesh,Wheat,2006,201.4
+Bangladesh,Wheat,2007,255.7
+Bangladesh,Wheat,2008,210.8
+Bangladesh,Wheat,2009,250.1
+Bangladesh,Wheat,2010,295.2
+Bangladesh,Wheat,2011,263.4
+Bangladesh,Wheat,2012,269.1
+Bangladesh,Wheat,2013,287.8
+Bangladesh,Wheat,2014,280.1
+Bangladesh,Wheat,2015,276.6
+Bangladesh,Wheat,2016,254.7
+Bangladesh,Wheat,2017,252.9
+Bangladesh,Wheat,2018,254.5
+Bangladesh,Wheat,2019,276.5
+Bangladesh,Wheat,2020,300.2
+Bangladesh,Wheat,2021,302.1
+Bangladesh,Wheat,2022,284.7
+Bangladesh,Wheat,2023,240.4
+Belarus,Wheat,1994,54.5
+Belarus,Wheat,1995,144
+Belarus,Wheat,1996,175.1
+Belarus,Wheat,1997,191.9
+Belarus,Wheat,1998,154
+Belarus,Wheat,1999,140
+Belarus,Wheat,2000,129.1
+Belarus,Wheat,2001,97.7
+Belarus,Wheat,2002,86.3
+Belarus,Wheat,2003,87
+Belarus,Wheat,2004,104.1
+Belarus,Wheat,2005,106.8
+Belarus,Wheat,2006,113.2
+Belarus,Wheat,2007,145.2
+Belarus,Wheat,2008,208.9
+Belarus,Wheat,2009,132.9
+Belarus,Wheat,2010,136.2
+Belarus,Wheat,2011,144.4
+Belarus,Wheat,2012,161.2
+Belarus,Wheat,2013,235.3
+Belarus,Wheat,2014,204.9
+Belarus,Wheat,2015,129.6
+Belarus,Wheat,2016,126.9
+Belarus,Wheat,2017,147.3
+Belarus,Wheat,2018,158.2
+Belarus,Wheat,2019,164.8
+Belarus,Wheat,2020,148.7
+Belarus,Wheat,2021,150.3
+Belarus,Wheat,2022,176.6
+Belarus,Wheat,2023,157.2
+Belgium,Wheat,2000,101.9
+Belgium,Wheat,2001,97.2
+Belgium,Wheat,2002,93.2
+Belgium,Wheat,2003,126.4
+Belgium,Wheat,2004,136.6
+Belgium,Wheat,2005,114.4
+Belgium,Wheat,2006,152.8
+Belgium,Wheat,2007,244.9
+Belgium,Wheat,2008,250.6
+Belgium,Wheat,2009,153.5
+Belgium,Wheat,2010,206.3
+Belgium,Wheat,2011,275.7
+Belgium,Wheat,2012,286.9
+Belgium,Wheat,2013,263.8
+Belgium,Wheat,2014,218.7
+Belgium,Wheat,2015,171.3
+Belgium,Wheat,2016,147.5
+Belgium,Wheat,2017,159.7
+Belgium,Wheat,2018,196.7
+Belgium,Wheat,2019,174.6
+Belgium,Wheat,2020,199.3
+Belgium,Wheat,2021,275.5
+Belgium,Wheat,2022,337.7
+Belgium,Wheat,2023,224.1
+Belize,Rice,1995,259
+Belize,Rice,1996,273.5
+Belize,Rice,1997,273.5
+Belize,Rice,1998,267.5
+Belize,Rice,1999,264
+Belize,Rice,2000,239
+Belize,Rice,2001,237.5
+Belize,Rice,2002,242.5
+Belize,Rice,2003,242.5
+Belize,Rice,2004,254.5
+Belize,Rice,2005,260.3
+Belize,Rice,2006,266.8
+Belize,Rice,2007,273.9
+Belize,Rice,2008,281.4
+Belize,Rice,2009,289.2
+Belize,Rice,2010,297.1
+Belize,Rice,2011,347.6
+Belize,Rice,2012,360.1
+Belize,Rice,2013,320.8
+Belize,Rice,2014,275.8
+Belize,Rice,2015,290.9
+Belize,Rice,2016,316.8
+Belize,Rice,2017,345.8
+Belize,Rice,2018,375.5
+Belize,Rice,2019,404.8
+Belize,Rice,2020,440.9
+Belize,Rice,2021,440.9
+Belize,Rice,2022,551.1
+Belize,Rice,2023,551.2
+Benin,Rice,2009,842.9
+Benin,Rice,2010,656.2
+Benin,Rice,2011,758.7
+Benin,Rice,2012,752.4
+Benin,Rice,2013,758.4
+Benin,Rice,2014,762.5
+Benin,Rice,2015,605.1
+Benin,Rice,2016,606.1
+Benin,Rice,2017,627.6
+Benin,Rice,2018,691.6
+Benin,Rice,2019,639.4
+Benin,Rice,2020,656.4
+Benin,Rice,2021,695.7
+Benin,Rice,2022,650
+Benin,Rice,2023,679.7
+Bhutan,Rice,2000,400.5
+Bhutan,Rice,2001,423.9
+Bhutan,Rice,2002,411.4
+Bhutan,Rice,2003,446.5
+Bhutan,Rice,2004,565.5
+Bhutan,Rice,2005,568
+Bhutan,Rice,2006,621.8
+Bhutan,Rice,2007,732.8
+Bhutan,Rice,2008,813.7
+Bhutan,Rice,2009,888.3
+Bhutan,Rice,2010,891.1
+Bhutan,Rice,2011,1105
+Bhutan,Rice,2012,1029.2
+Bhutan,Rice,2013,699.7
+Bhutan,Rice,2014,557.1
+Bhutan,Rice,2015,545.6
+Bhutan,Rice,2016,818.5
+Bhutan,Rice,2017,1366.7
+Bhutan,Rice,2018,1411.3
+Bhutan,Rice,2019,1410.5
+Bhutan,Rice,2020,1356.3
+Bhutan,Rice,2021,1461.1
+Bhutan,Rice,2022,1496.9
+Bhutan,Rice,2023,1520.7
+Bhutan,Wheat,2000,178
+Bhutan,Wheat,2001,190.7
+Bhutan,Wheat,2002,164.6
+Bhutan,Wheat,2003,193.2
+Bhutan,Wheat,2004,178.7
+Bhutan,Wheat,2005,183.7
+Bhutan,Wheat,2006,211.9
+Bhutan,Wheat,2007,221.3
+Bhutan,Wheat,2008,294.2
+Bhutan,Wheat,2009,265.7
+Bhutan,Wheat,2010,376
+Bhutan,Wheat,2011,400.9
+Bhutan,Wheat,2012,374.3
+Bhutan,Wheat,2013,460.8
+Bhutan,Wheat,2014,540.7
+Bhutan,Wheat,2015,530
+Bhutan,Wheat,2016,565.5
+Bhutan,Wheat,2017,936.7
+Bhutan,Wheat,2018,995.7
+Bhutan,Wheat,2019,744.4
+Bhutan,Wheat,2020,800.4
+Bhutan,Wheat,2021,860.7
+Bhutan,Wheat,2022,864.8
+Bhutan,Wheat,2023,877.9
+Bolivia (Plurinational State of),Rice,1991,201.4
+Bolivia (Plurinational State of),Rice,1992,213.3
+Bolivia (Plurinational State of),Rice,1993,203.3
+Bolivia (Plurinational State of),Rice,1994,178.1
+Bolivia (Plurinational State of),Rice,1995,162.5
+Bolivia (Plurinational State of),Rice,1996,165.7
+Bolivia (Plurinational State of),Rice,1997,171.3
+Bolivia (Plurinational State of),Rice,1998,166.4
+Bolivia (Plurinational State of),Rice,1999,168.3
+Bolivia (Plurinational State of),Rice,2000,165.1
+Bolivia (Plurinational State of),Rice,2001,151.4
+Bolivia (Plurinational State of),Rice,2002,142.3
+Bolivia (Plurinational State of),Rice,2003,137.2
+Bolivia (Plurinational State of),Rice,2004,137.9
+Bolivia (Plurinational State of),Rice,2005,139.9
+Bolivia (Plurinational State of),Rice,2006,134.6
+Bolivia (Plurinational State of),Rice,2007,166.9
+Bolivia (Plurinational State of),Rice,2008,188.2
+Bolivia (Plurinational State of),Rice,2009,183.2
+Bolivia (Plurinational State of),Rice,2010,348
+Bolivia (Plurinational State of),Rice,2011,376
+Bolivia (Plurinational State of),Rice,2012,398.9
+Bolivia (Plurinational State of),Rice,2013,419.6
+Bolivia (Plurinational State of),Rice,2014,443.7
+Bolivia (Plurinational State of),Rice,2015,315.8
+Bolivia (Plurinational State of),Rice,2016,269.9
+Bolivia (Plurinational State of),Rice,2017,297.2
+Bolivia (Plurinational State of),Rice,2018,348.5
+Bolivia (Plurinational State of),Rice,2019,338.8
+Bolivia (Plurinational State of),Rice,2020,326.8
+Bolivia (Plurinational State of),Rice,2021,306.9
+Bolivia (Plurinational State of),Rice,2022,312.3
+Bolivia (Plurinational State of),Rice,2023,339.2
+Bolivia (Plurinational State of),Wheat,1991,168.1
+Bolivia (Plurinational State of),Wheat,1992,173.1
+Bolivia (Plurinational State of),Wheat,1993,173
+Bolivia (Plurinational State of),Wheat,1994,184.2
+Bolivia (Plurinational State of),Wheat,1995,187.9
+Bolivia (Plurinational State of),Wheat,1996,195.3
+Bolivia (Plurinational State of),Wheat,1997,203.5
+Bolivia (Plurinational State of),Wheat,1998,203.1
+Bolivia (Plurinational State of),Wheat,1999,202
+Bolivia (Plurinational State of),Wheat,2000,190.3
+Bolivia (Plurinational State of),Wheat,2001,180
+Bolivia (Plurinational State of),Wheat,2002,178.4
+Bolivia (Plurinational State of),Wheat,2003,170.1
+Bolivia (Plurinational State of),Wheat,2004,167.2
+Bolivia (Plurinational State of),Wheat,2005,167.8
+Bolivia (Plurinational State of),Wheat,2006,167.2
+Bolivia (Plurinational State of),Wheat,2007,173.6
+Bolivia (Plurinational State of),Wheat,2008,254.2
+Bolivia (Plurinational State of),Wheat,2009,230.6
+Bolivia (Plurinational State of),Wheat,2010,298.3
+Bolivia (Plurinational State of),Wheat,2011,302.8
+Bolivia (Plurinational State of),Wheat,2012,305.1
+Bolivia (Plurinational State of),Wheat,2013,309.2
+Bolivia (Plurinational State of),Wheat,2014,434.5
+Bolivia (Plurinational State of),Wheat,2015,310.4
+Bolivia (Plurinational State of),Wheat,2016,283.6
+Bolivia (Plurinational State of),Wheat,2017,404.6
+Bolivia (Plurinational State of),Wheat,2018,348.6
+Bolivia (Plurinational State of),Wheat,2019,373.9
+Bolivia (Plurinational State of),Wheat,2020,385.1
+Bolivia (Plurinational State of),Wheat,2021,361
+Bolivia (Plurinational State of),Wheat,2022,421
+Bolivia (Plurinational State of),Wheat,2023,421.4
+Bosnia and Herzegovina,Wheat,1996,123.2
+Bosnia and Herzegovina,Wheat,1997,125.9
+Bosnia and Herzegovina,Wheat,1998,150.6
+Bosnia and Herzegovina,Wheat,1999,144.4
+Bosnia and Herzegovina,Wheat,2000,118.7
+Bosnia and Herzegovina,Wheat,2001,121.2
+Bosnia and Herzegovina,Wheat,2002,128
+Bosnia and Herzegovina,Wheat,2003,161
+Bosnia and Herzegovina,Wheat,2004,184.1
+Bosnia and Herzegovina,Wheat,2005,157.1
+Bosnia and Herzegovina,Wheat,2006,166.8
+Bosnia and Herzegovina,Wheat,2007,206.9
+Bosnia and Herzegovina,Wheat,2008,356.6
+Bosnia and Herzegovina,Wheat,2009,193.2
+Bosnia and Herzegovina,Wheat,2010,202.5
+Bosnia and Herzegovina,Wheat,2011,277.9
+Bosnia and Herzegovina,Wheat,2012,270.7
+Bosnia and Herzegovina,Wheat,2013,220.6
+Bosnia and Herzegovina,Wheat,2014,235.4
+Bosnia and Herzegovina,Wheat,2015,193.4
+Bosnia and Herzegovina,Wheat,2016,178.7
+Bosnia and Herzegovina,Wheat,2017,179.4
+Bosnia and Herzegovina,Wheat,2018,159.7
+Bosnia and Herzegovina,Wheat,2019,170.3
+Bosnia and Herzegovina,Wheat,2020,176.4
+Bosnia and Herzegovina,Wheat,2021,230
+Bosnia and Herzegovina,Wheat,2022,340.4
+Bosnia and Herzegovina,Wheat,2023,196.3
+Brazil,Rice,1991,165.6
+Brazil,Rice,1992,130.5
+Brazil,Rice,1993,146.3
+Brazil,Rice,1994,192.6
+Brazil,Rice,1995,192.9
+Brazil,Rice,1996,205.9
+Brazil,Rice,1997,213.4
+Brazil,Rice,1998,248.2
+Brazil,Rice,1999,157.1
+Brazil,Rice,2000,136.1
+Brazil,Rice,2001,125.1
+Brazil,Rice,2002,133.5
+Brazil,Rice,2003,190.1
+Brazil,Rice,2004,216.8
+Brazil,Rice,2005,202.6
+Brazil,Rice,2006,208.8
+Brazil,Rice,2007,256.4
+Brazil,Rice,2008,356.8
+Brazil,Rice,2009,339.2
+Brazil,Rice,2010,355.3
+Brazil,Rice,2011,333.8
+Brazil,Rice,2012,316.2
+Brazil,Rice,2013,361.4
+Brazil,Rice,2014,346.4
+Brazil,Rice,2015,241.2
+Brazil,Rice,2016,257.8
+Brazil,Rice,2017,273.5
+Brazil,Rice,2018,201.5
+Brazil,Rice,2019,215.2
+Brazil,Rice,2020,203.4
+Brazil,Rice,2021,304.3
+Brazil,Rice,2022,279.1
+Brazil,Rice,2023,265
+Brazil,Wheat,1991,87.6
+Brazil,Wheat,1992,106.6
+Brazil,Wheat,1993,100.4
+Brazil,Wheat,1994,129.4
+Brazil,Wheat,1995,154.7
+Brazil,Wheat,1996,187
+Brazil,Wheat,1997,139.1
+Brazil,Wheat,1998,131.8
+Brazil,Wheat,1999,108.6
+Brazil,Wheat,2000,118.6
+Brazil,Wheat,2001,106.8
+Brazil,Wheat,2002,127.6
+Brazil,Wheat,2003,147.8
+Brazil,Wheat,2004,140.2
+Brazil,Wheat,2005,142
+Brazil,Wheat,2006,156.3
+Brazil,Wheat,2007,226.9
+Brazil,Wheat,2008,277.7
+Brazil,Wheat,2009,213.8
+Brazil,Wheat,2010,233.1
+Brazil,Wheat,2011,245.1
+Brazil,Wheat,2012,225.6
+Brazil,Wheat,2013,224.8
+Brazil,Wheat,2014,234.7
+Brazil,Wheat,2015,182.8
+Brazil,Wheat,2016,182.6
+Brazil,Wheat,2017,212.6
+Brazil,Wheat,2018,191.8
+Brazil,Wheat,2019,184.8
+Brazil,Wheat,2020,207.1
+Brazil,Wheat,2021,258.9
+Brazil,Wheat,2022,293.9
+Brazil,Wheat,2023,324
+Brunei Darussalam,Rice,1991,1736.6
+Brunei Darussalam,Rice,1992,1866.2
+Brunei Darussalam,Rice,1993,1831.9
+Brunei Darussalam,Rice,1994,1754.6
+Brunei Darussalam,Rice,1995,1947.3
+Brunei Darussalam,Rice,1996,2099.2
+Brunei Darussalam,Rice,1997,2175.4
+Brunei Darussalam,Rice,1998,1828.4
+Brunei Darussalam,Rice,1999,1876.2
+Brunei Darussalam,Rice,2000,1792.4
+Brunei Darussalam,Rice,2001,1758.1
+Brunei Darussalam,Rice,2002,1720.1
+Brunei Darussalam,Rice,2003,1722
+Brunei Darussalam,Rice,2004,1721.7
+Brunei Darussalam,Rice,2005,1634.2
+Brunei Darussalam,Rice,2006,1825.1
+Brunei Darussalam,Rice,2007,1894.7
+Brunei Darussalam,Rice,2008,1960.1
+Brunei Darussalam,Rice,2009,1844.2
+Brunei Darussalam,Rice,2010,1660.3
+Brunei Darussalam,Rice,2011,1650
+Brunei Darussalam,Rice,2012,1370.6
+Brunei Darussalam,Rice,2013,1254.6
+Brunei Darussalam,Rice,2014,1134.5
+Brunei Darussalam,Rice,2015,909.1
+Brunei Darussalam,Rice,2016,904.9
+Brunei Darussalam,Rice,2017,905.2
+Brunei Darussalam,Rice,2018,926.7
+Brunei Darussalam,Rice,2019,916.3
+Brunei Darussalam,Rice,2020,906
+Brunei Darussalam,Rice,2021,930.2
+Brunei Darussalam,Rice,2022,906.5
+Brunei Darussalam,Rice,2023,930.7
+Bulgaria,Rice,1998,340.8
+Bulgaria,Rice,1999,252.1
+Bulgaria,Rice,2000,201.6
+Bulgaria,Rice,2001,221.5
+Bulgaria,Rice,2002,171.9
+Bulgaria,Rice,2003,215.3
+Bulgaria,Rice,2004,218.4
+Bulgaria,Rice,2005,214.1
+Bulgaria,Rice,2006,233.4
+Bulgaria,Rice,2007,275
+Bulgaria,Rice,2008,396.4
+Bulgaria,Rice,2009,425.8
+Bulgaria,Rice,2010,351.3
+Bulgaria,Rice,2011,347.4
+Bulgaria,Rice,2012,324.6
+Bulgaria,Rice,2013,374.6
+Bulgaria,Rice,2014,486.4
+Bulgaria,Rice,2015,372.1
+Bulgaria,Rice,2016,341.9
+Bulgaria,Rice,2017,270.8
+Bulgaria,Rice,2018,312.1
+Bulgaria,Rice,2019,339.2
+Bulgaria,Rice,2020,396.7
+Bulgaria,Rice,2021,405.3
+Bulgaria,Rice,2022,438.1
+Bulgaria,Rice,2023,660.8
+Bulgaria,Wheat,1998,76.8
+Bulgaria,Wheat,1999,79
+Bulgaria,Wheat,2000,91.8
+Bulgaria,Wheat,2001,96.1
+Bulgaria,Wheat,2002,78
+Bulgaria,Wheat,2003,118.9
+Bulgaria,Wheat,2004,150.5
+Bulgaria,Wheat,2005,97.8
+Bulgaria,Wheat,2006,115.4
+Bulgaria,Wheat,2007,208.5
+Bulgaria,Wheat,2008,234.1
+Bulgaria,Wheat,2009,149.3
+Bulgaria,Wheat,2010,165.2
+Bulgaria,Wheat,2011,232.5
+Bulgaria,Wheat,2012,265.4
+Bulgaria,Wheat,2013,213.8
+Bulgaria,Wheat,2014,213
+Bulgaria,Wheat,2015,172.8
+Bulgaria,Wheat,2016,155.5
+Bulgaria,Wheat,2017,173.3
+Bulgaria,Wheat,2018,183.9
+Bulgaria,Wheat,2019,170.3
+Bulgaria,Wheat,2020,191
+Bulgaria,Wheat,2021,241.8
+Bulgaria,Wheat,2022,326.8
+Bulgaria,Wheat,2023,229.5
+Burkina Faso,Rice,1997,196.7
+Burkina Faso,Rice,1998,222
+Burkina Faso,Rice,1999,186.4
+Burkina Faso,Rice,2000,119.4
+Burkina Faso,Rice,2001,127.6
+Burkina Faso,Rice,2002,135.9
+Burkina Faso,Rice,2003,167.5
+Burkina Faso,Rice,2004,188
+Burkina Faso,Rice,2005,391.5
+Burkina Faso,Rice,2006,404.8
+Burkina Faso,Rice,2007,451.6
+Burkina Faso,Rice,2008,486.8
+Burkina Faso,Rice,2009,478.4
+Burkina Faso,Rice,2010,471.1
+Burkina Faso,Rice,2011,509.7
+Burkina Faso,Rice,2012,484.8
+Burkina Faso,Rice,2013,517.8
+Burkina Faso,Rice,2014,530.9
+Burkina Faso,Rice,2015,448.9
+Burkina Faso,Rice,2016,458.7
+Burkina Faso,Rice,2017,478.5
+Burkina Faso,Rice,2018,510.6
+Burkina Faso,Rice,2019,493.9
+Burkina Faso,Rice,2020,512.1
+Burkina Faso,Rice,2021,511
+Burkina Faso,Rice,2022,566.3
+Burkina Faso,Rice,2023,501.7
+Burundi,Rice,1991,220.4
+Burundi,Rice,1992,211.2
+Burundi,Rice,1993,205.9
+Burundi,Rice,1994,237.5
+Burundi,Rice,1995,272.3
+Burundi,Rice,1996,257.6
+Burundi,Rice,1997,283.8
+Burundi,Rice,1998,301.5
+Burundi,Rice,1999,239.5
+Burundi,Rice,2000,277.5
+Burundi,Rice,2001,240.9
+Burundi,Rice,2002,365.1
+Burundi,Rice,2003,430.9
+Burundi,Rice,2004,643.5
+Burundi,Rice,2005,609.2
+Burundi,Rice,2006,756.7
+Burundi,Rice,2007,258.8
+Burundi,Rice,2008,316.3
+Burundi,Rice,2009,475.5
+Burundi,Rice,2010,357.5
+Burundi,Rice,2011,372.7
+Burundi,Rice,2012,415.9
+Burundi,Rice,2013,225.1
+Burundi,Rice,2014,226.3
+Burundi,Rice,2015,311
+Burundi,Rice,2016,342.8
+Burundi,Rice,2017,396.2
+Burundi,Rice,2018,384.2
+Burundi,Rice,2019,371.1
+Burundi,Rice,2020,351.8
+Burundi,Rice,2021,346.4
+Burundi,Rice,2022,336.7
+Burundi,Rice,2023,275
+Burundi,Wheat,1991,2525.1
+Burundi,Wheat,1992,2020.9
+Burundi,Wheat,1993,1602.7
+Burundi,Wheat,1994,1578.2
+Burundi,Wheat,1995,1875.2
+Burundi,Wheat,1996,1460.6
+Burundi,Wheat,1997,1427.7
+Burundi,Wheat,1998,985.3
+Burundi,Wheat,1999,715
+Burundi,Wheat,2000,607.5
+Burundi,Wheat,2001,626.5
+Burundi,Wheat,2002,593
+Burundi,Wheat,2003,539.7
+Burundi,Wheat,2004,560.5
+Burundi,Wheat,2005,613.6
+Burundi,Wheat,2006,676.7
+Burundi,Wheat,2007,694.5
+Burundi,Wheat,2008,585.9
+Burundi,Wheat,2009,591.7
+Burundi,Wheat,2010,629.2
+Burundi,Wheat,2011,652.7
+Burundi,Wheat,2012,573.3
+Burundi,Wheat,2013,533.7
+Burundi,Wheat,2014,768.7
+Burundi,Wheat,2015,716
+Burundi,Wheat,2016,723.2
+Burundi,Wheat,2017,745.8
+Burundi,Wheat,2018,680.8
+Burundi,Wheat,2019,672.7
+Burundi,Wheat,2020,660.2
+Burundi,Wheat,2021,650.3
+Burundi,Wheat,2022,640.8
+Burundi,Wheat,2023,494.5
+Cambodia,Rice,1991,113.4
+Cambodia,Rice,1992,86.8
+Cambodia,Rice,1993,130.2
+Cambodia,Rice,1994,149.3
+Cambodia,Rice,1995,212.2
+Cambodia,Rice,1996,179.1
+Cambodia,Rice,1997,173.1
+Cambodia,Rice,1998,157.6
+Cambodia,Rice,1999,110.3
+Cambodia,Rice,2000,96.3
+Cambodia,Rice,2001,105.2
+Cambodia,Rice,2002,120.1
+Cambodia,Rice,2003,105.2
+Cambodia,Rice,2004,133.5
+Cambodia,Rice,2005,146.9
+Cambodia,Rice,2006,136.5
+Cambodia,Rice,2007,177.5
+Cambodia,Rice,2008,247.9
+Cambodia,Rice,2009,214.8
+Cambodia,Rice,2010,244.2
+Cambodia,Rice,2011,268.3
+Cambodia,Rice,2012,268.3
+Cambodia,Rice,2013,275.4
+Cambodia,Rice,2014,285.2
+Cambodia,Rice,2015,241.2
+Cambodia,Rice,2016,235.7
+Cambodia,Rice,2017,245.7
+Cambodia,Rice,2018,244.9
+Cambodia,Rice,2019,251.5
+Cambodia,Rice,2020,284.9
+Cambodia,Rice,2021,297.5
+Cambodia,Rice,2022,305.8
+Cambodia,Rice,2023,317.7
+Cameroon,Rice,1991,177.2
+Cameroon,Rice,1992,204
+Cameroon,Rice,1993,190.7
+Cameroon,Rice,1994,102.7
+Cameroon,Rice,1995,136.2
+Cameroon,Rice,1996,185.7
+Cameroon,Rice,1997,167.9
+Cameroon,Rice,1998,166.1
+Cameroon,Rice,1999,172.2
+Cameroon,Rice,2000,179.9
+Cameroon,Rice,2001,204.9
+Cameroon,Rice,2002,215.5
+Cameroon,Rice,2003,307.4
+Cameroon,Rice,2004,356.3
+Cameroon,Rice,2005,367.3
+Cameroon,Rice,2006,395.7
+Cameroon,Rice,2007,469.3
+Cameroon,Rice,2008,567.6
+Cameroon,Rice,2009,263.5
+Cameroon,Rice,2010,246.9
+Cameroon,Rice,2011,357.4
+Cameroon,Rice,2012,404.6
+Cameroon,Rice,2013,439.9
+Cameroon,Rice,2014,457.6
+Cameroon,Rice,2015,333.7
+Cameroon,Rice,2016,337.3
+Cameroon,Rice,2017,349.6
+Cameroon,Rice,2018,390.1
+Cameroon,Rice,2019,334.2
+Cameroon,Rice,2020,340.3
+Cameroon,Rice,2021,358.5
+Cameroon,Rice,2022,315.9
+Cameroon,Rice,2023,323.9
+Cameroon,Wheat,2004,118.4
+Cameroon,Wheat,2005,121.9
+Cameroon,Wheat,2006,131.3
+Cameroon,Wheat,2007,167.9
+Cameroon,Wheat,2008,199.6
+Cameroon,Wheat,2009,184.9
+Cameroon,Wheat,2010,168.1
+Cameroon,Wheat,2011,184.9
+Cameroon,Wheat,2012,166.5
+Cameroon,Wheat,2013,181
+Cameroon,Wheat,2014,188.3
+Cameroon,Wheat,2015,137.3
+Cameroon,Wheat,2016,138.8
+Cameroon,Wheat,2017,143.8
+Cameroon,Wheat,2018,160.5
+Cameroon,Wheat,2019,150.6
+Cameroon,Wheat,2020,159.9
+Cameroon,Wheat,2021,160.8
+Cameroon,Wheat,2022,131.1
+Cameroon,Wheat,2023,141.9
+Canada,Wheat,1991,86.4
+Canada,Wheat,1992,67.8
+Canada,Wheat,1993,62
+Canada,Wheat,1994,66.6
+Canada,Wheat,1995,98.4
+Canada,Wheat,1996,120.3
+Canada,Wheat,1997,98.2
+Canada,Wheat,1998,101.8
+Canada,Wheat,1999,95.6
+Canada,Wheat,2000,91.6
+Canada,Wheat,2001,100.7
+Canada,Wheat,2002,114.1
+Canada,Wheat,2003,122.1
+Canada,Wheat,2004,117.6
+Canada,Wheat,2005,98.2
+Canada,Wheat,2006,107.5
+Canada,Wheat,2007,178.7
+Canada,Wheat,2008,273.9
+Canada,Wheat,2009,191.4
+Canada,Wheat,2010,177.1
+Canada,Wheat,2011,237
+Canada,Wheat,2012,253.9
+Canada,Wheat,2013,252.9
+Canada,Wheat,2014,192.3
+Canada,Wheat,2015,181.4
+Canada,Wheat,2016,174.4
+Canada,Wheat,2017,180.7
+Canada,Wheat,2018,189.7
+Canada,Wheat,2019,180.1
+Canada,Wheat,2020,181.9
+Canada,Wheat,2021,256.9
+Canada,Wheat,2022,341.5
+Canada,Wheat,2023,292.2
+Central African Republic,Rice,2012,1167.4
+Central African Republic,Rice,2013,1283.3
+Central African Republic,Rice,2014,1421.1
+Central African Republic,Rice,2015,1051.7
+Central African Republic,Rice,2016,1113.8
+Central African Republic,Rice,2017,1197.8
+Central African Republic,Rice,2018,1317.6
+Central African Republic,Rice,2019,1199.5
+Central African Republic,Rice,2020,1165.4
+Central African Republic,Rice,2021,1205.1
+Central African Republic,Rice,2022,1090.7
+Central African Republic,Rice,2023,1102.8
+Chad,Rice,2007,659.7
+Chad,Rice,2008,944.8
+Chad,Rice,2009,853.2
+Chad,Rice,2010,721.6
+Chad,Rice,2011,751.2
+Chad,Rice,2012,774.8
+Chad,Rice,2013,883.8
+Chad,Rice,2014,966.3
+Chad,Rice,2015,573.7
+Chad,Rice,2016,980.4
+Chad,Rice,2017,955.8
+Chad,Rice,2018,1004.6
+Chad,Rice,2019,878.8
+Chad,Rice,2020,1008.4
+Chad,Rice,2021,980.4
+Chad,Rice,2022,957.2
+Chad,Rice,2023,562.2
+Chad,Wheat,2007,326.9
+Chad,Wheat,2008,471.1
+Chad,Wheat,2009,474.3
+Chad,Wheat,2010,405.8
+Chad,Wheat,2011,413.4
+Chad,Wheat,2012,461.3
+Chad,Wheat,2013,478.9
+Chad,Wheat,2014,1028.3
+Chad,Wheat,2015,610.6
+Chad,Wheat,2016,595.7
+Chad,Wheat,2017,489.1
+Chad,Wheat,2018,637.3
+Chad,Wheat,2019,663.6
+Chad,Wheat,2020,588.4
+Chad,Wheat,2021,633.6
+Chad,Wheat,2022,794.2
+Chad,Wheat,2023,1403
+Chile,Rice,1991,228.6
+Chile,Rice,1992,168.6
+Chile,Rice,1993,156.1
+Chile,Rice,1994,207.1
+Chile,Rice,1995,210.6
+Chile,Rice,1996,200.1
+Chile,Rice,1997,210.7
+Chile,Rice,1998,195.1
+Chile,Rice,1999,197
+Chile,Rice,2000,160.5
+Chile,Rice,2001,133.9
+Chile,Rice,2002,122.3
+Chile,Rice,2003,132.3
+Chile,Rice,2004,148.5
+Chile,Rice,2005,188.5
+Chile,Rice,2006,161.7
+Chile,Rice,2007,184
+Chile,Rice,2008,319.7
+Chile,Rice,2009,245.1
+Chile,Rice,2010,246.8
+Chile,Rice,2011,168.3
+Chile,Rice,2012,36.5
+Chile,Rice,2013,55.5
+Chile,Rice,2014,19.7
+Chile,Rice,2015,308.2
+Chile,Rice,2016,273.6
+Chile,Rice,2017,300.4
+Chile,Rice,2018,270.4
+Chile,Rice,2019,251.2
+Chile,Rice,2020,293.7
+Chile,Rice,2021,303
+Chile,Rice,2022,337.2
+Chile,Rice,2023,383.7
+Chile,Wheat,1991,183
+Chile,Wheat,1992,189.8
+Chile,Wheat,1993,183.1
+Chile,Wheat,1994,196.4
+Chile,Wheat,1995,215.7
+Chile,Wheat,1996,246.2
+Chile,Wheat,1997,204.8
+Chile,Wheat,1998,200.6
+Chile,Wheat,1999,195.4
+Chile,Wheat,2000,181.8
+Chile,Wheat,2001,159.1
+Chile,Wheat,2002,160.9
+Chile,Wheat,2003,178.3
+Chile,Wheat,2004,180.4
+Chile,Wheat,2005,180.5
+Chile,Wheat,2006,216.3
+Chile,Wheat,2007,282.1
+Chile,Wheat,2008,434.5
+Chile,Wheat,2009,256.3
+Chile,Wheat,2010,264.8
+Chile,Wheat,2011,326.6
+Chile,Wheat,2012,167.6
+Chile,Wheat,2013,144.2
+Chile,Wheat,2014,139.3
+Chile,Wheat,2015,261.2
+Chile,Wheat,2016,205.9
+Chile,Wheat,2017,216.2
+Chile,Wheat,2018,244.6
+Chile,Wheat,2019,243.7
+Chile,Wheat,2020,247.2
+Chile,Wheat,2021,306.2
+Chile,Wheat,2022,353.8
+Chile,Wheat,2023,339.4
+"China, mainland",Rice,1991,123.2
+"China, mainland",Rice,1992,120
+"China, mainland",Rice,1993,149.4
+"China, mainland",Rice,1994,147.6
+"China, mainland",Rice,1995,184
+"China, mainland",Rice,1996,384.9
+"China, mainland",Rice,1997,265.4
+"China, mainland",Rice,1998,277.8
+"China, mainland",Rice,1999,235.6
+"China, mainland",Rice,2000,205.4
+"China, mainland",Rice,2001,151.7
+"China, mainland",Rice,2002,140.9
+"China, mainland",Rice,2003,207.8
+"China, mainland",Rice,2004,314.1
+"China, mainland",Rice,2005,321
+"China, mainland",Rice,2006,331.1
+"China, mainland",Rice,2007,226.9
+"China, mainland",Rice,2008,278
+"China, mainland",Rice,2009,284
+"China, mainland",Rice,2010,296.6
+"China, mainland",Rice,2011,403.8
+"China, mainland",Rice,2012,456.2
+"China, mainland",Rice,2013,492.3
+"China, mainland",Rice,2014,457.9
+"China, mainland",Rice,2015,497
+"China, mainland",Rice,2016,559.9
+"China, mainland",Rice,2017,466
+"China, mainland",Rice,2018,474.8
+"China, mainland",Rice,2019,406.1
+"China, mainland",Rice,2020,413.6
+"China, mainland",Rice,2021,422
+"China, mainland",Rice,2022,413.1
+"China, mainland",Rice,2023,401.8
+"China, mainland",Wheat,1991,115.3
+"China, mainland",Wheat,1992,122.8
+"China, mainland",Wheat,1993,123.9
+"China, mainland",Wheat,1994,126
+"China, mainland",Wheat,1995,173
+"China, mainland",Wheat,1996,189.8
+"China, mainland",Wheat,1997,169.5
+"China, mainland",Wheat,1998,148.4
+"China, mainland",Wheat,1999,142
+"China, mainland",Wheat,2000,118.3
+"China, mainland",Wheat,2001,126.9
+"China, mainland",Wheat,2002,127.6
+"China, mainland",Wheat,2003,135.2
+"China, mainland",Wheat,2004,182.8
+"China, mainland",Wheat,2005,171.2
+"China, mainland",Wheat,2006,177.2
+"China, mainland",Wheat,2007,207
+"China, mainland",Wheat,2008,238.4
+"China, mainland",Wheat,2009,270.8
+"China, mainland",Wheat,2010,279.5
+"China, mainland",Wheat,2011,321.4
+"China, mainland",Wheat,2012,323.2
+"China, mainland",Wheat,2013,355.1
+"China, mainland",Wheat,2014,377
+"China, mainland",Wheat,2015,384.9
+"China, mainland",Wheat,2016,385.1
+"China, mainland",Wheat,2017,333.3
+"China, mainland",Wheat,2018,340.8
+"China, mainland",Wheat,2019,399.9
+"China, mainland",Wheat,2020,365.5
+"China, mainland",Wheat,2021,402.1
+"China, mainland",Wheat,2022,419.5
+"China, mainland",Wheat,2023,406.5
+Colombia,Rice,1991,173.2
+Colombia,Rice,1992,170.4
+Colombia,Rice,1993,161.2
+Colombia,Rice,1994,237.2
+Colombia,Rice,1995,243.4
+Colombia,Rice,1996,275.7
+Colombia,Rice,1997,311.9
+Colombia,Rice,1998,295.9
+Colombia,Rice,1999,233.7
+Colombia,Rice,2000,198.1
+Colombia,Rice,2001,216.8
+Colombia,Rice,2002,198.5
+Colombia,Rice,2003,199.6
+Colombia,Rice,2004,219.3
+Colombia,Rice,2005,243.8
+Colombia,Rice,2006,263.7
+Colombia,Rice,2007,308.6
+Colombia,Rice,2008,418.1
+Colombia,Rice,2009,377.8
+Colombia,Rice,2010,438.4
+Colombia,Rice,2011,504.7
+Colombia,Rice,2012,536.1
+Colombia,Rice,2013,482.6
+Colombia,Rice,2014,456.1
+Colombia,Rice,2015,439.7
+Colombia,Rice,2016,381.8
+Colombia,Rice,2017,586.9
+Colombia,Rice,2018,732.8
+Colombia,Rice,2019,754.6
+Colombia,Rice,2020,839.5
+Colombia,Rice,2021,287.7
+Colombia,Rice,2022,422
+Colombia,Rice,2023,413.4
+Colombia,Wheat,1991,260.1
+Colombia,Wheat,1992,217
+Colombia,Wheat,1993,207.4
+Colombia,Wheat,1994,240
+Colombia,Wheat,1995,240
+Colombia,Wheat,1996,234.4
+Colombia,Wheat,1997,242.4
+Colombia,Wheat,1998,222.3
+Colombia,Wheat,1999,206.7
+Colombia,Wheat,2000,200.1
+Colombia,Wheat,2001,199.3
+Colombia,Wheat,2002,191.5
+Colombia,Wheat,2003,195.1
+Colombia,Wheat,2004,215.9
+Colombia,Wheat,2005,234.1
+Colombia,Wheat,2006,239.1
+Colombia,Wheat,2007,279
+Colombia,Wheat,2008,387.9
+Colombia,Wheat,2009,378.3
+Colombia,Wheat,2010,446.1
+Colombia,Wheat,2011,486.1
+Colombia,Wheat,2012,495.4
+Colombia,Wheat,2013,432.7
+Colombia,Wheat,2014,362.1
+Colombia,Wheat,2015,281.5
+Colombia,Wheat,2016,272.3
+Colombia,Wheat,2017,282.9
+Colombia,Wheat,2019,550.6
+Colombia,Wheat,2020,517.4
+Colombia,Wheat,2021,587
+Colombia,Wheat,2022,772.3
+Colombia,Wheat,2023,857.6
+Congo,Rice,1991,265.9
+Congo,Rice,1992,283.3
+Congo,Rice,1993,264.9
+Congo,Rice,1994,135.1
+Congo,Rice,1995,150.3
+Congo,Rice,1996,146.6
+Congo,Rice,1997,128.5
+Congo,Rice,1998,218.7
+Congo,Rice,1999,211.6
+Congo,Rice,2000,178.4
+Congo,Rice,2001,144.6
+Congo,Rice,2002,158.2
+Congo,Rice,2003,189.3
+Congo,Rice,2004,384.6
+Congo,Rice,2005,561.8
+Congo,Rice,2006,744.9
+Congo,Rice,2007,1007.1
+Congo,Rice,2008,1285.9
+Congo,Rice,2009,1416.8
+Congo,Rice,2010,1130.4
+Congo,Rice,2011,1315
+Congo,Rice,2012,1221.8
+Congo,Rice,2013,1319.1
+Congo,Rice,2014,1360.5
+Congo,Rice,2015,976.5
+Congo,Rice,2016,1021.2
+Congo,Rice,2017,860.8
+Congo,Rice,2018,1318.3
+Congo,Rice,2019,1212.2
+Congo,Rice,2020,1434.7
+Congo,Rice,2021,1491.7
+Congo,Rice,2022,1366.7
+Congo,Rice,2023,1384.1
+Costa Rica,Rice,1991,260.2
+Costa Rica,Rice,1992,263.3
+Costa Rica,Rice,1993,266.3
+Costa Rica,Rice,1994,259.2
+Costa Rica,Rice,1995,260.9
+Costa Rica,Rice,1996,262.6
+Costa Rica,Rice,1997,279.5
+Costa Rica,Rice,1998,278.8
+Costa Rica,Rice,1999,269.5
+Costa Rica,Rice,2000,267.3
+Costa Rica,Rice,2001,257.8
+Costa Rica,Rice,2002,247.7
+Costa Rica,Rice,2003,241.4
+Costa Rica,Rice,2004,264.7
+Costa Rica,Rice,2005,278.9
+Costa Rica,Rice,2006,303
+Costa Rica,Rice,2007,346.9
+Costa Rica,Rice,2008,479.6
+Costa Rica,Rice,2009,576.3
+Costa Rica,Rice,2010,628.3
+Costa Rica,Rice,2011,607.4
+Costa Rica,Rice,2012,610.7
+Costa Rica,Rice,2013,614.5
+Costa Rica,Rice,2014,570.5
+Costa Rica,Rice,2015,543.7
+Costa Rica,Rice,2016,527.2
+Costa Rica,Rice,2017,480.4
+Costa Rica,Rice,2018,505.3
+Costa Rica,Rice,2019,507.9
+Costa Rica,Rice,2020,521.2
+Costa Rica,Rice,2021,508.7
+Costa Rica,Rice,2022,525.7
+Costa Rica,Rice,2023,672
+Côte d'Ivoire,Rice,1991,212.7
+Côte d'Ivoire,Rice,1992,226.7
+Côte d'Ivoire,Rice,1993,264.9
+Côte d'Ivoire,Rice,1994,135.1
+Côte d'Ivoire,Rice,1995,220.4
+Côte d'Ivoire,Rice,1996,215
+Côte d'Ivoire,Rice,1997,257
+Côte d'Ivoire,Rice,1998,191.6
+Côte d'Ivoire,Rice,1999,175.4
+Côte d'Ivoire,Rice,2000,154.5
+Côte d'Ivoire,Rice,2001,170.5
+Côte d'Ivoire,Rice,2002,193.7
+Côte d'Ivoire,Rice,2003,212.5
+Côte d'Ivoire,Rice,2004,209.1
+Côte d'Ivoire,Rice,2005,221.8
+Côte d'Ivoire,Rice,2006,283
+Côte d'Ivoire,Rice,2007,417.3
+Côte d'Ivoire,Rice,2008,464.5
+Côte d'Ivoire,Rice,2009,486.1
+Côte d'Ivoire,Rice,2010,492.8
+Côte d'Ivoire,Rice,2011,608.2
+Côte d'Ivoire,Rice,2012,579.1
+Côte d'Ivoire,Rice,2013,620.6
+Côte d'Ivoire,Rice,2014,636.4
+Côte d'Ivoire,Rice,2015,561.4
+Côte d'Ivoire,Rice,2016,399.2
+Côte d'Ivoire,Rice,2017,301.4
+Côte d'Ivoire,Rice,2018,313.8
+Côte d'Ivoire,Rice,2019,295.6
+Côte d'Ivoire,Rice,2020,302.2
+Côte d'Ivoire,Rice,2021,312
+Côte d'Ivoire,Rice,2022,309.4
+Côte d'Ivoire,Rice,2023,346.2
+Croatia,Wheat,1992,191.5
+Croatia,Wheat,1993,167.9
+Croatia,Wheat,1994,155.4
+Croatia,Wheat,1995,164.6
+Croatia,Wheat,1996,203.7
+Croatia,Wheat,1997,178.4
+Croatia,Wheat,1998,163.8
+Croatia,Wheat,1999,132.3
+Croatia,Wheat,2000,107.5
+Croatia,Wheat,2001,115.7
+Croatia,Wheat,2002,117.6
+Croatia,Wheat,2003,149.4
+Croatia,Wheat,2004,169
+Croatia,Wheat,2005,156.7
+Croatia,Wheat,2006,145.8
+Croatia,Wheat,2007,196.8
+Croatia,Wheat,2008,308
+Croatia,Wheat,2009,158.8
+Croatia,Wheat,2010,210.4
+Croatia,Wheat,2011,261.6
+Croatia,Wheat,2012,238.5
+Croatia,Wheat,2013,196.8
+Croatia,Wheat,2014,209.6
+Croatia,Wheat,2015,169.1
+Croatia,Wheat,2016,135
+Croatia,Wheat,2017,156.5
+Croatia,Wheat,2018,172.6
+Croatia,Wheat,2019,167.8
+Croatia,Wheat,2020,158.8
+Croatia,Wheat,2021,214.8
+Croatia,Wheat,2022,313.3
+Croatia,Wheat,2023,193.1
+Cyprus,Wheat,1991,279.9
+Cyprus,Wheat,1992,289.2
+Cyprus,Wheat,1993,261.4
+Cyprus,Wheat,1994,276.3
+Cyprus,Wheat,1995,311.7
+Cyprus,Wheat,1996,304.5
+Cyprus,Wheat,1997,276.3
+Cyprus,Wheat,1998,272.3
+Cyprus,Wheat,1999,268.9
+Cyprus,Wheat,2000,234.6
+Cyprus,Wheat,2001,225.5
+Cyprus,Wheat,2002,250.5
+Cyprus,Wheat,2003,282.2
+Cyprus,Wheat,2004,217.7
+Cyprus,Wheat,2005,209
+Cyprus,Wheat,2006,220.1
+Cyprus,Wheat,2007,258.1
+Cyprus,Wheat,2008,659.2
+Cyprus,Wheat,2009,516.8
+Cyprus,Wheat,2010,229.1
+Cyprus,Wheat,2011,369.8
+Cyprus,Wheat,2012,326.4
+Cyprus,Wheat,2013,324
+Cyprus,Wheat,2014,342.3
+Cyprus,Wheat,2015,275
+Cyprus,Wheat,2016,345.1
+Cyprus,Wheat,2017,246.3
+Cyprus,Wheat,2018,307.4
+Cyprus,Wheat,2019,256.8
+Cyprus,Wheat,2020,249.1
+Cyprus,Wheat,2021,301.1
+Cyprus,Wheat,2022,438.4
+Cyprus,Wheat,2023,303.6
+Czechia,Wheat,1993,101.1
+Czechia,Wheat,1994,92.7
+Czechia,Wheat,1995,93.1
+Czechia,Wheat,1996,129.2
+Czechia,Wheat,1997,124.2
+Czechia,Wheat,1998,106.8
+Czechia,Wheat,1999,80.6
+Czechia,Wheat,2000,88.1
+Czechia,Wheat,2001,103.4
+Czechia,Wheat,2002,103.8
+Czechia,Wheat,2003,119.6
+Czechia,Wheat,2004,151.8
+Czechia,Wheat,2005,114.7
+Czechia,Wheat,2006,137.2
+Czechia,Wheat,2007,207.4
+Czechia,Wheat,2008,281.1
+Czechia,Wheat,2009,143.9
+Czechia,Wheat,2010,166
+Czechia,Wheat,2011,264.6
+Czechia,Wheat,2012,246.8
+Czechia,Wheat,2013,261.1
+Czechia,Wheat,2014,240.6
+Czechia,Wheat,2015,167.9
+Czechia,Wheat,2016,148.1
+Czechia,Wheat,2017,159.9
+Czechia,Wheat,2018,184.1
+Czechia,Wheat,2019,185.7
+Czechia,Wheat,2020,176.6
+Czechia,Wheat,2021,225.7
+Czechia,Wheat,2022,325.6
+Czechia,Wheat,2023,262.4
+Denmark,Wheat,1991,200.1
+Denmark,Wheat,1992,217
+Denmark,Wheat,1993,170.4
+Denmark,Wheat,1994,161.5
+Denmark,Wheat,1995,180.5
+Denmark,Wheat,1996,167.5
+Denmark,Wheat,1997,136.1
+Denmark,Wheat,1998,126.6
+Denmark,Wheat,1999,120
+Denmark,Wheat,2000,110
+Denmark,Wheat,2001,106.2
+Denmark,Wheat,2002,98.9
+Denmark,Wheat,2003,121.3
+Denmark,Wheat,2004,157.2
+Denmark,Wheat,2005,125.9
+Denmark,Wheat,2006,137.7
+Denmark,Wheat,2007,227.2
+Denmark,Wheat,2008,297
+Denmark,Wheat,2009,169
+Denmark,Wheat,2010,175
+Denmark,Wheat,2011,269.2
+Denmark,Wheat,2012,266.2
+Denmark,Wheat,2013,272.2
+Denmark,Wheat,2014,220.9
+Denmark,Wheat,2015,170.8
+Denmark,Wheat,2016,156
+Denmark,Wheat,2017,168.6
+Denmark,Wheat,2018,198.9
+Denmark,Wheat,2019,201.1
+Denmark,Wheat,2020,189.5
+Denmark,Wheat,2021,230.5
+Denmark,Wheat,2022,283.2
+Denmark,Wheat,2023,274.6
+Dominican Republic,Rice,1991,767.6
+Dominican Republic,Rice,1992,990.1
+Dominican Republic,Rice,1993,832.8
+Dominican Republic,Rice,1994,602.8
+Dominican Republic,Rice,1995,590.3
+Dominican Republic,Rice,1996,595.4
+Dominican Republic,Rice,1997,625.9
+Dominican Republic,Rice,1998,571.8
+Dominican Republic,Rice,1999,559.4
+Dominican Republic,Rice,2000,580.1
+Dominican Republic,Rice,2001,531.7
+Dominican Republic,Rice,2002,427.4
+Dominican Republic,Rice,2003,321.9
+Dominican Republic,Rice,2004,574.7
+Dominican Republic,Rice,2005,751.9
+Dominican Republic,Rice,2006,711.1
+Dominican Republic,Rice,2007,626
+Dominican Republic,Rice,2008,541.8
+Dominican Republic,Rice,2009,551.8
+Dominican Republic,Rice,2010,459.9
+Dominican Republic,Rice,2011,459.2
+Dominican Republic,Rice,2012,379.7
+Dominican Republic,Rice,2013,405.1
+Dominican Republic,Rice,2014,386.7
+Dominican Republic,Rice,2015,322.6
+Dominican Republic,Rice,2016,386.2
+Dominican Republic,Rice,2017,382.5
+Dominican Republic,Rice,2018,381.1
+Dominican Republic,Rice,2019,402
+Dominican Republic,Rice,2020,375.5
+Dominican Republic,Rice,2021,397.5
+Dominican Republic,Rice,2022,447.8
+Dominican Republic,Rice,2023,429.7
+Ecuador,Rice,1991,151.8
+Ecuador,Rice,1992,171
+Ecuador,Rice,1993,148.2
+Ecuador,Rice,1994,167.6
+Ecuador,Rice,1995,193
+Ecuador,Rice,1996,190.6
+Ecuador,Rice,1997,225.6
+Ecuador,Rice,1998,210.2
+Ecuador,Rice,1999,121.4
+Ecuador,Rice,2000,160
+Ecuador,Rice,2001,136
+Ecuador,Rice,2002,130
+Ecuador,Rice,2003,149
+Ecuador,Rice,2004,226
+Ecuador,Rice,2005,191
+Ecuador,Rice,2006,165.4
+Ecuador,Rice,2007,238.2
+Ecuador,Rice,2008,290
+Ecuador,Rice,2009,250
+Ecuador,Rice,2010,260
+Ecuador,Rice,2011,340
+Ecuador,Rice,2012,347.7
+Ecuador,Rice,2013,355.3
+Ecuador,Rice,2014,363
+Ecuador,Rice,2015,385.9
+Ecuador,Rice,2016,362.7
+Ecuador,Rice,2017,344.9
+Ecuador,Rice,2018,291.8
+Ecuador,Rice,2019,321.2
+Ecuador,Rice,2020,359.4
+Ecuador,Rice,2021,261.5
+Ecuador,Rice,2022,329.9
+Ecuador,Rice,2023,407.9
+Ecuador,Wheat,1991,189.4
+Ecuador,Wheat,1992,176.1
+Ecuador,Wheat,1993,175.6
+Ecuador,Wheat,1994,176.7
+Ecuador,Wheat,1995,194.6
+Ecuador,Wheat,1996,199.4
+Ecuador,Wheat,1997,196.6
+Ecuador,Wheat,1998,184.9
+Ecuador,Wheat,1999,213.6
+Ecuador,Wheat,2000,210
+Ecuador,Wheat,2001,237
+Ecuador,Wheat,2002,200
+Ecuador,Wheat,2003,177
+Ecuador,Wheat,2004,212
+Ecuador,Wheat,2005,191
+Ecuador,Wheat,2006,200.8
+Ecuador,Wheat,2007,271.3
+Ecuador,Wheat,2008,240
+Ecuador,Wheat,2009,260
+Ecuador,Wheat,2010,380
+Ecuador,Wheat,2011,380
+Ecuador,Wheat,2012,453.5
+Ecuador,Wheat,2013,431
+Ecuador,Wheat,2014,425.5
+Ecuador,Wheat,2015,468.6
+Ecuador,Wheat,2016,433.6
+Ecuador,Wheat,2017,454.9
+Ecuador,Wheat,2018,428.5
+Ecuador,Wheat,2019,405.2
+Ecuador,Wheat,2020,436.5
+Ecuador,Wheat,2021,424
+Ecuador,Wheat,2022,512.1
+Ecuador,Wheat,2023,610.2
+Egypt,Rice,1991,127.5
+Egypt,Rice,1992,135.8
+Egypt,Rice,1993,150.3
+Egypt,Rice,1994,178.7
+Egypt,Rice,1995,193.4
+Egypt,Rice,1996,207.3
+Egypt,Rice,1997,211.9
+Egypt,Rice,1998,213.7
+Egypt,Rice,1999,215.3
+Egypt,Rice,2000,167.9
+Egypt,Rice,2001,149
+Egypt,Rice,2002,149.1
+Egypt,Rice,2003,169.7
+Egypt,Rice,2004,165.4
+Egypt,Rice,2005,185
+Egypt,Rice,2006,188
+Egypt,Rice,2007,257.3
+Egypt,Rice,2008,269.9
+Egypt,Rice,2009,270
+Egypt,Rice,2010,326.9
+Egypt,Rice,2011,339.3
+Egypt,Rice,2012,342
+Egypt,Rice,2013,307.4
+Egypt,Rice,2014,300.9
+Egypt,Rice,2015,277.7
+Egypt,Rice,2016,226.5
+Egypt,Rice,2017,197
+Egypt,Rice,2018,199.9
+Egypt,Rice,2019,218.1
+Egypt,Rice,2020,215.2
+Egypt,Rice,2021,198.9
+Egypt,Rice,2022,188.8
+Egypt,Rice,2023,136.4
+Egypt,Wheat,1991,158.7
+Egypt,Wheat,1992,158.7
+Egypt,Wheat,1993,157.8
+Egypt,Wheat,1994,157.5
+Egypt,Wheat,1995,165.1
+Egypt,Wheat,1996,188.7
+Egypt,Wheat,1997,195.9
+Egypt,Wheat,1998,200.7
+Egypt,Wheat,1999,202.9
+Egypt,Wheat,2000,199.6
+Egypt,Wheat,2001,176.4
+Egypt,Wheat,2002,159.6
+Egypt,Wheat,2003,129.9
+Egypt,Wheat,2004,161.4
+Egypt,Wheat,2005,193.8
+Egypt,Wheat,2006,196.6
+Egypt,Wheat,2007,204.6
+Egypt,Wheat,2008,469.9
+Egypt,Wheat,2009,290.9
+Egypt,Wheat,2010,322.8
+Egypt,Wheat,2011,395.3
+Egypt,Wheat,2012,416.4
+Egypt,Wheat,2013,376.5
+Egypt,Wheat,2014,387.6
+Egypt,Wheat,2015,358.8
+Egypt,Wheat,2016,277.2
+Egypt,Wheat,2017,212
+Egypt,Wheat,2018,212.2
+Egypt,Wheat,2019,416.5
+Egypt,Wheat,2020,381.2
+Egypt,Wheat,2021,334.5
+Egypt,Wheat,2022,546.8
+Egypt,Wheat,2023,465.5
+El Salvador,Rice,1991,283.3
+El Salvador,Rice,1992,204
+El Salvador,Rice,1993,175.2
+El Salvador,Rice,1994,208.7
+El Salvador,Rice,1995,186.6
+El Salvador,Rice,1996,272.5
+El Salvador,Rice,1997,283.1
+El Salvador,Rice,1998,218.6
+El Salvador,Rice,1999,186
+El Salvador,Rice,2000,213
+El Salvador,Rice,2001,209.1
+El Salvador,Rice,2002,203.7
+El Salvador,Rice,2003,236.7
+El Salvador,Rice,2004,242
+El Salvador,Rice,2005,230
+El Salvador,Rice,2006,249
+El Salvador,Rice,2007,275
+El Salvador,Rice,2008,418.2
+El Salvador,Rice,2009,354.4
+El Salvador,Rice,2010,366.3
+El Salvador,Rice,2011,395.6
+El Salvador,Rice,2012,360.4
+El Salvador,Rice,2013,407
+El Salvador,Rice,2014,381.9
+El Salvador,Rice,2015,377.5
+El Salvador,Rice,2016,363
+El Salvador,Rice,2017,308
+El Salvador,Rice,2018,371.7
+El Salvador,Rice,2019,369.8
+El Salvador,Rice,2020,376.8
+El Salvador,Rice,2021,369.2
+El Salvador,Rice,2022,416.7
+El Salvador,Rice,2023,461.9
+Eritrea,Wheat,1993,211.8
+Eritrea,Wheat,1994,298
+Eritrea,Wheat,1995,270.9
+Eritrea,Wheat,1996,352.4
+Eritrea,Wheat,1997,323.2
+Eritrea,Wheat,1998,351.8
+Eritrea,Wheat,1999,318.9
+Eritrea,Wheat,2000,344.9
+Eritrea,Wheat,2001,274.1
+Eritrea,Wheat,2002,249.3
+Eritrea,Wheat,2003,290.5
+Eritrea,Wheat,2004,382.8
+Eritrea,Wheat,2005,335.3
+Eritrea,Wheat,2006,373.1
+Eritrea,Wheat,2007,400.3
+Eritrea,Wheat,2008,464.7
+Eritrea,Wheat,2009,601.8
+Eritrea,Wheat,2010,671.4
+Eritrea,Wheat,2011,761
+Eritrea,Wheat,2012,843.1
+Eritrea,Wheat,2013,926.8
+Eritrea,Wheat,2014,1021.2
+Eritrea,Wheat,2015,1122.5
+Eritrea,Wheat,2016,1243.8
+Eritrea,Wheat,2017,1400.8
+Eritrea,Wheat,2018,1305.8
+Eritrea,Wheat,2019,1455.7
+Eritrea,Wheat,2020,1361.2
+Eritrea,Wheat,2021,1477.6
+Eritrea,Wheat,2022,1484
+Eritrea,Wheat,2023,1627.1
+Estonia,Wheat,1992,420.4
+Estonia,Wheat,1993,85
+Estonia,Wheat,1994,85.1
+Estonia,Wheat,1995,106.8
+Estonia,Wheat,1996,140.4
+Estonia,Wheat,1997,121.5
+Estonia,Wheat,1998,80.7
+Estonia,Wheat,1999,65.4
+Estonia,Wheat,2000,89.3
+Estonia,Wheat,2001,84.4
+Estonia,Wheat,2002,91.9
+Estonia,Wheat,2003,115.9
+Estonia,Wheat,2004,129
+Estonia,Wheat,2005,115.8
+Estonia,Wheat,2006,157.7
+Estonia,Wheat,2007,273
+Estonia,Wheat,2008,155.1
+Estonia,Wheat,2009,146.2
+Estonia,Wheat,2010,243
+Estonia,Wheat,2011,231.1
+Estonia,Wheat,2012,292.5
+Estonia,Wheat,2013,228.2
+Estonia,Wheat,2014,203.5
+Estonia,Wheat,2015,162.4
+Estonia,Wheat,2016,151.5
+Estonia,Wheat,2017,157.5
+Estonia,Wheat,2018,194.2
+Estonia,Wheat,2019,164.3
+Estonia,Wheat,2020,181.8
+Estonia,Wheat,2021,230.1
+Estonia,Wheat,2022,298.9
+Estonia,Wheat,2023,228.1
+Ethiopia,Rice,2006,221.9
+Ethiopia,Rice,2007,427.2
+Ethiopia,Rice,2008,734.4
+Ethiopia,Rice,2009,554.4
+Ethiopia,Rice,2010,417
+Ethiopia,Rice,2011,372.2
+Ethiopia,Rice,2012,424.7
+Ethiopia,Rice,2013,551.9
+Ethiopia,Rice,2014,510.1
+Ethiopia,Rice,2015,412.6
+Ethiopia,Rice,2016,375
+Ethiopia,Rice,2017,418.6
+Ethiopia,Rice,2018,355.8
+Ethiopia,Rice,2019,300.7
+Ethiopia,Rice,2020,234.4
+Ethiopia,Rice,2021,195.8
+Ethiopia,Rice,2022,146.8
+Ethiopia,Rice,2023,164.9
+Ethiopia,Wheat,1993,211.3
+Ethiopia,Wheat,1994,281.8
+Ethiopia,Wheat,1995,253.3
+Ethiopia,Wheat,1996,214.1
+Ethiopia,Wheat,1997,192.3
+Ethiopia,Wheat,1998,205.2
+Ethiopia,Wheat,1999,220
+Ethiopia,Wheat,2000,199.2
+Ethiopia,Wheat,2001,144.6
+Ethiopia,Wheat,2002,121.7
+Ethiopia,Wheat,2003,178.5
+Ethiopia,Wheat,2004,179.4
+Ethiopia,Wheat,2005,202
+Ethiopia,Wheat,2006,228.8
+Ethiopia,Wheat,2007,394.4
+Ethiopia,Wheat,2008,527.8
+Ethiopia,Wheat,2009,485.1
+Ethiopia,Wheat,2010,295.6
+Ethiopia,Wheat,2011,293.5
+Ethiopia,Wheat,2012,406.7
+Ethiopia,Wheat,2013,368.3
+Ethiopia,Wheat,2014,391.1
+Ethiopia,Wheat,2015,417.9
+Ethiopia,Wheat,2016,394.4
+Ethiopia,Wheat,2017,322.8
+Ethiopia,Wheat,2018,305.9
+Ethiopia,Wheat,2019,335.1
+Ethiopia,Wheat,2020,283.5
+Ethiopia,Wheat,2021,222.4
+Ethiopia,Wheat,2022,209.8
+Ethiopia,Wheat,2023,251.9
+Ethiopia PDR,Wheat,1991,435.2
+Ethiopia PDR,Wheat,1992,388.7
+Fiji,Rice,1998,173.6
+Fiji,Rice,1999,175.2
+Fiji,Rice,2000,162.1
+Fiji,Rice,2001,151.5
+Fiji,Rice,2002,157.8
+Fiji,Rice,2003,182
+Fiji,Rice,2004,305.8
+Fiji,Rice,2005,313.4
+Fiji,Rice,2006,329.3
+Fiji,Rice,2007,354
+Fiji,Rice,2008,403.5
+Fiji,Rice,2009,422
+Fiji,Rice,2010,525.3
+Fiji,Rice,2011,663.6
+Fiji,Rice,2012,647
+Fiji,Rice,2013,678.8
+Fiji,Rice,2014,794.8
+Fiji,Rice,2015,333.7
+Fiji,Rice,2016,716.1
+Fiji,Rice,2017,532.2
+Fiji,Rice,2018,455.1
+Fiji,Rice,2019,462.9
+Fiji,Rice,2020,461.1
+Fiji,Rice,2021,386.4
+Fiji,Rice,2022,363.4
+Fiji,Rice,2023,355.5
+Finland,Wheat,1991,550.2
+Finland,Wheat,1992,488.2
+Finland,Wheat,1993,383
+Finland,Wheat,1994,407.8
+Finland,Wheat,1995,200.2
+Finland,Wheat,1996,197.9
+Finland,Wheat,1997,169.5
+Finland,Wheat,1998,159.2
+Finland,Wheat,1999,147.5
+Finland,Wheat,2000,124.1
+Finland,Wheat,2001,118.4
+Finland,Wheat,2002,124.2
+Finland,Wheat,2003,142.2
+Finland,Wheat,2004,149
+Finland,Wheat,2005,131.8
+Finland,Wheat,2006,139.2
+Finland,Wheat,2007,219
+Finland,Wheat,2008,276.9
+Finland,Wheat,2009,183.4
+Finland,Wheat,2010,194.7
+Finland,Wheat,2011,273.9
+Finland,Wheat,2012,260.8
+Finland,Wheat,2013,270.9
+Finland,Wheat,2014,225.5
+Finland,Wheat,2015,187.4
+Finland,Wheat,2016,167
+Finland,Wheat,2017,179.6
+Finland,Wheat,2018,236.2
+Finland,Wheat,2019,206
+Finland,Wheat,2020,195.3
+Finland,Wheat,2021,255.5
+Finland,Wheat,2022,353.3
+Finland,Wheat,2023,283.3
+France,Rice,1991,397
+France,Rice,1992,402.7
+France,Rice,1993,416.7
+France,Rice,1994,425.8
+France,Rice,1995,564.8
+France,Rice,1996,386.5
+France,Rice,1997,329.4
+France,Rice,1998,329.9
+France,Rice,1999,297.6
+France,Rice,2000,243.7
+France,Rice,2001,230.9
+France,Rice,2002,223.9
+France,Rice,2003,232
+France,Rice,2004,161.3
+France,Rice,2005,201.8
+France,Rice,2006,259.6
+France,Rice,2007,348.6
+France,Rice,2008,429.5
+France,Rice,2009,352.7
+France,Rice,2010,401
+France,Rice,2011,415.3
+France,Rice,2012,355.6
+France,Rice,2013,356.8
+France,Rice,2014,421.3
+France,Rice,2015,372.6
+France,Rice,2016,361.3
+France,Rice,2017,334.6
+France,Rice,2018,372.1
+France,Rice,2019,370
+France,Rice,2020,414.4
+France,Rice,2021,447.6
+France,Rice,2022,370.7
+France,Rice,2023,398.3
+France,Wheat,1991,197.3
+France,Wheat,1992,202.5
+France,Wheat,1993,148.3
+France,Wheat,1994,149.7
+France,Wheat,1995,169.5
+France,Wheat,1996,161.1
+France,Wheat,1997,132.7
+France,Wheat,1998,118.2
+France,Wheat,1999,115
+France,Wheat,2000,93.7
+France,Wheat,2001,96.7
+France,Wheat,2002,91.7
+France,Wheat,2003,129.2
+France,Wheat,2004,119.7
+France,Wheat,2005,116.3
+France,Wheat,2006,152.5
+France,Wheat,2007,259.2
+France,Wheat,2008,212.5
+France,Wheat,2009,155.4
+France,Wheat,2010,246.4
+France,Wheat,2011,268.7
+France,Wheat,2012,285.2
+France,Wheat,2013,244.4
+France,Wheat,2014,216.2
+France,Wheat,2015,172.9
+France,Wheat,2016,159.9
+France,Wheat,2017,158
+France,Wheat,2018,195.1
+France,Wheat,2019,183.3
+France,Wheat,2020,200.4
+France,Wheat,2021,259.5
+France,Wheat,2022,328.4
+France,Wheat,2023,239.7
+Gambia,Rice,1991,171.8
+Gambia,Rice,1992,168.6
+Gambia,Rice,1993,170.1
+Gambia,Rice,1994,167
+Gambia,Rice,1995,206.2
+Gambia,Rice,1996,178.6
+Gambia,Rice,1997,171.6
+Gambia,Rice,1998,164.4
+Gambia,Rice,1999,153.6
+Gambia,Rice,2000,136.9
+Gambia,Rice,2001,143.4
+Gambia,Rice,2002,125.5
+Gambia,Rice,2003,157.7
+Gambia,Rice,2004,166.5
+Gambia,Rice,2005,175
+Gambia,Rice,2006,178.2
+Gambia,Rice,2007,271.6
+Gambia,Rice,2008,420.2
+Gambia,Rice,2009,437.9
+Gambia,Rice,2010,455.2
+Gambia,Rice,2011,454.2
+Gambia,Rice,2012,421
+Gambia,Rice,2013,374.6
+Gambia,Rice,2014,371.6
+Gambia,Rice,2015,456.2
+Gambia,Rice,2016,542.2
+Gambia,Rice,2017,598.3
+Gambia,Rice,2018,617.5
+Gambia,Rice,2019,560.7
+Gambia,Rice,2020,582.5
+Gambia,Rice,2021,621.5
+Gambia,Rice,2022,637.3
+Gambia,Rice,2023,614.2
+Georgia,Wheat,1994,446.8
+Georgia,Wheat,1995,418.4
+Georgia,Wheat,1996,432.5
+Georgia,Wheat,1997,462.4
+Georgia,Wheat,1998,408.7
+Georgia,Wheat,1999,320.1
+Georgia,Wheat,2000,319.8
+Georgia,Wheat,2001,289.4
+Georgia,Wheat,2002,276.9
+Georgia,Wheat,2003,309.5
+Georgia,Wheat,2004,375
+Georgia,Wheat,2005,156.1
+Georgia,Wheat,2006,179.5
+Georgia,Wheat,2007,196.7
+Georgia,Wheat,2008,276.5
+Georgia,Wheat,2009,232.9
+Georgia,Wheat,2010,291.3
+Georgia,Wheat,2011,302.3
+Georgia,Wheat,2012,300.4
+Georgia,Wheat,2013,289.6
+Georgia,Wheat,2014,294.3
+Georgia,Wheat,2015,194.8
+Georgia,Wheat,2016,173.8
+Georgia,Wheat,2017,173.9
+Georgia,Wheat,2018,179.9
+Georgia,Wheat,2019,186.1
+Georgia,Wheat,2020,216.3
+Georgia,Wheat,2021,238.5
+Georgia,Wheat,2022,320.3
+Georgia,Wheat,2023,201.7
+Germany,Wheat,1991,178.4
+Germany,Wheat,1992,206.8
+Germany,Wheat,1993,164.5
+Germany,Wheat,1994,160.2
+Germany,Wheat,1995,173
+Germany,Wheat,1996,173.4
+Germany,Wheat,1997,136.7
+Germany,Wheat,1998,126.7
+Germany,Wheat,1999,119.7
+Germany,Wheat,2000,106.8
+Germany,Wheat,2001,99.6
+Germany,Wheat,2002,95.1
+Germany,Wheat,2003,124.1
+Germany,Wheat,2004,154
+Germany,Wheat,2005,123.1
+Germany,Wheat,2006,139.2
+Germany,Wheat,2007,239.5
+Germany,Wheat,2008,272.5
+Germany,Wheat,2009,157
+Germany,Wheat,2010,198.7
+Germany,Wheat,2011,287.8
+Germany,Wheat,2012,281.4
+Germany,Wheat,2013,269.5
+Germany,Wheat,2014,224.2
+Germany,Wheat,2015,179.7
+Germany,Wheat,2016,154.9
+Germany,Wheat,2017,170.6
+Germany,Wheat,2018,198.9
+Germany,Wheat,2019,186.9
+Germany,Wheat,2020,196.6
+Germany,Wheat,2021,259.7
+Germany,Wheat,2022,337.6
+Germany,Wheat,2023,238.5
+Ghana,Rice,1991,417.1
+Ghana,Rice,1992,361.3
+Ghana,Rice,1993,387.2
+Ghana,Rice,1994,368.1
+Ghana,Rice,1995,393.7
+Ghana,Rice,1996,486.4
+Ghana,Rice,1997,507.3
+Ghana,Rice,1998,469.7
+Ghana,Rice,1999,431.9
+Ghana,Rice,2000,307
+Ghana,Rice,2001,355.8
+Ghana,Rice,2002,349.6
+Ghana,Rice,2003,371.3
+Ghana,Rice,2004,472.1
+Ghana,Rice,2005,578.4
+Ghana,Rice,2006,600.4
+Ghana,Rice,2007,622.4
+Ghana,Rice,2008,821.4
+Ghana,Rice,2009,503.6
+Ghana,Rice,2010,488.3
+Ghana,Rice,2011,503.4
+Ghana,Rice,2012,467.3
+Ghana,Rice,2013,450.2
+Ghana,Rice,2014,303.4
+Ghana,Rice,2015,188.7
+Ghana,Rice,2016,225.4
+Ghana,Rice,2017,202.3
+Ghana,Rice,2018,322.4
+Ghana,Rice,2019,273.4
+Ghana,Rice,2020,408.6
+Ghana,Rice,2021,473.3
+Ghana,Rice,2022,448.6
+Ghana,Rice,2023,399.1
+Greece,Rice,1991,352.6
+Greece,Rice,1992,375.4
+Greece,Rice,1993,341.3
+Greece,Rice,1994,332.5
+Greece,Rice,1995,367.6
+Greece,Rice,1996,386.6
+Greece,Rice,1997,319.3
+Greece,Rice,1998,287.6
+Greece,Rice,1999,292
+Greece,Rice,2000,245.6
+Greece,Rice,2001,252.9
+Greece,Rice,2002,242.3
+Greece,Rice,2003,279.2
+Greece,Rice,2004,271.3
+Greece,Rice,2005,190.6
+Greece,Rice,2006,203.7
+Greece,Rice,2007,239.2
+Greece,Rice,2008,293.4
+Greece,Rice,2009,296.5
+Greece,Rice,2010,283.3
+Greece,Rice,2011,315.3
+Greece,Rice,2012,288
+Greece,Rice,2013,317.4
+Greece,Rice,2014,303
+Greece,Rice,2015,254.3
+Greece,Rice,2016,250
+Greece,Rice,2017,248.3
+Greece,Rice,2018,272
+Greece,Rice,2019,274.8
+Greece,Rice,2020,286.2
+Greece,Rice,2021,311.2
+Greece,Rice,2022,322
+Greece,Rice,2023,351.5
+Greece,Wheat,1991,301.7
+Greece,Wheat,1992,310.1
+Greece,Wheat,1993,257.3
+Greece,Wheat,1994,251.4
+Greece,Wheat,1995,276.5
+Greece,Wheat,1996,271.8
+Greece,Wheat,1997,243.6
+Greece,Wheat,1998,222.4
+Greece,Wheat,1999,212.7
+Greece,Wheat,2000,122.3
+Greece,Wheat,2001,131.2
+Greece,Wheat,2002,132.1
+Greece,Wheat,2003,158.7
+Greece,Wheat,2004,172.6
+Greece,Wheat,2005,172.6
+Greece,Wheat,2006,176.5
+Greece,Wheat,2007,320.4
+Greece,Wheat,2008,346.3
+Greece,Wheat,2009,230.3
+Greece,Wheat,2010,210.8
+Greece,Wheat,2011,306.5
+Greece,Wheat,2012,299.3
+Greece,Wheat,2013,290.6
+Greece,Wheat,2014,310
+Greece,Wheat,2015,256.7
+Greece,Wheat,2016,208
+Greece,Wheat,2017,218.3
+Greece,Wheat,2018,221.1
+Greece,Wheat,2019,222.8
+Greece,Wheat,2020,252
+Greece,Wheat,2021,357.9
+Greece,Wheat,2022,439.4
+Greece,Wheat,2023,333.5
+Guinea,Rice,1991,220.2
+Guinea,Rice,1992,188.5
+Guinea,Rice,1993,151.8
+Guinea,Rice,1994,195.6
+Guinea,Rice,1995,245.1
+Guinea,Rice,1996,254
+Guinea,Rice,1997,212.6
+Guinea,Rice,1998,204
+Guinea,Rice,2000,405.5
+Guinea,Rice,2001,282
+Guinea,Rice,2002,389.4
+Guinea,Rice,2003,423.2
+Guinea,Rice,2004,145.9
+Guinea,Rice,2005,138.2
+Guinea,Rice,2006,131.6
+Guinea,Rice,2007,163.4
+Guinea,Rice,2008,180.5
+Guinea,Rice,2009,195.2
+Guinea,Rice,2010,183.1
+Guinea,Rice,2011,183.1
+Guinea,Rice,2012,191.9
+Guinea,Rice,2013,231.7
+Guinea,Rice,2014,237
+Guinea,Rice,2015,229.5
+Guinea,Rice,2016,178.8
+Guinea,Rice,2017,151.6
+Guinea,Rice,2018,195.1
+Guinea,Rice,2019,619.3
+Guinea,Rice,2020,1038.8
+Guinea,Rice,2021,1062.7
+Guinea,Rice,2022,1251.3
+Guinea,Rice,2023,1363.2
+Guinea-Bissau,Rice,1998,423.8
+Guinea-Bissau,Rice,1999,406
+Guinea-Bissau,Rice,2000,351.1
+Guinea-Bissau,Rice,2001,341
+Guinea-Bissau,Rice,2002,358.7
+Guinea-Bissau,Rice,2003,430.1
+Guinea-Bissau,Rice,2004,473.2
+Guinea-Bissau,Rice,2005,474
+Guinea-Bissau,Rice,2006,573.7
+Guinea-Bissau,Rice,2007,730.3
+Guinea-Bissau,Rice,2008,893.2
+Guinea-Bissau,Rice,2009,737
+Guinea-Bissau,Rice,2010,735.4
+Guinea-Bissau,Rice,2011,909.3
+Guinea-Bissau,Rice,2012,788.6
+Guinea-Bissau,Rice,2013,781.2
+Guinea-Bissau,Rice,2014,783.6
+Guinea-Bissau,Rice,2015,719.9
+Guinea-Bissau,Rice,2016,760.1
+Guinea-Bissau,Rice,2017,943.4
+Guinea-Bissau,Rice,2018,1024.1
+Guinea-Bissau,Rice,2019,1020.9
+Guinea-Bissau,Rice,2020,999.8
+Guinea-Bissau,Rice,2021,1070
+Guinea-Bissau,Rice,2022,909.5
+Guinea-Bissau,Rice,2023,990.6
+Honduras,Rice,1991,248.3
+Honduras,Rice,1992,180.1
+Honduras,Rice,1993,180.2
+Honduras,Rice,1994,163.6
+Honduras,Rice,1995,167
+Honduras,Rice,1996,195.3
+Honduras,Rice,1997,197
+Honduras,Rice,1998,199.3
+Honduras,Rice,1999,210.2
+Honduras,Rice,2000,214.8
+Honduras,Rice,2001,237.1
+Honduras,Rice,2002,252.6
+Honduras,Rice,2003,248.8
+Honduras,Rice,2004,247.8
+Honduras,Rice,2005,264
+Honduras,Rice,2006,286.4
+Honduras,Rice,2007,335.3
+Honduras,Rice,2008,399.1
+Honduras,Rice,2009,463.5
+Honduras,Rice,2010,452.6
+Honduras,Rice,2011,416.5
+Honduras,Rice,2012,425.6
+Honduras,Rice,2013,428.4
+Honduras,Rice,2014,435.5
+Honduras,Rice,2015,435.6
+Honduras,Rice,2016,437
+Honduras,Rice,2017,442.7
+Honduras,Rice,2018,452.6
+Honduras,Rice,2019,458.5
+Honduras,Rice,2020,474.2
+Honduras,Rice,2021,502.9
+Honduras,Rice,2022,510.4
+Honduras,Rice,2023,518.2
+Honduras,Wheat,2004,115.3
+Honduras,Wheat,2005,111.8
+Honduras,Wheat,2006,112.8
+Honduras,Wheat,2007,121.5
+Honduras,Wheat,2008,136.5
+Honduras,Wheat,2009,142
+Honduras,Wheat,2010,128.8
+Honduras,Wheat,2011,123.7
+Honduras,Wheat,2012,119
+Honduras,Wheat,2013,113.2
+Honduras,Wheat,2014,108.9
+Honduras,Wheat,2015,103.3
+Honduras,Wheat,2016,98.5
+Honduras,Wheat,2017,95
+Honduras,Wheat,2018,92.6
+Honduras,Wheat,2019,89.6
+Honduras,Wheat,2020,88.6
+Honduras,Wheat,2021,89.9
+Honduras,Wheat,2022,87.5
+Honduras,Wheat,2023,89.8
+Hungary,Rice,1991,231.7
+Hungary,Rice,1992,220.1
+Hungary,Rice,1993,203.4
+Hungary,Rice,1994,198.1
+Hungary,Rice,1995,273.7
+Hungary,Rice,1996,331.2
+Hungary,Rice,1997,333.2
+Hungary,Rice,1998,325.7
+Hungary,Rice,1999,336
+Hungary,Rice,2000,268.3
+Hungary,Rice,2001,277.6
+Hungary,Rice,2002,205
+Hungary,Rice,2003,241.3
+Hungary,Rice,2004,214
+Hungary,Rice,2005,280.5
+Hungary,Rice,2006,235.5
+Hungary,Rice,2007,341.6
+Hungary,Rice,2008,445.8
+Hungary,Rice,2009,434.5
+Hungary,Rice,2010,404.5
+Hungary,Rice,2011,310
+Hungary,Rice,2012,299.9
+Hungary,Rice,2013,285.1
+Hungary,Rice,2014,273.5
+Hungary,Rice,2015,269.7
+Hungary,Rice,2016,294.4
+Hungary,Rice,2017,332.1
+Hungary,Rice,2018,365.1
+Hungary,Rice,2019,337.1
+Hungary,Rice,2020,283.1
+Hungary,Rice,2021,265.7
+Hungary,Rice,2022,216.9
+Hungary,Rice,2023,173.5
+Hungary,Wheat,1991,73.6
+Hungary,Wheat,1992,86.3
+Hungary,Wheat,1993,102.2
+Hungary,Wheat,1994,88.7
+Hungary,Wheat,1995,86.9
+Hungary,Wheat,1996,159
+Hungary,Wheat,1997,110.9
+Hungary,Wheat,1998,72.5
+Hungary,Wheat,1999,83.7
+Hungary,Wheat,2000,98.4
+Hungary,Wheat,2001,80
+Hungary,Wheat,2002,88.5
+Hungary,Wheat,2003,134.7
+Hungary,Wheat,2004,115.5
+Hungary,Wheat,2005,102.5
+Hungary,Wheat,2006,125.1
+Hungary,Wheat,2007,238.2
+Hungary,Wheat,2008,233
+Hungary,Wheat,2009,147.6
+Hungary,Wheat,2010,188.7
+Hungary,Wheat,2011,254.5
+Hungary,Wheat,2012,268.4
+Hungary,Wheat,2013,213.5
+Hungary,Wheat,2014,208
+Hungary,Wheat,2015,174.2
+Hungary,Wheat,2016,141.9
+Hungary,Wheat,2017,159.1
+Hungary,Wheat,2018,181.2
+Hungary,Wheat,2019,174.5
+Hungary,Wheat,2020,177.9
+Hungary,Wheat,2021,239.3
+Hungary,Wheat,2022,346.1
+Hungary,Wheat,2023,219.8
+India,Rice,1991,160.4
+India,Rice,1992,152.9
+India,Rice,1993,141.4
+India,Rice,1994,140.6
+India,Rice,1995,150.8
+India,Rice,1996,154.5
+India,Rice,1997,119.4
+India,Rice,1998,119.7
+India,Rice,1999,144.6
+India,Rice,2000,132.6
+India,Rice,2001,124.6
+India,Rice,2002,124.1
+India,Rice,2003,134.2
+India,Rice,2004,207.7
+India,Rice,2005,203.6
+India,Rice,2006,258.9
+India,Rice,2007,344.8
+India,Rice,2008,385.7
+India,Rice,2009,383
+India,Rice,2010,477.3
+India,Rice,2011,509.9
+India,Rice,2012,483.3
+India,Rice,2013,421.6
+India,Rice,2014,438.8
+India,Rice,2015,442.6
+India,Rice,2016,442
+India,Rice,2017,478.2
+India,Rice,2018,454.1
+India,Rice,2019,436.6
+India,Rice,2020,435
+India,Rice,2021,534.5
+India,Rice,2022,551.9
+India,Rice,2023,539.9
+India,Wheat,1991,169.5
+India,Wheat,1992,150.4
+India,Wheat,1993,134.2
+India,Wheat,1994,135.5
+India,Wheat,1995,145.3
+India,Wheat,1996,163.4
+India,Wheat,1997,152
+India,Wheat,1998,144.1
+India,Wheat,1999,148
+India,Wheat,2000,147.9
+India,Wheat,2001,139.5
+India,Wheat,2002,139.2
+India,Wheat,2003,149.8
+India,Wheat,2004,156.8
+India,Wheat,2005,188.5
+India,Wheat,2006,196
+India,Wheat,2007,241.8
+India,Wheat,2008,248.2
+India,Wheat,2009,246.5
+India,Wheat,2010,307.2
+India,Wheat,2011,328.2
+India,Wheat,2012,311
+India,Wheat,2013,271.3
+India,Wheat,2014,282.4
+India,Wheat,2015,284.9
+India,Wheat,2016,284.5
+India,Wheat,2017,307.8
+India,Wheat,2018,292.2
+India,Wheat,2019,301.3
+India,Wheat,2020,267
+India,Wheat,2021,307.6
+India,Wheat,2022,308.1
+India,Wheat,2023,299.4
+Indonesia,Rice,1991,161.9
+Indonesia,Rice,1992,162.4
+Indonesia,Rice,1993,147.3
+Indonesia,Rice,1994,180.9
+Indonesia,Rice,1995,208.4
+Indonesia,Rice,1996,205.7
+Indonesia,Rice,1997,186
+Indonesia,Rice,1998,93.9
+Indonesia,Rice,1999,154.6
+Indonesia,Rice,2000,127.1
+Indonesia,Rice,2001,112.3
+Indonesia,Rice,2002,133.9
+Indonesia,Rice,2003,140.5
+Indonesia,Rice,2004,175.9
+Indonesia,Rice,2005,210.1
+Indonesia,Rice,2006,231.7
+Indonesia,Rice,2007,277.4
+Indonesia,Rice,2008,280
+Indonesia,Rice,2009,207.7
+Indonesia,Rice,2010,299.3
+Indonesia,Rice,2011,876.6
+Indonesia,Rice,2012,875.8
+Indonesia,Rice,2013,739.2
+Indonesia,Rice,2014,699.8
+Indonesia,Rice,2015,688.7
+Indonesia,Rice,2016,703.2
+Indonesia,Rice,2017,384.8
+Indonesia,Rice,2018,364.9
+Indonesia,Rice,2019,371
+Indonesia,Rice,2020,355.8
+Indonesia,Rice,2021,334.6
+Indonesia,Rice,2022,349.7
+Indonesia,Rice,2023,389
+Indonesia,Wheat,2011,972.5
+Indonesia,Wheat,2012,914.5
+Indonesia,Wheat,2013,874.5
+Indonesia,Wheat,2014,827.5
+Indonesia,Wheat,2015,739.2
+Indonesia,Wheat,2016,761.6
+Indonesia,Wheat,2017,777.1
+Indonesia,Wheat,2018,753.3
+Indonesia,Wheat,2019,741.1
+Indonesia,Wheat,2020,868.5
+Indonesia,Wheat,2021,899.4
+Indonesia,Wheat,2022,917.7
+Indonesia,Wheat,2023,881.9
+Iran (Islamic Republic of),Rice,1991,779.6
+Iran (Islamic Republic of),Rice,1992,724.3
+Iran (Islamic Republic of),Rice,1993,508.3
+Iran (Islamic Republic of),Rice,1994,539.1
+Iran (Islamic Republic of),Rice,1995,911.4
+Iran (Islamic Republic of),Rice,1996,485.3
+Iran (Islamic Republic of),Rice,1997,394.7
+Iran (Islamic Republic of),Rice,1998,679.8
+Iran (Islamic Republic of),Rice,1999,746.5
+Iran (Islamic Republic of),Rice,2000,339
+Iran (Islamic Republic of),Rice,2001,387
+Iran (Islamic Republic of),Rice,2002,437.8
+Iran (Islamic Republic of),Rice,2003,383.3
+Iran (Islamic Republic of),Rice,2004,477.6
+Iran (Islamic Republic of),Rice,2005,392.2
+Iran (Islamic Republic of),Rice,2006,982.4
+Iran (Islamic Republic of),Rice,2007,537.1
+Iran (Islamic Republic of),Rice,2008,1091.5
+Iran (Islamic Republic of),Rice,2009,652.4
+Iran (Islamic Republic of),Rice,2010,719.5
+Iran (Islamic Republic of),Rice,2011,895.7
+Iran (Islamic Republic of),Rice,2012,1005.1
+Iran (Islamic Republic of),Rice,2013,1276.3
+Iran (Islamic Republic of),Rice,2014,900.5
+Iran (Islamic Republic of),Rice,2015,910.6
+Iran (Islamic Republic of),Rice,2016,1158.9
+Iran (Islamic Republic of),Rice,2017,1195.8
+Iran (Islamic Republic of),Rice,2018,710.7
+Iran (Islamic Republic of),Rice,2019,729.7
+Iran (Islamic Republic of),Rice,2020,788.7
+Iran (Islamic Republic of),Rice,2021,900.2
+Iran (Islamic Republic of),Rice,2022,1164.1
+Iran (Islamic Republic of),Rice,2023,734.9
+Iran (Islamic Republic of),Wheat,1991,266.2
+Iran (Islamic Republic of),Wheat,1992,227.6
+Iran (Islamic Republic of),Wheat,1993,253.2
+Iran (Islamic Republic of),Wheat,1994,218.5
+Iran (Islamic Republic of),Wheat,1995,191.5
+Iran (Islamic Republic of),Wheat,1996,192.2
+Iran (Islamic Republic of),Wheat,1997,174.3
+Iran (Islamic Republic of),Wheat,1998,186.1
+Iran (Islamic Republic of),Wheat,1999,161.1
+Iran (Islamic Republic of),Wheat,2000,152.7
+Iran (Islamic Republic of),Wheat,2001,170.1
+Iran (Islamic Republic of),Wheat,2002,186.3
+Iran (Islamic Republic of),Wheat,2003,183
+Iran (Islamic Republic of),Wheat,2004,196.7
+Iran (Islamic Republic of),Wheat,2005,208.2
+Iran (Islamic Republic of),Wheat,2006,225.5
+Iran (Islamic Republic of),Wheat,2007,219.7
+Iran (Islamic Republic of),Wheat,2008,310.3
+Iran (Islamic Republic of),Wheat,2009,309.6
+Iran (Islamic Republic of),Wheat,2010,311
+Iran (Islamic Republic of),Wheat,2011,321.4
+Iran (Islamic Republic of),Wheat,2012,358.3
+Iran (Islamic Republic of),Wheat,2013,413.2
+Iran (Islamic Republic of),Wheat,2014,403.8
+Iran (Islamic Republic of),Wheat,2015,397.6
+Iran (Islamic Republic of),Wheat,2016,401.8
+Iran (Islamic Republic of),Wheat,2017,388.2
+Iran (Islamic Republic of),Wheat,2018,191.3
+Iran (Islamic Republic of),Wheat,2019,196.7
+Iran (Islamic Republic of),Wheat,2020,199.2
+Iran (Islamic Republic of),Wheat,2021,272.3
+Iran (Islamic Republic of),Wheat,2022,436.6
+Iran (Islamic Republic of),Wheat,2023,401.3
+Iraq,Rice,2003,281.6
+Iraq,Rice,2004,309.7
+Iraq,Rice,2005,441.6
+Iraq,Rice,2006,508.5
+Iraq,Rice,2007,717.4
+Iraq,Rice,2008,708.6
+Iraq,Rice,2009,935.4
+Iraq,Rice,2010,704.9
+Iraq,Rice,2011,612
+Iraq,Rice,2012,638
+Iraq,Rice,2013,651.8
+Iraq,Rice,2014,574.6
+Iraq,Rice,2015,567.1
+Iraq,Rice,2016,537.2
+Iraq,Rice,2017,560
+Iraq,Rice,2018,574.9
+Iraq,Rice,2019,676.8
+Iraq,Rice,2020,673.7
+Iraq,Rice,2021,560.7
+Iraq,Rice,2022,586.2
+Iraq,Rice,2023,657.5
+Iraq,Wheat,2003,120.7
+Iraq,Wheat,2004,178.9
+Iraq,Wheat,2005,254.8
+Iraq,Wheat,2006,305.1
+Iraq,Wheat,2007,430.4
+Iraq,Wheat,2008,488.2
+Iraq,Wheat,2009,590.8
+Iraq,Wheat,2010,547.9
+Iraq,Wheat,2011,585.5
+Iraq,Wheat,2012,588.3
+Iraq,Wheat,2013,596.1
+Iraq,Wheat,2014,499.1
+Iraq,Wheat,2015,460
+Iraq,Wheat,2016,403.6
+Iraq,Wheat,2017,349.7
+Iraq,Wheat,2018,366.1
+Iraq,Wheat,2019,366.3
+Iraq,Wheat,2020,358.2
+Iraq,Wheat,2021,302.8
+Iraq,Wheat,2022,311.7
+Iraq,Wheat,2023,355.8
+Ireland,Wheat,1991,185.1
+Ireland,Wheat,1992,185.5
+Ireland,Wheat,1993,161
+Ireland,Wheat,1994,137.6
+Ireland,Wheat,1995,184.4
+Ireland,Wheat,1996,150.4
+Ireland,Wheat,1997,118.3
+Ireland,Wheat,1998,113.9
+Ireland,Wheat,1999,115
+Ireland,Wheat,2000,94.8
+Ireland,Wheat,2001,105.7
+Ireland,Wheat,2002,91.3
+Ireland,Wheat,2003,135.4
+Ireland,Wheat,2004,134.1
+Ireland,Wheat,2005,130.6
+Ireland,Wheat,2006,153
+Ireland,Wheat,2007,275.1
+Ireland,Wheat,2008,200.7
+Ireland,Wheat,2009,145.9
+Ireland,Wheat,2010,210.7
+Ireland,Wheat,2011,227.4
+Ireland,Wheat,2012,283.4
+Ireland,Wheat,2013,207.6
+Ireland,Wheat,2014,260.9
+Ireland,Wheat,2015,143.1
+Ireland,Wheat,2016,154.6
+Ireland,Wheat,2017,168.2
+Ireland,Wheat,2018,240.3
+Ireland,Wheat,2019,166.7
+Ireland,Wheat,2020,197.4
+Ireland,Wheat,2021,215.6
+Ireland,Wheat,2022,327.5
+Ireland,Wheat,2023,227.2
+Israel,Wheat,1991,201.9
+Israel,Wheat,1992,187.9
+Israel,Wheat,1993,153.4
+Israel,Wheat,1994,152.8
+Israel,Wheat,1995,178
+Israel,Wheat,1996,258.5
+Israel,Wheat,1997,193.4
+Israel,Wheat,1998,148.9
+Israel,Wheat,1999,227.6
+Israel,Wheat,2000,132.6
+Israel,Wheat,2001,157.8
+Israel,Wheat,2002,141.9
+Israel,Wheat,2003,173.8
+Israel,Wheat,2004,197
+Israel,Wheat,2005,175.4
+Israel,Wheat,2006,184.5
+Israel,Wheat,2007,230.5
+Israel,Wheat,2008,275.1
+Israel,Wheat,2009,303.6
+Israel,Wheat,2010,256.5
+Israel,Wheat,2011,392.7
+Israel,Wheat,2012,324.2
+Israel,Wheat,2013,363.4
+Israel,Wheat,2014,360.3
+Israel,Wheat,2015,209.9
+Israel,Wheat,2016,215.1
+Israel,Wheat,2017,233.4
+Israel,Wheat,2018,283.8
+Israel,Wheat,2019,248.3
+Israel,Wheat,2020,252.4
+Israel,Wheat,2021,339
+Israel,Wheat,2022,424.2
+Israel,Wheat,2023,369.2
+Italy,Rice,1991,407.2
+Italy,Rice,1992,415.4
+Italy,Rice,1993,441.2
+Italy,Rice,1994,420.3
+Italy,Rice,1995,477.1
+Italy,Rice,1996,491.6
+Italy,Rice,1997,367.6
+Italy,Rice,1998,329.4
+Italy,Rice,1999,299.2
+Italy,Rice,2000,170.2
+Italy,Rice,2001,169.8
+Italy,Rice,2002,173
+Italy,Rice,2003,200.3
+Italy,Rice,2004,230.6
+Italy,Rice,2005,201.3
+Italy,Rice,2006,451.2
+Italy,Rice,2007,458.4
+Italy,Rice,2008,697
+Italy,Rice,2009,621.9
+Italy,Rice,2010,522.9
+Italy,Rice,2011,641.1
+Italy,Rice,2012,479.9
+Italy,Rice,2013,529.1
+Italy,Rice,2014,717.1
+Italy,Rice,2015,626.2
+Italy,Rice,2016,505.2
+Italy,Rice,2017,390.6
+Italy,Rice,2018,403.9
+Italy,Rice,2019,473.4
+Italy,Rice,2020,481.8
+Italy,Rice,2021,485
+Italy,Rice,2022,600.2
+Italy,Rice,2023,588.5
+Italy,Wheat,1991,325.6
+Italy,Wheat,1992,300.2
+Italy,Wheat,1993,260
+Italy,Wheat,1994,204.4
+Italy,Wheat,1995,239.8
+Italy,Wheat,1996,232.2
+Italy,Wheat,1997,210.3
+Italy,Wheat,1998,199.4
+Italy,Wheat,1999,161.4
+Italy,Wheat,2000,144.4
+Italy,Wheat,2001,157.3
+Italy,Wheat,2002,158.4
+Italy,Wheat,2003,192
+Italy,Wheat,2004,206.1
+Italy,Wheat,2005,163.2
+Italy,Wheat,2006,194.4
+Italy,Wheat,2007,332.2
+Italy,Wheat,2008,440.8
+Italy,Wheat,2009,253.7
+Italy,Wheat,2010,237.7
+Italy,Wheat,2011,360.9
+Italy,Wheat,2012,328.9
+Italy,Wheat,2013,333
+Italy,Wheat,2014,334.9
+Italy,Wheat,2015,215.9
+Italy,Wheat,2016,197.1
+Italy,Wheat,2017,212.1
+Italy,Wheat,2018,245.6
+Italy,Wheat,2019,243.3
+Italy,Wheat,2020,269.8
+Italy,Wheat,2021,394
+Italy,Wheat,2022,474.5
+Italy,Wheat,2023,374.2
+Jamaica,Rice,1991,278.1
+Jamaica,Rice,1992,252.6
+Jamaica,Rice,1993,239.7
+Jamaica,Rice,1994,255.4
+Jamaica,Rice,1995,241.3
+Jamaica,Rice,1996,497.9
+Jamaica,Rice,1997,565.5
+Jamaica,Rice,1998,594.5
+Jamaica,Rice,1999,777.3
+Jamaica,Rice,2000,1011
+Jamaica,Rice,2001,880.7
+Jamaica,Rice,2002,845.6
+Jamaica,Rice,2003,812.8
+Jamaica,Rice,2004,787.6
+Jamaica,Rice,2005,1089.1
+Jamaica,Rice,2006,1149.4
+Jamaica,Rice,2007,1254.3
+Jamaica,Rice,2008,1327.2
+Jamaica,Rice,2009,1271.4
+Jamaica,Rice,2010,1285.9
+Jamaica,Rice,2011,1539.9
+Jamaica,Rice,2012,972.9
+Jamaica,Rice,2013,769.7
+Jamaica,Rice,2014,1419.1
+Jamaica,Rice,2015,1204.4
+Jamaica,Rice,2016,1018.3
+Jamaica,Rice,2017,1073.1
+Jamaica,Rice,2018,1197.5
+Jamaica,Rice,2019,1139.9
+Jamaica,Rice,2020,1095.5
+Jamaica,Rice,2021,1081.7
+Jamaica,Rice,2022,1101.5
+Jamaica,Rice,2023,1188.4
+Japan,Rice,1991,2566.1
+Japan,Rice,1992,2785.9
+Japan,Rice,1993,3360.4
+Japan,Rice,1994,3338
+Japan,Rice,1995,3348.9
+Japan,Rice,1996,2845.2
+Japan,Rice,1997,2298.7
+Japan,Rice,1998,2214.2
+Japan,Rice,1999,2257.7
+Japan,Rice,2000,2231.7
+Japan,Rice,2001,1970.7
+Japan,Rice,2002,1888.8
+Japan,Rice,2003,2399.4
+Japan,Rice,2004,2290.7
+Japan,Rice,2005,2012.7
+Japan,Rice,2006,1864.4
+Japan,Rice,2007,1810.3
+Japan,Rice,2008,2046.3
+Japan,Rice,2009,2345.8
+Japan,Rice,2010,2388.6
+Japan,Rice,2011,2435
+Japan,Rice,2012,2872.1
+Japan,Rice,2013,2387.4
+Japan,Rice,2014,1912.9
+Japan,Rice,2015,1495.3
+Japan,Rice,2016,1884.3
+Japan,Rice,2017,2014.9
+Japan,Rice,2018,2184
+Japan,Rice,2019,2220
+Japan,Rice,2020,2225.9
+Japan,Rice,2021,1849.6
+Japan,Rice,2022,1413.2
+Japan,Rice,2023,1434.3
+Japan,Wheat,1991,1191
+Japan,Wheat,1992,1277.9
+Japan,Wheat,1993,1485.3
+Japan,Wheat,1994,1613.2
+Japan,Wheat,1995,1802.1
+Japan,Wheat,1996,1559.7
+Japan,Wheat,1997,1417.7
+Japan,Wheat,1998,1320.7
+Japan,Wheat,1999,1472
+Japan,Wheat,2000,1552.8
+Japan,Wheat,2001,1360.7
+Japan,Wheat,2002,1297.2
+Japan,Wheat,2003,1360.1
+Japan,Wheat,2004,1367.3
+Japan,Wheat,2005,1354.7
+Japan,Wheat,2006,1319.9
+Japan,Wheat,2007,674.1
+Japan,Wheat,2008,781.9
+Japan,Wheat,2009,944.4
+Japan,Wheat,2010,827.6
+Japan,Wheat,2011,633.4
+Japan,Wheat,2012,443.5
+Japan,Wheat,2013,324.5
+Japan,Wheat,2014,293.5
+Japan,Wheat,2015,279.1
+Japan,Wheat,2016,241.7
+Japan,Wheat,2017,286.3
+Japan,Wheat,2018,379.3
+Japan,Wheat,2019,375.7
+Japan,Wheat,2020,389
+Japan,Wheat,2021,410.5
+Japan,Wheat,2022,388.5
+Japan,Wheat,2023,331.2
+Jordan,Wheat,1991,215.9
+Jordan,Wheat,1992,195.6
+Jordan,Wheat,1993,168.9
+Jordan,Wheat,1994,180.3
+Jordan,Wheat,1995,209.9
+Jordan,Wheat,1996,237
+Jordan,Wheat,1997,239.8
+Jordan,Wheat,1998,165
+Jordan,Wheat,1999,234.1
+Jordan,Wheat,2000,160.8
+Jordan,Wheat,2001,222.9
+Jordan,Wheat,2002,236.1
+Jordan,Wheat,2003,227.8
+Jordan,Wheat,2004,269.3
+Jordan,Wheat,2005,281
+Jordan,Wheat,2006,283.2
+Jordan,Wheat,2007,267.3
+Jordan,Wheat,2008,586.8
+Jordan,Wheat,2009,418.3
+Jordan,Wheat,2010,510.1
+Jordan,Wheat,2011,425.1
+Jordan,Wheat,2012,563.8
+Jordan,Wheat,2013,530
+Jordan,Wheat,2014,615.5
+Jordan,Wheat,2015,491.5
+Jordan,Wheat,2016,550.1
+Jordan,Wheat,2017,608.2
+Jordan,Wheat,2018,553.9
+Jordan,Wheat,2019,563.2
+Jordan,Wheat,2020,519
+Jordan,Wheat,2021,578.7
+Jordan,Wheat,2022,603
+Jordan,Wheat,2023,589.7
+Kazakhstan,Rice,1994,132.2
+Kazakhstan,Rice,1995,208.5
+Kazakhstan,Rice,1996,269.9
+Kazakhstan,Rice,1997,199.8
+Kazakhstan,Rice,1998,174.7
+Kazakhstan,Rice,1999,121.9
+Kazakhstan,Rice,2000,199.5
+Kazakhstan,Rice,2001,205.1
+Kazakhstan,Rice,2002,202.5
+Kazakhstan,Rice,2003,220
+Kazakhstan,Rice,2004,238.9
+Kazakhstan,Rice,2005,256.7
+Kazakhstan,Rice,2006,166
+Kazakhstan,Rice,2007,198.4
+Kazakhstan,Rice,2008,268.3
+Kazakhstan,Rice,2009,309
+Kazakhstan,Rice,2010,316
+Kazakhstan,Rice,2011,236.2
+Kazakhstan,Rice,2012,246.8
+Kazakhstan,Rice,2013,244.7
+Kazakhstan,Rice,2014,229.2
+Kazakhstan,Rice,2015,263.5
+Kazakhstan,Rice,2016,178
+Kazakhstan,Rice,2017,167.4
+Kazakhstan,Rice,2018,168.9
+Kazakhstan,Rice,2019,177
+Kazakhstan,Rice,2020,165.9
+Kazakhstan,Rice,2021,200.7
+Kazakhstan,Rice,2022,195.8
+Kazakhstan,Rice,2023,320.6
+Kazakhstan,Wheat,1994,104.3
+Kazakhstan,Wheat,1995,91.3
+Kazakhstan,Wheat,1996,116.8
+Kazakhstan,Wheat,1997,96
+Kazakhstan,Wheat,1998,72.2
+Kazakhstan,Wheat,1999,50.5
+Kazakhstan,Wheat,2000,69
+Kazakhstan,Wheat,2001,77.2
+Kazakhstan,Wheat,2002,63.1
+Kazakhstan,Wheat,2003,80.7
+Kazakhstan,Wheat,2004,107.1
+Kazakhstan,Wheat,2005,97
+Kazakhstan,Wheat,2006,97.2
+Kazakhstan,Wheat,2007,136.9
+Kazakhstan,Wheat,2008,224.3
+Kazakhstan,Wheat,2009,174
+Kazakhstan,Wheat,2010,148.1
+Kazakhstan,Wheat,2011,197.8
+Kazakhstan,Wheat,2012,180.5
+Kazakhstan,Wheat,2013,207.1
+Kazakhstan,Wheat,2014,169
+Kazakhstan,Wheat,2015,150.3
+Kazakhstan,Wheat,2016,105.1
+Kazakhstan,Wheat,2017,117.4
+Kazakhstan,Wheat,2018,116.3
+Kazakhstan,Wheat,2019,160.9
+Kazakhstan,Wheat,2020,189.2
+Kazakhstan,Wheat,2021,222.3
+Kazakhstan,Wheat,2022,255.1
+Kazakhstan,Wheat,2023,203
+Kenya,Rice,1991,52.7
+Kenya,Rice,1992,49.5
+Kenya,Rice,1993,20.2
+Kenya,Rice,1994,93.6
+Kenya,Rice,1995,107.2
+Kenya,Rice,1996,104
+Kenya,Rice,1997,323.5
+Kenya,Rice,1998,291.9
+Kenya,Rice,1999,299.8
+Kenya,Rice,2000,299.9
+Kenya,Rice,2001,200.4
+Kenya,Rice,2002,143.4
+Kenya,Rice,2003,212.7
+Kenya,Rice,2004,328.4
+Kenya,Rice,2005,378.7
+Kenya,Rice,2006,415.3
+Kenya,Rice,2007,504.7
+Kenya,Rice,2008,528.1
+Kenya,Rice,2009,749.4
+Kenya,Rice,2010,757.2
+Kenya,Rice,2011,949.8
+Kenya,Rice,2012,727.1
+Kenya,Rice,2013,556.5
+Kenya,Rice,2014,537.2
+Kenya,Rice,2015,587.4
+Kenya,Rice,2016,550.6
+Kenya,Rice,2017,510.5
+Kenya,Rice,2018,493.1
+Kenya,Rice,2019,421.6
+Kenya,Rice,2020,366.4
+Kenya,Rice,2021,545.8
+Kenya,Rice,2022,542.2
+Kenya,Rice,2023,542.6
+Kenya,Wheat,1991,181.8
+Kenya,Wheat,1992,119.7
+Kenya,Wheat,1993,97.4
+Kenya,Wheat,1994,214.1
+Kenya,Wheat,1995,252.8
+Kenya,Wheat,1996,273.7
+Kenya,Wheat,1997,301.4
+Kenya,Wheat,1998,280
+Kenya,Wheat,1999,257.9
+Kenya,Wheat,2000,211
+Kenya,Wheat,2001,229.2
+Kenya,Wheat,2002,219
+Kenya,Wheat,2003,255.3
+Kenya,Wheat,2004,280
+Kenya,Wheat,2005,241
+Kenya,Wheat,2006,270.4
+Kenya,Wheat,2007,424.7
+Kenya,Wheat,2008,460.2
+Kenya,Wheat,2009,379.7
+Kenya,Wheat,2010,367.7
+Kenya,Wheat,2011,339.8
+Kenya,Wheat,2012,428.5
+Kenya,Wheat,2013,434.8
+Kenya,Wheat,2014,397.5
+Kenya,Wheat,2015,362.8
+Kenya,Wheat,2016,366.3
+Kenya,Wheat,2017,374.3
+Kenya,Wheat,2018,390.9
+Kenya,Wheat,2019,375.9
+Kenya,Wheat,2020,344
+Kenya,Wheat,2021,392
+Kenya,Wheat,2022,506.6
+Kenya,Wheat,2023,360.7
+Kuwait,Wheat,2014,878.6
+Kuwait,Wheat,2015,831
+Kuwait,Wheat,2016,628.9
+Kuwait,Wheat,2017,824.1
+Kuwait,Wheat,2018,827.9
+Kuwait,Wheat,2019,642.3
+Kuwait,Wheat,2020,816.4
+Kuwait,Wheat,2021,828.8
+Kuwait,Wheat,2022,816.3
+Kuwait,Wheat,2023,813.8
+Kyrgyzstan,Rice,1998,309.7
+Kyrgyzstan,Rice,1999,276.2
+Kyrgyzstan,Rice,2000,356
+Kyrgyzstan,Rice,2001,390.4
+Kyrgyzstan,Rice,2002,431.3
+Kyrgyzstan,Rice,2003,509.1
+Kyrgyzstan,Rice,2004,463.3
+Kyrgyzstan,Rice,2005,649.3
+Kyrgyzstan,Rice,2006,952.8
+Kyrgyzstan,Rice,2007,1011.8
+Kyrgyzstan,Rice,2008,1266.4
+Kyrgyzstan,Rice,2009,1504.7
+Kyrgyzstan,Rice,2010,1207.8
+Kyrgyzstan,Rice,2011,1349.1
+Kyrgyzstan,Rice,2012,1533.5
+Kyrgyzstan,Rice,2013,1456.9
+Kyrgyzstan,Rice,2014,1469.8
+Kyrgyzstan,Rice,2015,1197.1
+Kyrgyzstan,Rice,2016,1026.2
+Kyrgyzstan,Rice,2017,958.7
+Kyrgyzstan,Rice,2018,970
+Kyrgyzstan,Rice,2019,922.9
+Kyrgyzstan,Rice,2020,952.8
+Kyrgyzstan,Rice,2021,1037.9
+Kyrgyzstan,Rice,2022,1015.9
+Kyrgyzstan,Rice,2023,1573.5
+Kyrgyzstan,Wheat,1998,118.7
+Kyrgyzstan,Wheat,1999,118.7
+Kyrgyzstan,Wheat,2000,109.6
+Kyrgyzstan,Wheat,2001,121.6
+Kyrgyzstan,Wheat,2002,100.9
+Kyrgyzstan,Wheat,2003,89.4
+Kyrgyzstan,Wheat,2004,137.4
+Kyrgyzstan,Wheat,2005,153.6
+Kyrgyzstan,Wheat,2006,137.1
+Kyrgyzstan,Wheat,2007,232.9
+Kyrgyzstan,Wheat,2008,389.8
+Kyrgyzstan,Wheat,2009,202.1
+Kyrgyzstan,Wheat,2010,155.6
+Kyrgyzstan,Wheat,2011,278.4
+Kyrgyzstan,Wheat,2012,271.4
+Kyrgyzstan,Wheat,2013,290.6
+Kyrgyzstan,Wheat,2014,262.3
+Kyrgyzstan,Wheat,2015,234.4
+Kyrgyzstan,Wheat,2016,168.7
+Kyrgyzstan,Wheat,2017,179
+Kyrgyzstan,Wheat,2018,182.4
+Kyrgyzstan,Wheat,2019,188.8
+Kyrgyzstan,Wheat,2020,208.1
+Kyrgyzstan,Wheat,2021,311.1
+Kyrgyzstan,Wheat,2022,303.1
+Kyrgyzstan,Wheat,2023,243
+Lao People's Democratic Republic,Rice,1995,177.4
+Lao People's Democratic Republic,Rice,1996,190
+Lao People's Democratic Republic,Rice,1997,309.5
+Lao People's Democratic Republic,Rice,1998,178
+Lao People's Democratic Republic,Rice,1999,116.2
+Lao People's Democratic Republic,Rice,2000,107.8
+Lao People's Democratic Republic,Rice,2001,100.5
+Lao People's Democratic Republic,Rice,2002,99.4
+Lao People's Democratic Republic,Rice,2003,102.1
+Lao People's Democratic Republic,Rice,2004,109.6
+Lao People's Democratic Republic,Rice,2005,115.1
+Lao People's Democratic Republic,Rice,2006,142.6
+Lao People's Democratic Republic,Rice,2007,175.6
+Lao People's Democratic Republic,Rice,2008,232.4
+Lao People's Democratic Republic,Rice,2009,249.9
+Lao People's Democratic Republic,Rice,2010,288.4
+Lao People's Democratic Republic,Rice,2011,288.3
+Lao People's Democratic Republic,Rice,2012,253.4
+Lao People's Democratic Republic,Rice,2013,317.6
+Lao People's Democratic Republic,Rice,2014,329.3
+Lao People's Democratic Republic,Rice,2015,335.7
+Lao People's Democratic Republic,Rice,2016,350.2
+Lao People's Democratic Republic,Rice,2017,338.5
+Lao People's Democratic Republic,Rice,2018,339.2
+Lao People's Democratic Republic,Rice,2019,331.1
+Lao People's Democratic Republic,Rice,2020,315.4
+Lao People's Democratic Republic,Rice,2021,276.6
+Lao People's Democratic Republic,Rice,2022,184.1
+Lao People's Democratic Republic,Rice,2023,129.1
+Latvia,Wheat,1992,129
+Latvia,Wheat,1993,72.6
+Latvia,Wheat,1994,102.7
+Latvia,Wheat,1995,132.7
+Latvia,Wheat,1996,172.5
+Latvia,Wheat,1997,136
+Latvia,Wheat,1998,108.5
+Latvia,Wheat,1999,102.5
+Latvia,Wheat,2000,100.6
+Latvia,Wheat,2001,94
+Latvia,Wheat,2002,97.1
+Latvia,Wheat,2003,110.2
+Latvia,Wheat,2004,125.9
+Latvia,Wheat,2005,109.8
+Latvia,Wheat,2006,139.2
+Latvia,Wheat,2007,256.9
+Latvia,Wheat,2008,226.7
+Latvia,Wheat,2009,158.2
+Latvia,Wheat,2010,218.7
+Latvia,Wheat,2011,277.3
+Latvia,Wheat,2012,272.5
+Latvia,Wheat,2013,243.7
+Latvia,Wheat,2014,205.6
+Latvia,Wheat,2015,164.1
+Latvia,Wheat,2016,149.3
+Latvia,Wheat,2017,167.2
+Latvia,Wheat,2018,203.1
+Latvia,Wheat,2019,182.2
+Latvia,Wheat,2020,194.6
+Latvia,Wheat,2021,238.9
+Latvia,Wheat,2022,304.6
+Latvia,Wheat,2023,228.9
+Lebanon,Wheat,1991,71.5
+Lebanon,Wheat,1992,128.3
+Lebanon,Wheat,1993,157.1
+Lebanon,Wheat,1994,202.4
+Lebanon,Wheat,1995,246.7
+Lebanon,Wheat,1996,270.5
+Lebanon,Wheat,1997,279.3
+Lebanon,Wheat,1998,240.7
+Lebanon,Wheat,1999,248.7
+Lebanon,Wheat,2000,287.2
+Lebanon,Wheat,2001,283.3
+Lebanon,Wheat,2002,269.3
+Lebanon,Wheat,2003,215.6
+Lebanon,Wheat,2004,242.1
+Lebanon,Wheat,2005,258.7
+Lebanon,Wheat,2006,298.5
+Lebanon,Wheat,2007,311.8
+Lebanon,Wheat,2008,344.9
+Lebanon,Wheat,2009,364.8
+Lebanon,Wheat,2010,324.6
+Lebanon,Wheat,2011,343.2
+Lebanon,Wheat,2012,391.4
+Lebanon,Wheat,2013,391.4
+Lebanon,Wheat,2014,391.4
+Lebanon,Wheat,2015,232.2
+Lebanon,Wheat,2016,391.4
+Lebanon,Wheat,2017,391.4
+Lebanon,Wheat,2018,391.4
+Lebanon,Wheat,2019,382.3
+Lebanon,Wheat,2020,238.6
+Lebanon,Wheat,2021,104
+Lebanon,Wheat,2022,42.2
+Lebanon,Wheat,2023,7.6
+Lesotho,Wheat,2020,316.3
+Lesotho,Wheat,2021,395.2
+Lesotho,Wheat,2022,387.6
+Lesotho,Wheat,2023,345
+Lithuania,Wheat,1993,129.5
+Lithuania,Wheat,1994,46.5
+Lithuania,Wheat,1995,121.2
+Lithuania,Wheat,1996,161.2
+Lithuania,Wheat,1997,157.5
+Lithuania,Wheat,1998,120
+Lithuania,Wheat,1999,91.4
+Lithuania,Wheat,2000,103.5
+Lithuania,Wheat,2001,104.5
+Lithuania,Wheat,2002,109.9
+Lithuania,Wheat,2003,130.7
+Lithuania,Wheat,2004,130.2
+Lithuania,Wheat,2005,117.9
+Lithuania,Wheat,2006,161.2
+Lithuania,Wheat,2007,271.8
+Lithuania,Wheat,2008,275.3
+Lithuania,Wheat,2009,161.1
+Lithuania,Wheat,2010,214.6
+Lithuania,Wheat,2011,286.7
+Lithuania,Wheat,2012,272.8
+Lithuania,Wheat,2013,238.1
+Lithuania,Wheat,2014,208.9
+Lithuania,Wheat,2015,179.9
+Lithuania,Wheat,2016,160.4
+Lithuania,Wheat,2017,175
+Lithuania,Wheat,2018,202.8
+Lithuania,Wheat,2019,182.6
+Lithuania,Wheat,2020,192.9
+Lithuania,Wheat,2021,238.6
+Lithuania,Wheat,2022,333.8
+Lithuania,Wheat,2023,248.4
+Luxembourg,Wheat,2000,120.7
+Luxembourg,Wheat,2001,121.7
+Luxembourg,Wheat,2002,118.6
+Luxembourg,Wheat,2003,151.2
+Luxembourg,Wheat,2004,146.6
+Luxembourg,Wheat,2005,143.4
+Luxembourg,Wheat,2006,158.4
+Luxembourg,Wheat,2007,278.3
+Luxembourg,Wheat,2008,216.1
+Luxembourg,Wheat,2009,139.3
+Luxembourg,Wheat,2010,210.6
+Luxembourg,Wheat,2011,252.3
+Luxembourg,Wheat,2012,296.5
+Luxembourg,Wheat,2013,222.5
+Luxembourg,Wheat,2014,198.2
+Luxembourg,Wheat,2015,173
+Luxembourg,Wheat,2016,158.7
+Luxembourg,Wheat,2017,169.5
+Luxembourg,Wheat,2018,211.7
+Luxembourg,Wheat,2019,177.1
+Luxembourg,Wheat,2020,196.2
+Luxembourg,Wheat,2021,202.5
+Luxembourg,Wheat,2022,189.8
+Luxembourg,Wheat,2023,195.4
+Madagascar,Rice,1991,119.9
+Madagascar,Rice,1992,187.8
+Madagascar,Rice,1993,245.6
+Madagascar,Rice,1994,211.3
+Madagascar,Rice,1995,170
+Madagascar,Rice,1996,179.3
+Madagascar,Rice,1997,168.5
+Madagascar,Rice,1998,196.6
+Madagascar,Rice,1999,175.1
+Madagascar,Rice,2000,190.6
+Madagascar,Rice,2001,163.6
+Madagascar,Rice,2002,156.5
+Madagascar,Rice,2003,163.4
+Madagascar,Rice,2004,158.2
+Madagascar,Rice,2005,194.1
+Madagascar,Rice,2006,225
+Madagascar,Rice,2007,342.4
+Madagascar,Rice,2008,314.9
+Madagascar,Rice,2009,314.4
+Madagascar,Rice,2010,279.9
+Madagascar,Rice,2011,315.8
+Madagascar,Rice,2012,287.7
+Madagascar,Rice,2013,306.3
+Madagascar,Rice,2014,272.6
+Madagascar,Rice,2015,200.9
+Madagascar,Rice,2016,184.7
+Madagascar,Rice,2017,219.5
+Madagascar,Rice,2018,205.8
+Madagascar,Rice,2019,267
+Madagascar,Rice,2020,303.1
+Madagascar,Rice,2021,347.3
+Madagascar,Rice,2022,336.2
+Madagascar,Rice,2023,325.5
+Madagascar,Wheat,1991,244.6
+Madagascar,Wheat,1997,225.9
+Madagascar,Wheat,1998,220.5
+Madagascar,Wheat,1999,198.9
+Madagascar,Wheat,2000,184.7
+Madagascar,Wheat,2004,85
+Madagascar,Wheat,2005,87.7
+Madagascar,Wheat,2006,429.6
+Madagascar,Wheat,2007,613.8
+Madagascar,Wheat,2008,775.9
+Madagascar,Wheat,2009,978.4
+Madagascar,Wheat,2010,647.9
+Madagascar,Wheat,2011,752.5
+Madagascar,Wheat,2012,685.5
+Madagascar,Wheat,2013,729.8
+Madagascar,Wheat,2014,649.4
+Madagascar,Wheat,2015,478.7
+Madagascar,Wheat,2016,440.1
+Madagascar,Wheat,2017,522.9
+Madagascar,Wheat,2018,490.3
+Madagascar,Wheat,2019,481
+Madagascar,Wheat,2020,458.7
+Madagascar,Wheat,2021,461.9
+Madagascar,Wheat,2022,452.2
+Madagascar,Wheat,2023,411.2
+Malawi,Rice,1996,720.3
+Malawi,Rice,1997,557.7
+Malawi,Rice,1998,729.2
+Malawi,Rice,1999,727.5
+Malawi,Rice,2000,594.4
+Malawi,Rice,2001,632.8
+Malawi,Rice,2002,648.4
+Malawi,Rice,2003,472.8
+Malawi,Rice,2004,583.4
+Malawi,Rice,2005,717.8
+Malawi,Rice,2006,749.9
+Malawi,Rice,2007,671.6
+Malawi,Rice,2008,1067.4
+Malawi,Rice,2009,1208.9
+Malawi,Rice,2010,1089
+Malawi,Rice,2011,1047
+Malawi,Rice,2012,1131.5
+Malawi,Rice,2013,967.6
+Malawi,Rice,2014,966.1
+Malawi,Rice,2015,876.6
+Malawi,Rice,2016,934.7
+Malawi,Rice,2017,904.3
+Malawi,Rice,2018,1078.5
+Malawi,Rice,2019,1231.5
+Malawi,Rice,2020,1519.7
+Malawi,Rice,2021,1590.3
+Malawi,Rice,2022,1973.3
+Malawi,Rice,2023,2103.6
+Malawi,Wheat,2004,271.1
+Malawi,Wheat,2005,346.6
+Malawi,Wheat,2006,383.3
+Malawi,Wheat,2007,262.1
+Malawi,Wheat,2008,632.1
+Malawi,Wheat,2009,642.3
+Malawi,Wheat,2010,441.7
+Malawi,Wheat,2011,374
+Malawi,Wheat,2012,421.3
+Malawi,Wheat,2013,565.1
+Malawi,Wheat,2014,435.4
+Malawi,Wheat,2015,463.9
+Malawi,Wheat,2016,584
+Malawi,Wheat,2017,342.1
+Malawi,Wheat,2018,369.4
+Malawi,Wheat,2019,555
+Malawi,Wheat,2020,513.6
+Malawi,Wheat,2021,657.8
+Malawi,Wheat,2022,553.8
+Malawi,Wheat,2023,446.4
+Malaysia,Rice,2003,190
+Malaysia,Rice,2004,157.9
+Malaysia,Rice,2005,163.7
+Malaysia,Rice,2006,177.2
+Malaysia,Rice,2007,189.1
+Malaysia,Rice,2008,224.8
+Malaysia,Rice,2009,212.8
+Malaysia,Rice,2010,232.8
+Malaysia,Rice,2011,245.1
+Malaysia,Rice,2012,242.8
+Malaysia,Rice,2013,238
+Malaysia,Rice,2014,366.7
+Malaysia,Rice,2015,307.3
+Malaysia,Rice,2016,289.3
+Malaysia,Rice,2017,279
+Malaysia,Rice,2018,297.4
+Malaysia,Rice,2019,289.7
+Malaysia,Rice,2020,285.5
+Malaysia,Rice,2021,289.6
+Malaysia,Rice,2022,272.7
+Malaysia,Rice,2023,270.4
+Mali,Rice,1991,223.3
+Mali,Rice,1992,249.3
+Mali,Rice,1993,300.2
+Mali,Rice,1994,156.7
+Mali,Rice,1995,236.4
+Mali,Rice,1996,205.3
+Mali,Rice,1997,188.5
+Mali,Rice,1998,186.5
+Mali,Rice,1999,178.7
+Mali,Rice,2000,154.5
+Mali,Rice,2001,165.1
+Mali,Rice,2002,177.9
+Mali,Rice,2003,208.2
+Mali,Rice,2004,208.2
+Mali,Rice,2005,274.9
+Mali,Rice,2006,262
+Mali,Rice,2007,235.8
+Mali,Rice,2008,339.4
+Mali,Rice,2009,315.6
+Mali,Rice,2010,373.5
+Mali,Rice,2011,415.4
+Mali,Rice,2012,329.1
+Mali,Rice,2013,277.3
+Mali,Rice,2014,307.4
+Mali,Rice,2015,260.3
+Mali,Rice,2016,291.9
+Mali,Rice,2017,276.5
+Mali,Rice,2018,298.6
+Mali,Rice,2019,247.1
+Mali,Rice,2020,270.2
+Mali,Rice,2021,298.2
+Mali,Rice,2022,298.4
+Mali,Rice,2023,308.7
+Mali,Wheat,2004,154.7
+Mali,Wheat,2005,272.5
+Mali,Wheat,2006,227.2
+Mali,Wheat,2007,220.1
+Mali,Wheat,2008,282.6
+Mali,Wheat,2009,298.1
+Mali,Wheat,2010,313.6
+Mali,Wheat,2011,424.4
+Mali,Wheat,2012,383.4
+Mali,Wheat,2013,415.4
+Mali,Wheat,2014,421.1
+Mali,Wheat,2015,302.5
+Mali,Wheat,2016,305.3
+Mali,Wheat,2017,325.3
+Mali,Wheat,2018,362
+Mali,Wheat,2019,347.8
+Mali,Wheat,2020,358.7
+Mali,Wheat,2021,359.8
+Mali,Wheat,2022,322.4
+Mali,Wheat,2023,338.8
+Malta,Wheat,1999,451.2
+Malta,Wheat,2004,536.4
+Malta,Wheat,2005,554.6
+Malta,Wheat,2006,623.3
+Malta,Wheat,2007,905.7
+Malta,Wheat,2008,761
+Malta,Wheat,2009,855.7
+Malta,Wheat,2010,701.7
+Malta,Wheat,2011,711.6
+Malta,Wheat,2012,808.1
+Malta,Wheat,2013,897.2
+Malta,Wheat,2014,771.4
+Malta,Wheat,2015,835
+Malta,Wheat,2016,877
+Malta,Wheat,2017,828.4
+Malta,Wheat,2018,845.9
+Malta,Wheat,2019,805.6
+Malta,Wheat,2020,850.8
+Malta,Wheat,2021,965.5
+Malta,Wheat,2022,852.3
+Malta,Wheat,2023,963.8
+Mexico,Rice,1991,202.4
+Mexico,Rice,1992,183.2
+Mexico,Rice,1993,174.6
+Mexico,Rice,1994,203.8
+Mexico,Rice,1995,166.1
+Mexico,Rice,1996,212.7
+Mexico,Rice,1997,191.5
+Mexico,Rice,1998,179.6
+Mexico,Rice,1999,185.7
+Mexico,Rice,2000,155.2
+Mexico,Rice,2001,158.5
+Mexico,Rice,2002,169.8
+Mexico,Rice,2003,154
+Mexico,Rice,2004,161
+Mexico,Rice,2005,174.7
+Mexico,Rice,2006,174.9
+Mexico,Rice,2007,190
+Mexico,Rice,2008,325.8
+Mexico,Rice,2009,254.7
+Mexico,Rice,2010,251.4
+Mexico,Rice,2011,303.3
+Mexico,Rice,2012,286.6
+Mexico,Rice,2013,306.5
+Mexico,Rice,2014,298.5
+Mexico,Rice,2015,226.7
+Mexico,Rice,2016,205.8
+Mexico,Rice,2017,217.7
+Mexico,Rice,2018,232.9
+Mexico,Rice,2019,236.1
+Mexico,Rice,2020,232.1
+Mexico,Rice,2021,257.4
+Mexico,Rice,2022,297.8
+Mexico,Rice,2023,330.2
+Mexico,Wheat,1991,194.1
+Mexico,Wheat,1992,198.7
+Mexico,Wheat,1993,197.4
+Mexico,Wheat,1994,181
+Mexico,Wheat,1995,140.7
+Mexico,Wheat,1996,233.6
+Mexico,Wheat,1997,166.6
+Mexico,Wheat,1998,150.5
+Mexico,Wheat,1999,143.2
+Mexico,Wheat,2000,155.2
+Mexico,Wheat,2001,131.1
+Mexico,Wheat,2002,125.8
+Mexico,Wheat,2003,131.4
+Mexico,Wheat,2004,147
+Mexico,Wheat,2005,149
+Mexico,Wheat,2006,153.8
+Mexico,Wheat,2007,189.7
+Mexico,Wheat,2008,330.6
+Mexico,Wheat,2009,214
+Mexico,Wheat,2010,213.3
+Mexico,Wheat,2011,289.4
+Mexico,Wheat,2012,274
+Mexico,Wheat,2013,278.1
+Mexico,Wheat,2014,255.3
+Mexico,Wheat,2015,240.9
+Mexico,Wheat,2016,196.1
+Mexico,Wheat,2017,200.4
+Mexico,Wheat,2018,212.2
+Mexico,Wheat,2019,206.2
+Mexico,Wheat,2020,223.6
+Mexico,Wheat,2021,266.4
+Mexico,Wheat,2022,403.6
+Mexico,Wheat,2023,451
+Mongolia,Wheat,1993,153.8
+Mongolia,Wheat,1994,136.6
+Mongolia,Wheat,1995,128.4
+Mongolia,Wheat,1996,217.9
+Mongolia,Wheat,1997,129.2
+Mongolia,Wheat,1998,120.6
+Mongolia,Wheat,1999,90.2
+Mongolia,Wheat,2000,94.9
+Mongolia,Wheat,2001,98.6
+Mongolia,Wheat,2002,110.6
+Mongolia,Wheat,2003,115.4
+Mongolia,Wheat,2004,125.7
+Mongolia,Wheat,2005,135.2
+Mongolia,Wheat,2006,142.4
+Mongolia,Wheat,2007,153.8
+Mongolia,Wheat,2008,300.2
+Mongolia,Wheat,2009,323.4
+Mongolia,Wheat,2010,365.3
+Mongolia,Wheat,2011,374.7
+Mongolia,Wheat,2012,284.5
+Mongolia,Wheat,2013,248.7
+Mongolia,Wheat,2014,264
+Mongolia,Wheat,2015,281
+Mongolia,Wheat,2016,197.9
+Mongolia,Wheat,2017,222
+Mongolia,Wheat,2018,249
+Mongolia,Wheat,2019,258.5
+Mongolia,Wheat,2020,268.2
+Mongolia,Wheat,2021,284.2
+Mongolia,Wheat,2022,276.3
+Mongolia,Wheat,2023,300.2
+Morocco,Rice,1991,436.5
+Morocco,Rice,1992,445.1
+Morocco,Rice,1993,408.7
+Morocco,Rice,1994,412.9
+Morocco,Rice,1995,445
+Morocco,Rice,1996,436
+Morocco,Rice,1997,293.9
+Morocco,Rice,1998,291.5
+Morocco,Rice,1999,286.8
+Morocco,Rice,2000,240.1
+Morocco,Rice,2001,213.8
+Morocco,Rice,2002,223.7
+Morocco,Rice,2003,275.1
+Morocco,Rice,2004,307
+Morocco,Rice,2005,328.1
+Morocco,Rice,2006,340.9
+Morocco,Rice,2007,423
+Morocco,Rice,2008,485.6
+Morocco,Rice,2009,411.9
+Morocco,Rice,2010,388.6
+Morocco,Rice,2011,417.9
+Morocco,Rice,2012,388
+Morocco,Rice,2013,399.9
+Morocco,Rice,2014,364.4
+Morocco,Rice,2015,268.7
+Morocco,Rice,2016,296.5
+Morocco,Rice,2017,290.3
+Morocco,Rice,2018,305.9
+Morocco,Rice,2019,304.9
+Morocco,Rice,2020,333.4
+Morocco,Rice,2021,378.3
+Morocco,Rice,2022,344.5
+Morocco,Rice,2023,318.6
+Morocco,Wheat,1991,269.9
+Morocco,Wheat,1992,316.2
+Morocco,Wheat,1993,293.6
+Morocco,Wheat,1994,259.7
+Morocco,Wheat,1995,340.7
+Morocco,Wheat,1996,266.2
+Morocco,Wheat,1997,263.5
+Morocco,Wheat,1998,255.1
+Morocco,Wheat,1999,251.9
+Morocco,Wheat,2000,241.9
+Morocco,Wheat,2001,222.1
+Morocco,Wheat,2002,226.8
+Morocco,Wheat,2003,260.1
+Morocco,Wheat,2004,269.5
+Morocco,Wheat,2005,284.3
+Morocco,Wheat,2006,251.3
+Morocco,Wheat,2007,334.5
+Morocco,Wheat,2008,407.7
+Morocco,Wheat,2009,297.9
+Morocco,Wheat,2010,305.3
+Morocco,Wheat,2011,305.3
+Morocco,Wheat,2012,319.9
+Morocco,Wheat,2013,299.8
+Morocco,Wheat,2014,296.2
+Morocco,Wheat,2015,242.7
+Morocco,Wheat,2016,272.2
+Morocco,Wheat,2017,266.3
+Morocco,Wheat,2018,253.9
+Morocco,Wheat,2019,243.3
+Morocco,Wheat,2020,270.6
+Morocco,Wheat,2021,311.5
+Morocco,Wheat,2022,399.2
+Morocco,Wheat,2023,385.9
+Mozambique,Rice,1993,149.7
+Mozambique,Rice,1994,165.6
+Mozambique,Rice,1995,138.5
+Mozambique,Rice,1996,221.4
+Mozambique,Rice,1997,173.3
+Mozambique,Rice,1998,168.4
+Mozambique,Rice,1999,172.2
+Mozambique,Rice,2000,91.9
+Mozambique,Rice,2001,94.2
+Mozambique,Rice,2002,105.6
+Mozambique,Rice,2003,84.1
+Mozambique,Rice,2004,143.9
+Mozambique,Rice,2005,160.4
+Mozambique,Rice,2006,157.5
+Mozambique,Rice,2007,193.5
+Mozambique,Rice,2008,256.9
+Mozambique,Rice,2009,212.8
+Mozambique,Rice,2010,149.6
+Mozambique,Rice,2011,208.6
+Mozambique,Rice,2012,233.8
+Mozambique,Rice,2013,216.6
+Mozambique,Rice,2014,200.5
+Mozambique,Rice,2015,729.2
+Mozambique,Rice,2016,699.5
+Mozambique,Rice,2017,753.8
+Mozambique,Rice,2018,883.2
+Mozambique,Rice,2019,1017.5
+Mozambique,Rice,2020,737.2
+Mozambique,Rice,2021,848.7
+Mozambique,Rice,2022,869.7
+Mozambique,Rice,2023,878.7
+Mozambique,Wheat,2004,277.5
+Mozambique,Wheat,2005,302.7
+Mozambique,Wheat,2006,291
+Mozambique,Wheat,2007,322.2
+Mozambique,Wheat,2008,427.8
+Mozambique,Wheat,2009,354.3
+Mozambique,Wheat,2010,249
+Mozambique,Wheat,2011,347.4
+Mozambique,Wheat,2012,389.2
+Mozambique,Wheat,2013,360.6
+Mozambique,Wheat,2014,333.9
+Mozambique,Wheat,2015,766.2
+Mozambique,Wheat,2016,668.9
+Mozambique,Wheat,2017,714.1
+Mozambique,Wheat,2018,836.8
+Mozambique,Wheat,2019,966.6
+Mozambique,Wheat,2020,669.4
+Mozambique,Wheat,2021,780
+Mozambique,Wheat,2022,861.2
+Mozambique,Wheat,2023,907.5
+Namibia,Wheat,1991,212.6
+Namibia,Wheat,1992,235.3
+Namibia,Wheat,1993,205.3
+Namibia,Wheat,1994,199.4
+Namibia,Wheat,1995,195.2
+Namibia,Wheat,1996,179.3
+Namibia,Wheat,1997,194.2
+Namibia,Wheat,1998,193.6
+Namibia,Wheat,1999,175.1
+Namibia,Wheat,2000,180.3
+Namibia,Wheat,2001,163.7
+Namibia,Wheat,2002,187.3
+Namibia,Wheat,2003,244.6
+Namibia,Wheat,2004,284.4
+Namibia,Wheat,2005,275.2
+Namibia,Wheat,2006,320.5
+Namibia,Wheat,2007,338.8
+Namibia,Wheat,2008,309.7
+Namibia,Wheat,2009,325.2
+Namibia,Wheat,2010,439.3
+Namibia,Wheat,2011,476
+Namibia,Wheat,2012,465.9
+Namibia,Wheat,2013,418.1
+Namibia,Wheat,2014,391
+Namibia,Wheat,2015,344.9
+Namibia,Wheat,2016,329.7
+Namibia,Wheat,2017,389
+Namibia,Wheat,2018,344.9
+Namibia,Wheat,2019,361.3
+Namibia,Wheat,2020,331.4
+Namibia,Wheat,2021,458.2
+Namibia,Wheat,2022,493.9
+Namibia,Wheat,2023,506.3
+Nepal,Rice,1991,102.6
+Nepal,Rice,1992,127.3
+Nepal,Rice,1993,126.2
+Nepal,Rice,1994,125.7
+Nepal,Rice,1995,106.8
+Nepal,Rice,1996,121.2
+Nepal,Rice,1997,129.6
+Nepal,Rice,1998,126
+Nepal,Rice,1999,108.2
+Nepal,Rice,2000,128.6
+Nepal,Rice,2001,106
+Nepal,Rice,2002,119.7
+Nepal,Rice,2003,123.8
+Nepal,Rice,2004,140.5
+Nepal,Rice,2005,150.9
+Nepal,Rice,2006,150.1
+Nepal,Rice,2007,167.7
+Nepal,Rice,2008,179.8
+Nepal,Rice,2009,236.3
+Nepal,Rice,2010,292.5
+Nepal,Rice,2011,279.4
+Nepal,Rice,2012,249.9
+Nepal,Rice,2013,252.7
+Nepal,Rice,2014,253.8
+Nepal,Rice,2015,265.2
+Nepal,Rice,2016,260.6
+Nepal,Rice,2017,258.3
+Nepal,Rice,2018,249.7
+Nepal,Rice,2019,262.4
+Nepal,Rice,2020,262.5
+Nepal,Rice,2021,296.8
+Nepal,Rice,2022,286.8
+Nepal,Rice,2023,296.9
+Nepal,Wheat,1991,123.3
+Nepal,Wheat,1992,114.2
+Nepal,Wheat,1993,117.8
+Nepal,Wheat,1994,117
+Nepal,Wheat,1995,113.3
+Nepal,Wheat,1996,122.4
+Nepal,Wheat,1997,136.2
+Nepal,Wheat,1998,119.1
+Nepal,Wheat,1999,124.7
+Nepal,Wheat,2000,133.8
+Nepal,Wheat,2001,130.6
+Nepal,Wheat,2002,126
+Nepal,Wheat,2003,129.8
+Nepal,Wheat,2004,145.9
+Nepal,Wheat,2005,165.2
+Nepal,Wheat,2006,164.3
+Nepal,Wheat,2007,205.1
+Nepal,Wheat,2008,220.5
+Nepal,Wheat,2009,219.4
+Nepal,Wheat,2010,270.1
+Nepal,Wheat,2011,292.2
+Nepal,Wheat,2012,254.8
+Nepal,Wheat,2013,257
+Nepal,Wheat,2014,259.3
+Nepal,Wheat,2015,272.2
+Nepal,Wheat,2016,267.5
+Nepal,Wheat,2017,278.1
+Nepal,Wheat,2018,275.7
+Nepal,Wheat,2019,285
+Nepal,Wheat,2020,295.2
+Nepal,Wheat,2021,307.9
+Nepal,Wheat,2022,293.5
+Nepal,Wheat,2023,342.1
+Netherlands (Kingdom of the),Wheat,1991,193.6
+Netherlands (Kingdom of the),Wheat,1992,204.2
+Netherlands (Kingdom of the),Wheat,1993,160.4
+Netherlands (Kingdom of the),Wheat,1994,162.1
+Netherlands (Kingdom of the),Wheat,1995,176.9
+Netherlands (Kingdom of the),Wheat,1996,166.7
+Netherlands (Kingdom of the),Wheat,1997,128.1
+Netherlands (Kingdom of the),Wheat,1998,118
+Netherlands (Kingdom of the),Wheat,1999,117.5
+Netherlands (Kingdom of the),Wheat,2000,99.5
+Netherlands (Kingdom of the),Wheat,2001,99.1
+Netherlands (Kingdom of the),Wheat,2002,92.2
+Netherlands (Kingdom of the),Wheat,2003,133.2
+Netherlands (Kingdom of the),Wheat,2004,137.8
+Netherlands (Kingdom of the),Wheat,2005,120.6
+Netherlands (Kingdom of the),Wheat,2006,151.2
+Netherlands (Kingdom of the),Wheat,2007,257.8
+Netherlands (Kingdom of the),Wheat,2008,235.8
+Netherlands (Kingdom of the),Wheat,2009,153.6
+Netherlands (Kingdom of the),Wheat,2010,212.8
+Netherlands (Kingdom of the),Wheat,2011,268.9
+Netherlands (Kingdom of the),Wheat,2012,287.8
+Netherlands (Kingdom of the),Wheat,2013,258.7
+Netherlands (Kingdom of the),Wheat,2014,209.7
+Netherlands (Kingdom of the),Wheat,2015,176.3
+Netherlands (Kingdom of the),Wheat,2016,161.8
+Netherlands (Kingdom of the),Wheat,2017,174
+Netherlands (Kingdom of the),Wheat,2018,213.8
+Netherlands (Kingdom of the),Wheat,2019,189.5
+Netherlands (Kingdom of the),Wheat,2020,207.4
+Netherlands (Kingdom of the),Wheat,2021,278.3
+Netherlands (Kingdom of the),Wheat,2022,326.1
+Netherlands (Kingdom of the),Wheat,2023,239.5
+New Caledonia,Rice,2018,791.1
+New Caledonia,Rice,2019,750.5
+New Caledonia,Rice,2020,763.7
+New Caledonia,Rice,2021,792.7
+New Caledonia,Rice,2022,706.8
+New Caledonia,Rice,2023,724.5
+New Caledonia,Wheat,2018,449.8
+New Caledonia,Wheat,2019,531.7
+New Caledonia,Wheat,2020,570.2
+New Caledonia,Wheat,2021,594.8
+New Caledonia,Wheat,2022,625.7
+New Caledonia,Wheat,2023,824.2
+New Zealand,Wheat,1991,167.3
+New Zealand,Wheat,1992,134.3
+New Zealand,Wheat,1993,147
+New Zealand,Wheat,1994,161.3
+New Zealand,Wheat,1995,180.5
+New Zealand,Wheat,1996,191.1
+New Zealand,Wheat,1997,194.4
+New Zealand,Wheat,1998,140.8
+New Zealand,Wheat,1999,130.2
+New Zealand,Wheat,2000,109.5
+New Zealand,Wheat,2001,105.9
+New Zealand,Wheat,2002,127.6
+New Zealand,Wheat,2003,175.4
+New Zealand,Wheat,2004,184.9
+New Zealand,Wheat,2005,183.1
+New Zealand,Wheat,2006,166.7
+New Zealand,Wheat,2007,206.5
+New Zealand,Wheat,2008,257.3
+New Zealand,Wheat,2009,312.9
+New Zealand,Wheat,2010,293
+New Zealand,Wheat,2011,273.3
+New Zealand,Wheat,2012,338.7
+New Zealand,Wheat,2013,326.4
+New Zealand,Wheat,2014,360
+New Zealand,Wheat,2015,246.2
+New Zealand,Wheat,2016,211.6
+New Zealand,Wheat,2017,213.2
+New Zealand,Wheat,2018,256.7
+New Zealand,Wheat,2019,296.5
+New Zealand,Wheat,2020,269.8
+New Zealand,Wheat,2021,323.9
+New Zealand,Wheat,2022,313.9
+New Zealand,Wheat,2023,382.6
+Nicaragua,Rice,1991,178.2
+Nicaragua,Rice,1992,190.2
+Nicaragua,Rice,1993,243.4
+Nicaragua,Rice,1994,238.6
+Nicaragua,Rice,1995,286.3
+Nicaragua,Rice,1996,296.7
+Nicaragua,Rice,1997,247.2
+Nicaragua,Rice,1998,236.3
+Nicaragua,Rice,1999,212.3
+Nicaragua,Rice,2000,190.4
+Nicaragua,Rice,2001,223.3
+Nicaragua,Rice,2002,207.5
+Nicaragua,Rice,2003,197.5
+Nicaragua,Rice,2004,197
+Nicaragua,Rice,2005,240.7
+Nicaragua,Rice,2006,248.8
+Nicaragua,Rice,2007,250.1
+Nicaragua,Rice,2008,333.8
+Nicaragua,Rice,2009,378.5
+Nicaragua,Rice,2010,368
+Nicaragua,Rice,2011,390.9
+Nicaragua,Rice,2012,406.2
+Nicaragua,Rice,2013,397.1
+Nicaragua,Rice,2014,382.4
+Nicaragua,Rice,2015,363.1
+Nicaragua,Rice,2016,330.5
+Nicaragua,Rice,2017,315.3
+Nicaragua,Rice,2018,252.6
+Nicaragua,Rice,2019,278.3
+Nicaragua,Rice,2020,313.8
+Nicaragua,Rice,2021,353.4
+Nicaragua,Rice,2022,449.6
+Nicaragua,Rice,2023,500.1
+Niger,Rice,1993,229.6
+Niger,Rice,1994,180.1
+Niger,Rice,1995,214.4
+Niger,Rice,1996,205.3
+Niger,Rice,1997,188.5
+Niger,Rice,1998,203.4
+Niger,Rice,1999,162.4
+Niger,Rice,2000,154.5
+Niger,Rice,2001,143.2
+Niger,Rice,2002,155
+Niger,Rice,2003,177.2
+Niger,Rice,2004,287.3
+Niger,Rice,2005,380.1
+Niger,Rice,2006,476.7
+Niger,Rice,2007,621.8
+Niger,Rice,2008,877.6
+Niger,Rice,2009,887.4
+Niger,Rice,2010,791.5
+Niger,Rice,2011,822.3
+Niger,Rice,2012,822.7
+Niger,Rice,2013,855.7
+Niger,Rice,2014,864.3
+Niger,Rice,2015,735.3
+Niger,Rice,2016,679.5
+Niger,Rice,2017,667.2
+Niger,Rice,2018,683.8
+Niger,Rice,2019,638.2
+Niger,Rice,2020,637.6
+Niger,Rice,2021,667.2
+Niger,Rice,2022,602.8
+Niger,Rice,2023,627.6
+Niger,Wheat,1993,406.1
+Niger,Wheat,1994,217.9
+Niger,Wheat,1995,244.4
+Niger,Wheat,1996,240.4
+Niger,Wheat,1997,212.4
+Niger,Wheat,1998,194.9
+Niger,Wheat,1999,180.3
+Niger,Wheat,2000,162.9
+Niger,Wheat,2001,161
+Niger,Wheat,2002,200.9
+Niger,Wheat,2003,211.6
+Niger,Wheat,2004,313.8
+Niger,Wheat,2005,395.5
+Niger,Wheat,2006,480.8
+Niger,Wheat,2007,613.9
+Niger,Wheat,2008,752.6
+Niger,Wheat,2009,717.9
+Niger,Wheat,2010,653.2
+Niger,Wheat,2011,741.8
+Niger,Wheat,2012,690.2
+Niger,Wheat,2013,714
+Niger,Wheat,2014,704.2
+Niger,Wheat,2015,487.2
+Niger,Wheat,2016,449.5
+Niger,Wheat,2017,372.2
+Niger,Wheat,2018,363
+Niger,Wheat,2019,323.6
+Niger,Wheat,2020,312.7
+Niger,Wheat,2021,331.8
+Niger,Wheat,2022,301.4
+Niger,Wheat,2023,313.5
+Nigeria,Rice,1991,761.3
+Nigeria,Rice,1992,728.7
+Nigeria,Rice,1993,851.1
+Nigeria,Rice,1994,344.2
+Nigeria,Rice,1995,232.6
+Nigeria,Rice,1996,338.9
+Nigeria,Rice,1997,321
+Nigeria,Rice,1998,387
+Nigeria,Rice,1999,292.7
+Nigeria,Rice,2000,384
+Nigeria,Rice,2001,337
+Nigeria,Rice,2002,377.8
+Nigeria,Rice,2003,295.8
+Nigeria,Rice,2004,347.4
+Nigeria,Rice,2005,545
+Nigeria,Rice,2006,511.9
+Nigeria,Rice,2007,438.9
+Nigeria,Rice,2008,633.8
+Nigeria,Rice,2009,191.7
+Nigeria,Rice,2010,364.4
+Nigeria,Rice,2011,387.9
+Nigeria,Rice,2012,364.4
+Nigeria,Rice,2013,360.4
+Nigeria,Rice,2014,423.3
+Nigeria,Rice,2015,397.8
+Nigeria,Rice,2016,412.1
+Nigeria,Rice,2017,391.8
+Nigeria,Rice,2018,472
+Nigeria,Rice,2019,509.9
+Nigeria,Rice,2020,485.7
+Nigeria,Rice,2021,439.7
+Nigeria,Rice,2022,424.2
+Nigeria,Rice,2023,322.9
+Nigeria,Wheat,1991,539.1
+Nigeria,Wheat,1992,527.2
+Nigeria,Wheat,1993,541.1
+Nigeria,Wheat,1994,357.1
+Nigeria,Wheat,1995,329.2
+Nigeria,Wheat,1996,400.3
+Nigeria,Wheat,1997,419.3
+Nigeria,Wheat,1998,412.2
+Nigeria,Wheat,1999,446.5
+Nigeria,Wheat,2000,483.7
+Nigeria,Wheat,2001,469.1
+Nigeria,Wheat,2002,365.8
+Nigeria,Wheat,2003,340.5
+Nigeria,Wheat,2004,392.7
+Nigeria,Wheat,2005,458.1
+Nigeria,Wheat,2006,418.6
+Nigeria,Wheat,2007,512.7
+Nigeria,Wheat,2008,679.1
+Nigeria,Wheat,2009,697.4
+Nigeria,Wheat,2010,239.5
+Nigeria,Wheat,2011,221
+Nigeria,Wheat,2012,215.9
+Nigeria,Wheat,2013,237.5
+Nigeria,Wheat,2014,283.2
+Nigeria,Wheat,2015,241.8
+Nigeria,Wheat,2016,192.3
+Nigeria,Wheat,2017,159.3
+Nigeria,Wheat,2018,162.7
+Nigeria,Wheat,2019,165.7
+Nigeria,Wheat,2020,144.5
+Nigeria,Wheat,2021,123.7
+Nigeria,Wheat,2022,119
+Nigeria,Wheat,2023,78.9
+North Macedonia,Rice,1992,778
+North Macedonia,Rice,1993,398.8
+North Macedonia,Rice,1994,306.7
+North Macedonia,Rice,1995,477.1
+North Macedonia,Rice,1996,566.8
+North Macedonia,Rice,1997,347.3
+North Macedonia,Rice,1998,275.6
+North Macedonia,Rice,1999,247
+North Macedonia,Rice,2000,242.8
+North Macedonia,Rice,2001,249.8
+North Macedonia,Rice,2002,323.4
+North Macedonia,Rice,2003,300.9
+North Macedonia,Rice,2004,667.5
+North Macedonia,Rice,2005,867.4
+North Macedonia,Rice,2006,317.6
+North Macedonia,Rice,2007,379.3
+North Macedonia,Rice,2008,511.6
+North Macedonia,Rice,2009,568.8
+North Macedonia,Rice,2010,459.1
+North Macedonia,Rice,2011,470.2
+North Macedonia,Rice,2012,377.3
+North Macedonia,Rice,2013,377.3
+North Macedonia,Rice,2014,471.9
+North Macedonia,Rice,2015,417.6
+North Macedonia,Rice,2016,298.4
+North Macedonia,Rice,2017,317.6
+North Macedonia,Rice,2018,330.7
+North Macedonia,Rice,2019,327.5
+North Macedonia,Rice,2020,345.7
+North Macedonia,Rice,2021,353.4
+North Macedonia,Rice,2022,404.2
+North Macedonia,Rice,2023,500.8
+North Macedonia,Wheat,1992,257.6
+North Macedonia,Wheat,1993,208.9
+North Macedonia,Wheat,1994,252.1
+North Macedonia,Wheat,1995,273
+North Macedonia,Wheat,1996,248.9
+North Macedonia,Wheat,1997,201.8
+North Macedonia,Wheat,1998,202.1
+North Macedonia,Wheat,1999,179.4
+North Macedonia,Wheat,2000,155.6
+North Macedonia,Wheat,2001,153.8
+North Macedonia,Wheat,2002,155.1
+North Macedonia,Wheat,2003,185.2
+North Macedonia,Wheat,2004,214.7
+North Macedonia,Wheat,2005,176.3
+North Macedonia,Wheat,2006,149.8
+North Macedonia,Wheat,2007,243.2
+North Macedonia,Wheat,2008,262.2
+North Macedonia,Wheat,2009,159
+North Macedonia,Wheat,2010,225.2
+North Macedonia,Wheat,2011,333.3
+North Macedonia,Wheat,2012,316.8
+North Macedonia,Wheat,2013,305.8
+North Macedonia,Wheat,2014,245.9
+North Macedonia,Wheat,2015,191
+North Macedonia,Wheat,2016,164.7
+North Macedonia,Wheat,2017,172.9
+North Macedonia,Wheat,2018,195.6
+North Macedonia,Wheat,2019,201
+North Macedonia,Wheat,2020,195.3
+North Macedonia,Wheat,2021,227.7
+North Macedonia,Wheat,2022,318.1
+North Macedonia,Wheat,2023,201.6
+Norway,Wheat,1991,493.4
+Norway,Wheat,1992,430.3
+Norway,Wheat,1993,366.6
+Norway,Wheat,1994,354.4
+Norway,Wheat,1995,363.2
+Norway,Wheat,1996,354.6
+Norway,Wheat,1997,330.7
+Norway,Wheat,1998,285.5
+Norway,Wheat,1999,302.2
+Norway,Wheat,2000,245.5
+Norway,Wheat,2001,235.1
+Norway,Wheat,2002,281.3
+Norway,Wheat,2003,315.7
+Norway,Wheat,2004,310.5
+Norway,Wheat,2005,317.7
+Norway,Wheat,2006,313.6
+Norway,Wheat,2007,354.2
+Norway,Wheat,2008,378
+Norway,Wheat,2009,365
+Norway,Wheat,2010,382.4
+Norway,Wheat,2011,426.3
+Norway,Wheat,2012,451.2
+Norway,Wheat,2013,472.9
+Norway,Wheat,2014,443.1
+Norway,Wheat,2015,347.5
+Norway,Wheat,2016,364
+Norway,Wheat,2017,358.3
+Norway,Wheat,2018,395.6
+Norway,Wheat,2019,366.4
+Norway,Wheat,2020,373.4
+Norway,Wheat,2021,420.4
+Norway,Wheat,2022,478.4
+Norway,Wheat,2023,413.7
+Oman,Wheat,2011,1170.4
+Oman,Wheat,2012,1170.4
+Oman,Wheat,2013,1157
+Oman,Wheat,2014,1143.6
+Oman,Wheat,2015,1130.2
+Oman,Wheat,2016,929.8
+Oman,Wheat,2017,929.8
+Oman,Wheat,2018,929.8
+Oman,Wheat,2019,929.8
+Oman,Wheat,2020,929.8
+Oman,Wheat,2021,929.8
+Oman,Wheat,2022,929.8
+Oman,Wheat,2023,929.8
+Pakistan,Rice,1991,162.8
+Pakistan,Rice,1992,174.4
+Pakistan,Rice,1993,164.5
+Pakistan,Rice,1994,171.8
+Pakistan,Rice,1995,175.4
+Pakistan,Rice,1996,176.9
+Pakistan,Rice,1997,188.5
+Pakistan,Rice,2002,165.3
+Pakistan,Rice,2003,180.9
+Pakistan,Rice,2004,209.6
+Pakistan,Rice,2005,213.4
+Pakistan,Rice,2006,217.1
+Pakistan,Rice,2007,234.5
+Pakistan,Rice,2008,203.7
+Pakistan,Rice,2009,183
+Pakistan,Rice,2010,193.9
+Pakistan,Rice,2011,281.4
+Pakistan,Rice,2012,371.8
+Pakistan,Rice,2013,474.3
+Pakistan,Rice,2014,563.3
+Pakistan,Rice,2015,340.3
+Pakistan,Rice,2016,192.8
+Pakistan,Rice,2017,284.4
+Pakistan,Rice,2018,522.9
+Pakistan,Rice,2019,621.1
+Pakistan,Rice,2020,656.6
+Pakistan,Rice,2021,673
+Pakistan,Rice,2022,735.1
+Pakistan,Rice,2023,700.8
+Pakistan,Wheat,1991,142.9
+Pakistan,Wheat,1992,145.5
+Pakistan,Wheat,1993,143.6
+Pakistan,Wheat,1994,152.9
+Pakistan,Wheat,1995,149.2
+Pakistan,Wheat,1996,166.4
+Pakistan,Wheat,1997,180.2
+Pakistan,Wheat,1998,160.5
+Pakistan,Wheat,1999,155.4
+Pakistan,Wheat,2000,153.7
+Pakistan,Wheat,2001,127.1
+Pakistan,Wheat,2002,147.8
+Pakistan,Wheat,2003,158.4
+Pakistan,Wheat,2004,183.6
+Pakistan,Wheat,2005,186.9
+Pakistan,Wheat,2006,178.4
+Pakistan,Wheat,2007,178.5
+Pakistan,Wheat,2008,161.8
+Pakistan,Wheat,2009,298.5
+Pakistan,Wheat,2010,294.6
+Pakistan,Wheat,2011,274.1
+Pakistan,Wheat,2012,260.5
+Pakistan,Wheat,2013,285.8
+Pakistan,Wheat,2014,299.5
+Pakistan,Wheat,2015,287.3
+Pakistan,Wheat,2016,286.3
+Pakistan,Wheat,2017,307.2
+Pakistan,Wheat,2018,308.6
+Pakistan,Wheat,2019,274
+Pakistan,Wheat,2020,286.9
+Pakistan,Wheat,2021,330.2
+Pakistan,Wheat,2022,348.3
+Pakistan,Wheat,2023,410.7
+Palestine,Wheat,1996,325
+Palestine,Wheat,1997,343.5
+Palestine,Wheat,1998,320.8
+Palestine,Wheat,1999,289.9
+Palestine,Wheat,2000,261.2
+Palestine,Wheat,2001,249.7
+Palestine,Wheat,2002,257.2
+Palestine,Wheat,2003,219.6
+Palestine,Wheat,2004,230.6
+Palestine,Wheat,2005,256.3
+Palestine,Wheat,2006,269.3
+Palestine,Wheat,2007,452.8
+Palestine,Wheat,2008,763
+Palestine,Wheat,2009,700.3
+Palestine,Wheat,2010,635.2
+Palestine,Wheat,2011,553.6
+Palestine,Wheat,2012,584.9
+Palestine,Wheat,2013,665.4
+Palestine,Wheat,2014,681.7
+Palestine,Wheat,2015,591.6
+Palestine,Wheat,2016,579.7
+Palestine,Wheat,2017,600.6
+Palestine,Wheat,2018,649.2
+Palestine,Wheat,2019,614.8
+Palestine,Wheat,2020,587.5
+Palestine,Wheat,2021,546.7
+Palestine,Wheat,2022,563.8
+Palestine,Wheat,2023,529.3
+Panama,Rice,1991,257
+Panama,Rice,1992,258
+Panama,Rice,1993,267
+Panama,Rice,1994,276
+Panama,Rice,1995,284
+Panama,Rice,1996,263
+Panama,Rice,1997,272
+Panama,Rice,1998,280
+Panama,Rice,1999,267
+Panama,Rice,2000,282
+Panama,Rice,2001,256
+Panama,Rice,2002,263
+Panama,Rice,2003,261
+Panama,Rice,2004,268
+Panama,Rice,2005,260
+Panama,Rice,2006,277
+Panama,Rice,2007,273.5
+Panama,Rice,2008,396.9
+Panama,Rice,2009,415.9
+Panama,Rice,2010,438.3
+Panama,Rice,2011,432.2
+Panama,Rice,2012,552.4
+Panama,Rice,2013,567.7
+Panama,Rice,2014,510.8
+Panama,Rice,2015,548.5
+Panama,Rice,2016,558.6
+Panama,Rice,2017,541.5
+Panama,Rice,2018,524.9
+Panama,Rice,2019,524.9
+Panama,Rice,2020,528.2
+Panama,Rice,2021,524.5
+Panama,Rice,2022,606.7
+Panama,Rice,2023,499.6
+Paraguay,Rice,1991,280
+Paraguay,Rice,1992,226.6
+Paraguay,Rice,1993,161.7
+Paraguay,Rice,1994,196.9
+Paraguay,Rice,1995,230.8
+Paraguay,Rice,1996,189.1
+Paraguay,Rice,1997,174
+Paraguay,Rice,1998,218.6
+Paraguay,Rice,1999,153.6
+Paraguay,Rice,2000,112.4
+Paraguay,Rice,2001,104.7
+Paraguay,Rice,2002,111.1
+Paraguay,Rice,2003,170.3
+Paraguay,Rice,2004,167.4
+Paraguay,Rice,2005,141.5
+Paraguay,Rice,2006,145.3
+Paraguay,Rice,2007,177.4
+Paraguay,Rice,2008,255.1
+Paraguay,Rice,2009,225.6
+Paraguay,Rice,2010,256.2
+Paraguay,Rice,2011,226.7
+Paraguay,Rice,2012,248.6
+Paraguay,Rice,2013,239.5
+Paraguay,Rice,2014,238
+Paraguay,Rice,2015,176.8
+Paraguay,Rice,2016,194
+Paraguay,Rice,2017,213.6
+Paraguay,Rice,2018,200.6
+Paraguay,Rice,2019,168.1
+Paraguay,Rice,2020,233.3
+Paraguay,Rice,2021,233.9
+Paraguay,Rice,2022,198
+Paraguay,Rice,2023,201.9
+Paraguay,Wheat,1991,123
+Paraguay,Wheat,1992,136.6
+Paraguay,Wheat,1993,118.7
+Paraguay,Wheat,1994,119.7
+Paraguay,Wheat,1995,133
+Paraguay,Wheat,1996,140
+Paraguay,Wheat,1997,88.6
+Paraguay,Wheat,1998,94.3
+Paraguay,Wheat,1999,192.4
+Paraguay,Wheat,2000,121.9
+Paraguay,Wheat,2001,95
+Paraguay,Wheat,2002,78.1
+Paraguay,Wheat,2003,162.4
+Paraguay,Wheat,2004,86.9
+Paraguay,Wheat,2005,97.1
+Paraguay,Wheat,2006,143.6
+Paraguay,Wheat,2007,234.3
+Paraguay,Wheat,2008,268.8
+Paraguay,Wheat,2009,183.1
+Paraguay,Wheat,2010,204.8
+Paraguay,Wheat,2011,222.4
+Paraguay,Wheat,2012,216.7
+Paraguay,Wheat,2013,433.5
+Paraguay,Wheat,2014,162.5
+Paraguay,Wheat,2015,131.6
+Paraguay,Wheat,2016,119.6
+Paraguay,Wheat,2017,188.3
+Paraguay,Wheat,2018,170.1
+Paraguay,Wheat,2019,163.4
+Paraguay,Wheat,2020,214.3
+Paraguay,Wheat,2021,206.7
+Paraguay,Wheat,2022,277.7
+Paraguay,Wheat,2023,183.4
+Peru,Rice,1991,220.1
+Peru,Rice,1992,208.7
+Peru,Rice,1993,206.2
+Peru,Rice,1994,164
+Peru,Rice,1995,221.9
+Peru,Rice,1996,273.1
+Peru,Rice,1997,236.5
+Peru,Rice,1998,283.3
+Peru,Rice,1999,180.3
+Peru,Rice,2000,166.2
+Peru,Rice,2001,185.4
+Peru,Rice,2002,147.9
+Peru,Rice,2003,155.2
+Peru,Rice,2004,284.2
+Peru,Rice,2005,197.2
+Peru,Rice,2006,177.2
+Peru,Rice,2007,262.1
+Peru,Rice,2008,386.4
+Peru,Rice,2009,229.1
+Peru,Rice,2010,269
+Peru,Rice,2011,395.8
+Peru,Rice,2012,337.4
+Peru,Rice,2013,322
+Peru,Rice,2014,385
+Peru,Rice,2015,343.9
+Peru,Rice,2016,341.3
+Peru,Rice,2017,346.6
+Peru,Rice,2018,303.5
+Peru,Rice,2019,277.6
+Peru,Rice,2020,334.6
+Peru,Rice,2021,298.9
+Peru,Rice,2022,336.4
+Peru,Rice,2023,373.9
+Peru,Wheat,1991,297.7
+Peru,Wheat,1992,240.8
+Peru,Wheat,1993,251.5
+Peru,Wheat,1994,227.8
+Peru,Wheat,1995,257.4
+Peru,Wheat,1996,271.9
+Peru,Wheat,1997,247.7
+Peru,Wheat,1998,245.7
+Peru,Wheat,1999,209.9
+Peru,Wheat,2000,189.1
+Peru,Wheat,2001,202.5
+Peru,Wheat,2002,193.4
+Peru,Wheat,2003,178.2
+Peru,Wheat,2004,208
+Peru,Wheat,2005,215.4
+Peru,Wheat,2006,213.8
+Peru,Wheat,2007,262.1
+Peru,Wheat,2008,427.4
+Peru,Wheat,2009,381.9
+Peru,Wheat,2010,396.4
+Peru,Wheat,2011,457.5
+Peru,Wheat,2012,500.5
+Peru,Wheat,2013,507.1
+Peru,Wheat,2014,510.4
+Peru,Wheat,2015,472.6
+Peru,Wheat,2016,464.3
+Peru,Wheat,2017,496.9
+Peru,Wheat,2018,487.4
+Peru,Wheat,2019,477.8
+Peru,Wheat,2020,540.2
+Peru,Wheat,2021,515.4
+Peru,Wheat,2022,571
+Peru,Wheat,2023,654.4
+Philippines,Rice,1991,173.6
+Philippines,Rice,1992,188.9
+Philippines,Rice,1993,199.1
+Philippines,Rice,1994,223.3
+Philippines,Rice,1995,281.6
+Philippines,Rice,1996,310.1
+Philippines,Rice,1997,268.7
+Philippines,Rice,1998,203
+Philippines,Rice,1999,201.3
+Philippines,Rice,2000,190.5
+Philippines,Rice,2001,160.2
+Philippines,Rice,2002,170.9
+Philippines,Rice,2003,163.1
+Philippines,Rice,2004,168.6
+Philippines,Rice,2005,189.3
+Philippines,Rice,2006,203.8
+Philippines,Rice,2007,243.1
+Philippines,Rice,2008,318.8
+Philippines,Rice,2009,306.8
+Philippines,Rice,2010,329.6
+Philippines,Rice,2011,350.2
+Philippines,Rice,2012,384.1
+Philippines,Rice,2013,398.9
+Philippines,Rice,2014,452.1
+Philippines,Rice,2015,380.8
+Philippines,Rice,2016,367
+Philippines,Rice,2017,361.3
+Philippines,Rice,2018,380.9
+Philippines,Rice,2019,327.2
+Philippines,Rice,2020,337.7
+Philippines,Rice,2021,340.3
+Philippines,Rice,2022,320.1
+Philippines,Rice,2023,357.4
+Poland,Wheat,1991,74.7
+Poland,Wheat,1992,119.6
+Poland,Wheat,1993,132.5
+Poland,Wheat,1994,109.1
+Poland,Wheat,1995,146
+Poland,Wheat,1996,212.2
+Poland,Wheat,1997,155.2
+Poland,Wheat,1998,134.7
+Poland,Wheat,1999,108.4
+Poland,Wheat,2000,116.9
+Poland,Wheat,2001,123.4
+Poland,Wheat,2002,106.9
+Poland,Wheat,2003,117
+Poland,Wheat,2004,129
+Poland,Wheat,2005,113.4
+Poland,Wheat,2006,144.4
+Poland,Wheat,2007,255.4
+Poland,Wheat,2008,266.5
+Poland,Wheat,2009,154.8
+Poland,Wheat,2010,198.7
+Poland,Wheat,2011,277.1
+Poland,Wheat,2012,274.8
+Poland,Wheat,2013,252.2
+Poland,Wheat,2014,216.8
+Poland,Wheat,2015,177.5
+Poland,Wheat,2016,157.5
+Poland,Wheat,2017,176
+Poland,Wheat,2018,201
+Poland,Wheat,2019,188.3
+Poland,Wheat,2020,192.1
+Poland,Wheat,2021,250.7
+Poland,Wheat,2022,341
+Poland,Wheat,2023,235
+Portugal,Rice,1991,472.1
+Portugal,Rice,1992,506
+Portugal,Rice,1993,453.5
+Portugal,Rice,1994,542.2
+Portugal,Rice,1995,529.4
+Portugal,Rice,1996,453.9
+Portugal,Rice,1997,376.5
+Portugal,Rice,1998,349.7
+Portugal,Rice,1999,302.9
+Portugal,Rice,2000,275.8
+Portugal,Rice,2001,276.8
+Portugal,Rice,2002,282.3
+Portugal,Rice,2003,327.3
+Portugal,Rice,2004,198.7
+Portugal,Rice,2005,241.1
+Portugal,Rice,2006,279.5
+Portugal,Rice,2007,384.2
+Portugal,Rice,2008,562.1
+Portugal,Rice,2009,313.1
+Portugal,Rice,2010,360
+Portugal,Rice,2011,409.4
+Portugal,Rice,2012,381.2
+Portugal,Rice,2013,359.6
+Portugal,Rice,2014,392.7
+Portugal,Rice,2015,334.2
+Portugal,Rice,2016,303.1
+Portugal,Rice,2017,312.4
+Portugal,Rice,2018,368.7
+Portugal,Rice,2019,372.8
+Portugal,Rice,2020,430.8
+Portugal,Rice,2021,406.3
+Portugal,Rice,2022,511.9
+Portugal,Rice,2023,574.7
+Portugal,Wheat,1991,304.4
+Portugal,Wheat,1992,294.8
+Portugal,Wheat,1993,214.6
+Portugal,Wheat,1994,186.5
+Portugal,Wheat,1995,211.8
+Portugal,Wheat,1996,189.2
+Portugal,Wheat,1997,166.5
+Portugal,Wheat,1998,146.9
+Portugal,Wheat,1999,136.8
+Portugal,Wheat,2000,98
+Portugal,Wheat,2001,115.7
+Portugal,Wheat,2002,110.2
+Portugal,Wheat,2003,131.9
+Portugal,Wheat,2004,162.3
+Portugal,Wheat,2005,170.7
+Portugal,Wheat,2006,157.1
+Portugal,Wheat,2007,287.4
+Portugal,Wheat,2008,388.3
+Portugal,Wheat,2009,316.7
+Portugal,Wheat,2010,219.5
+Portugal,Wheat,2011,280
+Portugal,Wheat,2012,305.8
+Portugal,Wheat,2013,285.3
+Portugal,Wheat,2014,260.3
+Portugal,Wheat,2015,223.8
+Portugal,Wheat,2016,199.1
+Portugal,Wheat,2017,209.9
+Portugal,Wheat,2018,223.7
+Portugal,Wheat,2019,235.6
+Portugal,Wheat,2020,233.8
+Portugal,Wheat,2021,284.3
+Portugal,Wheat,2022,430
+Portugal,Wheat,2023,314.6
+Puerto Rico,Rice,1998,369.8
+Puerto Rico,Rice,1999,409.3
+Puerto Rico,Rice,2000,451.5
+Puerto Rico,Rice,2001,495.9
+Puerto Rico,Rice,2002,542.2
+Puerto Rico,Rice,2003,589.9
+Puerto Rico,Rice,2004,638.5
+Puerto Rico,Rice,2005,777.8
+Puerto Rico,Rice,2006,838.8
+Puerto Rico,Rice,2007,900
+Puerto Rico,Rice,2008,961.5
+Puerto Rico,Rice,2009,1023.5
+Puerto Rico,Rice,2010,1086
+Puerto Rico,Rice,2011,1149.2
+Puerto Rico,Rice,2012,1213.1
+Puerto Rico,Rice,2013,1278
+Puerto Rico,Rice,2014,1494.3
+Puerto Rico,Rice,2015,1499.6
+Puerto Rico,Rice,2016,1528.3
+Puerto Rico,Rice,2017,1569.5
+Puerto Rico,Rice,2018,1601.1
+Puerto Rico,Rice,2019,1655.9
+Puerto Rico,Rice,2020,1652.6
+Puerto Rico,Rice,2021,1693.2
+Puerto Rico,Rice,2022,1770.4
+Puerto Rico,Rice,2023,1783
+Qatar,Wheat,1996,373.6
+Qatar,Wheat,1997,225.3
+Qatar,Wheat,1998,178.6
+Qatar,Wheat,1999,173.1
+Qatar,Wheat,2000,181.3
+Qatar,Wheat,2001,175.8
+Qatar,Wheat,2002,186.8
+Qatar,Wheat,2003,186.8
+Qatar,Wheat,2004,225.3
+Qatar,Wheat,2005,196.2
+Qatar,Wheat,2006,215.1
+Qatar,Wheat,2007,221.6
+Qatar,Wheat,2008,236.7
+Qatar,Wheat,2009,257.6
+Qatar,Wheat,2010,277
+Qatar,Wheat,2011,315.9
+Qatar,Wheat,2012,375.2
+Qatar,Wheat,2013,379.8
+Qatar,Wheat,2014,390.2
+Qatar,Wheat,2015,392.8
+Qatar,Wheat,2016,386.3
+Qatar,Wheat,2017,384.6
+Qatar,Wheat,2018,274.7
+Qatar,Wheat,2019,329.7
+Qatar,Wheat,2020,494.5
+Qatar,Wheat,2021,494.5
+Qatar,Wheat,2022,384.6
+Qatar,Wheat,2023,535.7
+Republic of Korea,Rice,1991,1157.7
+Republic of Korea,Rice,1992,1144.4
+Republic of Korea,Rice,1993,1159
+Republic of Korea,Rice,1994,1190.9
+Republic of Korea,Rice,1995,1389.8
+Republic of Korea,Rice,1996,2084.6
+Republic of Korea,Rice,1997,1858
+Republic of Korea,Rice,1998,1350.9
+Republic of Korea,Rice,1999,1685.5
+Republic of Korea,Rice,2000,1833.7
+Republic of Korea,Rice,2001,1561.4
+Republic of Korea,Rice,2002,1592.9
+Republic of Korea,Rice,2003,1714.2
+Republic of Korea,Rice,2004,1796.2
+Republic of Korea,Rice,2005,1837.3
+Republic of Korea,Rice,2006,1813.9
+Republic of Korea,Rice,2007,1980.2
+Republic of Korea,Rice,2008,1720.3
+Republic of Korea,Rice,2009,1564.4
+Republic of Korea,Rice,2010,1633.2
+Republic of Korea,Rice,2011,1757.4
+Republic of Korea,Rice,2012,1796.8
+Republic of Korea,Rice,2013,1867.4
+Republic of Korea,Rice,2014,1895.2
+Republic of Korea,Rice,2015,1747.6
+Republic of Korea,Rice,2016,1505
+Republic of Korea,Rice,2017,1492
+Republic of Korea,Rice,2018,2009.5
+Republic of Korea,Rice,2019,2044.6
+Republic of Korea,Rice,2020,2087.2
+Republic of Korea,Rice,2021,2399
+Republic of Korea,Rice,2022,1803.9
+Republic of Korea,Rice,2023,1807.9
+Republic of Korea,Wheat,2004,566.7
+Republic of Korea,Wheat,2005,630.7
+Republic of Korea,Wheat,2006,668.6
+Republic of Korea,Wheat,2007,699.6
+Republic of Korea,Wheat,2008,606
+Republic of Korea,Wheat,2009,548.4
+Republic of Korea,Wheat,2010,634.4
+Republic of Korea,Wheat,2011,710.9
+Republic of Korea,Wheat,2012,705.3
+Republic of Korea,Wheat,2013,682.3
+Republic of Korea,Wheat,2014,714.2
+Republic of Korea,Wheat,2015,680
+Republic of Korea,Wheat,2016,701.5
+Republic of Korea,Wheat,2017,766.3
+Republic of Korea,Wheat,2018,815.2
+Republic of Korea,Wheat,2019,784.6
+Republic of Korea,Wheat,2020,777.8
+Republic of Korea,Wheat,2021,799.9
+Republic of Korea,Wheat,2022,708.3
+Republic of Korea,Wheat,2023,684.4
+Republic of Moldova,Wheat,1994,57.4
+Republic of Moldova,Wheat,1995,65.7
+Republic of Moldova,Wheat,1996,102.9
+Republic of Moldova,Wheat,1997,95.8
+Republic of Moldova,Wheat,1998,62.2
+Republic of Moldova,Wheat,1999,55.5
+Republic of Moldova,Wheat,2000,83.6
+Republic of Moldova,Wheat,2001,68.2
+Republic of Moldova,Wheat,2002,49.2
+Republic of Moldova,Wheat,2003,88.6
+Republic of Moldova,Wheat,2004,92.6
+Republic of Moldova,Wheat,2005,76.3
+Republic of Moldova,Wheat,2006,82
+Republic of Moldova,Wheat,2007,177.5
+Republic of Moldova,Wheat,2008,140.9
+Republic of Moldova,Wheat,2009,86.5
+Republic of Moldova,Wheat,2010,129.4
+Republic of Moldova,Wheat,2011,169.3
+Republic of Moldova,Wheat,2012,203.4
+Republic of Moldova,Wheat,2013,146.6
+Republic of Moldova,Wheat,2014,141.5
+Republic of Moldova,Wheat,2015,129.1
+Republic of Moldova,Wheat,2016,109.1
+Republic of Moldova,Wheat,2017,122.9
+Republic of Moldova,Wheat,2018,149.2
+Republic of Moldova,Wheat,2019,142.8
+Republic of Moldova,Wheat,2020,173.9
+Republic of Moldova,Wheat,2021,187.2
+Republic of Moldova,Wheat,2022,221.1
+Republic of Moldova,Wheat,2023,150.4
+Romania,Rice,1993,265.1
+Romania,Rice,1994,199.2
+Romania,Rice,1995,251.8
+Romania,Rice,1996,309.8
+Romania,Rice,1997,263.8
+Romania,Rice,1998,311.8
+Romania,Rice,2004,472.3
+Romania,Rice,2005,344.4
+Romania,Rice,2006,337.4
+Romania,Rice,2007,697.3
+Romania,Rice,2008,730.3
+Romania,Rice,2009,429.6
+Romania,Rice,2010,517.5
+Romania,Rice,2011,804.5
+Romania,Rice,2012,731.3
+Romania,Rice,2013,711.9
+Romania,Rice,2014,632.5
+Romania,Rice,2015,514.9
+Romania,Rice,2016,432.6
+Romania,Rice,2017,447
+Romania,Rice,2018,480.8
+Romania,Rice,2019,437.5
+Romania,Rice,2020,421.1
+Romania,Rice,2021,408.9
+Romania,Rice,2022,395.8
+Romania,Rice,2023,459.5
+Romania,Wheat,1993,177.1
+Romania,Wheat,1994,122.8
+Romania,Wheat,1995,105.3
+Romania,Wheat,1996,153.1
+Romania,Wheat,1997,146.1
+Romania,Wheat,1998,111.9
+Romania,Wheat,1999,100.2
+Romania,Wheat,2000,154.1
+Romania,Wheat,2001,145.2
+Romania,Wheat,2002,115.1
+Romania,Wheat,2003,198.5
+Romania,Wheat,2004,169.4
+Romania,Wheat,2005,123.6
+Romania,Wheat,2006,121
+Romania,Wheat,2007,250.2
+Romania,Wheat,2008,262
+Romania,Wheat,2009,154.1
+Romania,Wheat,2010,185.7
+Romania,Wheat,2011,288.7
+Romania,Wheat,2012,262.4
+Romania,Wheat,2013,255.4
+Romania,Wheat,2014,226.9
+Romania,Wheat,2015,184.7
+Romania,Wheat,2016,155.2
+Romania,Wheat,2017,160.4
+Romania,Wheat,2018,172.5
+Romania,Wheat,2019,172.3
+Romania,Wheat,2020,186.1
+Romania,Wheat,2021,230.7
+Romania,Wheat,2022,317.8
+Romania,Wheat,2023,240.5
+Russian Federation,Rice,2004,149.7
+Russian Federation,Rice,2005,117.9
+Russian Federation,Rice,2006,149.7
+Russian Federation,Rice,2007,242
+Russian Federation,Rice,2008,273.1
+Russian Federation,Rice,2009,367.3
+Russian Federation,Rice,2010,364.6
+Russian Federation,Rice,2011,332.1
+Russian Federation,Rice,2012,288
+Russian Federation,Rice,2013,375.2
+Russian Federation,Rice,2014,332.7
+Russian Federation,Rice,2015,322.5
+Russian Federation,Rice,2016,240.7
+Russian Federation,Rice,2017,263.8
+Russian Federation,Rice,2018,261.8
+Russian Federation,Rice,2019,278.8
+Russian Federation,Rice,2020,258
+Russian Federation,Rice,2021,290.3
+Russian Federation,Rice,2022,393.8
+Russian Federation,Rice,2023,338.8
+Russian Federation,Wheat,1992,227.8
+Russian Federation,Wheat,1993,138.7
+Russian Federation,Wheat,1994,76.4
+Russian Federation,Wheat,1995,102.1
+Russian Federation,Wheat,1996,125
+Russian Federation,Wheat,1997,107.5
+Russian Federation,Wheat,1998,56.3
+Russian Federation,Wheat,1999,60.4
+Russian Federation,Wheat,2000,77.5
+Russian Federation,Wheat,2001,76.9
+Russian Federation,Wheat,2002,55.9
+Russian Federation,Wheat,2003,78.9
+Russian Federation,Wheat,2004,112.5
+Russian Federation,Wheat,2005,88.7
+Russian Federation,Wheat,2006,112.5
+Russian Federation,Wheat,2007,181.9
+Russian Federation,Wheat,2008,205.3
+Russian Federation,Wheat,2009,134.2
+Russian Federation,Wheat,2010,127.3
+Russian Federation,Wheat,2011,173.8
+Russian Federation,Wheat,2012,207.8
+Russian Federation,Wheat,2013,210.9
+Russian Federation,Wheat,2014,178.5
+Russian Federation,Wheat,2015,143.9
+Russian Federation,Wheat,2016,131.8
+Russian Federation,Wheat,2017,125.2
+Russian Federation,Wheat,2018,136.2
+Russian Federation,Wheat,2019,158.8
+Russian Federation,Wheat,2020,169.8
+Russian Federation,Wheat,2021,193.7
+Russian Federation,Wheat,2022,187.1
+Russian Federation,Wheat,2023,150.1
+Rwanda,Rice,1991,199.7
+Rwanda,Rice,1992,224
+Rwanda,Rice,1993,617.2
+Rwanda,Rice,1994,1050.6
+Rwanda,Rice,1995,873.4
+Rwanda,Rice,1996,867
+Rwanda,Rice,1997,945.2
+Rwanda,Rice,1998,835.7
+Rwanda,Rice,1999,673.8
+Rwanda,Rice,2000,587.6
+Rwanda,Rice,2001,523.7
+Rwanda,Rice,2002,494.4
+Rwanda,Rice,2003,556.3
+Rwanda,Rice,2004,857.7
+Rwanda,Rice,2005,669.5
+Rwanda,Rice,2006,771.5
+Rwanda,Rice,2007,858.5
+Rwanda,Rice,2008,364.3
+Rwanda,Rice,2009,1095.9
+Rwanda,Rice,2010,979
+Rwanda,Rice,2011,942.3
+Rwanda,Rice,2012,984.5
+Rwanda,Rice,2013,928.8
+Rwanda,Rice,2014,910.1
+Rwanda,Rice,2015,891.6
+Rwanda,Rice,2016,851
+Rwanda,Rice,2017,877
+Rwanda,Rice,2018,867.7
+Rwanda,Rice,2019,809.2
+Rwanda,Rice,2020,868.4
+Rwanda,Rice,2021,759.2
+Rwanda,Rice,2022,1016.5
+Rwanda,Rice,2023,1009.6
+Rwanda,Wheat,1991,321.6
+Rwanda,Wheat,1992,261.1
+Rwanda,Wheat,1993,281.2
+Rwanda,Wheat,1994,448
+Rwanda,Wheat,1995,362.3
+Rwanda,Wheat,1996,384.6
+Rwanda,Wheat,1997,597
+Rwanda,Wheat,1998,569.9
+Rwanda,Wheat,1999,431.2
+Rwanda,Wheat,2000,351.6
+Rwanda,Wheat,2001,307
+Rwanda,Wheat,2002,225.1
+Rwanda,Wheat,2003,239.2
+Rwanda,Wheat,2004,285.1
+Rwanda,Wheat,2005,391.4
+Rwanda,Wheat,2006,404.4
+Rwanda,Wheat,2007,481.4
+Rwanda,Wheat,2008,493.2
+Rwanda,Wheat,2009,553
+Rwanda,Wheat,2010,580
+Rwanda,Wheat,2011,603
+Rwanda,Wheat,2012,657.8
+Rwanda,Wheat,2013,626.3
+Rwanda,Wheat,2014,693.9
+Rwanda,Wheat,2015,640.7
+Rwanda,Wheat,2016,637.3
+Rwanda,Wheat,2017,631.7
+Rwanda,Wheat,2018,504.4
+Rwanda,Wheat,2019,522
+Rwanda,Wheat,2020,587.7
+Rwanda,Wheat,2021,559.8
+Rwanda,Wheat,2022,1465.8
+Rwanda,Wheat,2023,901.3
+Saudi Arabia,Wheat,1999,266.7
+Saudi Arabia,Wheat,2000,266.7
+Saudi Arabia,Wheat,2001,266.7
+Saudi Arabia,Wheat,2002,266.7
+Saudi Arabia,Wheat,2003,266.7
+Saudi Arabia,Wheat,2004,266.7
+Saudi Arabia,Wheat,2005,266.9
+Saudi Arabia,Wheat,2006,267
+Saudi Arabia,Wheat,2007,266.8
+Saudi Arabia,Wheat,2008,266.7
+Saudi Arabia,Wheat,2009,400
+Saudi Arabia,Wheat,2010,372
+Saudi Arabia,Wheat,2011,370.7
+Saudi Arabia,Wheat,2012,372
+Saudi Arabia,Wheat,2013,384
+Saudi Arabia,Wheat,2014,384
+Saudi Arabia,Wheat,2015,436.7
+Saudi Arabia,Wheat,2016,436.8
+Saudi Arabia,Wheat,2017,436.8
+Saudi Arabia,Wheat,2018,448.3
+Saudi Arabia,Wheat,2019,436.8
+Saudi Arabia,Wheat,2020,701.3
+Saudi Arabia,Wheat,2021,725.3
+Saudi Arabia,Wheat,2022,762.7
+Saudi Arabia,Wheat,2023,834.9
+Senegal,Rice,1991,301.3
+Senegal,Rice,1992,321.1
+Senegal,Rice,1993,317.8
+Senegal,Rice,1994,180.1
+Senegal,Rice,1995,230.4
+Senegal,Rice,1996,185.7
+Senegal,Rice,1997,162.8
+Senegal,Rice,1998,169.5
+Senegal,Rice,1999,162.4
+Senegal,Rice,2000,140.5
+Senegal,Rice,2001,136.4
+Senegal,Rice,2002,143.5
+Senegal,Rice,2003,172.1
+Senegal,Rice,2004,189.3
+Senegal,Rice,2005,201
+Senegal,Rice,2006,208.5
+Senegal,Rice,2007,246.2
+Senegal,Rice,2008,393
+Senegal,Rice,2009,324
+Senegal,Rice,2010,290.7
+Senegal,Rice,2011,337
+Senegal,Rice,2012,292.1
+Senegal,Rice,2013,282.2
+Senegal,Rice,2014,269.6
+Senegal,Rice,2015,207.3
+Senegal,Rice,2016,190.6
+Senegal,Rice,2017,223.9
+Senegal,Rice,2018,234
+Senegal,Rice,2019,213.3
+Senegal,Rice,2020,225.9
+Senegal,Rice,2021,292.1
+Senegal,Rice,2022,259.7
+Senegal,Rice,2023,267.1
+Serbia,Wheat,2006,136.1
+Serbia,Wheat,2007,189.3
+Serbia,Wheat,2008,273.1
+Serbia,Wheat,2009,145
+Serbia,Wheat,2010,166.3
+Serbia,Wheat,2011,246.1
+Serbia,Wheat,2012,245.4
+Serbia,Wheat,2013,206.1
+Serbia,Wheat,2014,202
+Serbia,Wheat,2015,161.5
+Serbia,Wheat,2016,135.3
+Serbia,Wheat,2017,155.6
+Serbia,Wheat,2018,162.8
+Serbia,Wheat,2019,169.4
+Serbia,Wheat,2020,174.2
+Serbia,Wheat,2021,220.3
+Serbia,Wheat,2022,297.1
+Serbia,Wheat,2023,191.4
+Serbia and Montenegro,Wheat,1994,99.4
+Serbia and Montenegro,Wheat,1995,84.2
+Serbia and Montenegro,Wheat,1996,179.7
+Serbia and Montenegro,Wheat,1997,186.1
+Serbia and Montenegro,Wheat,1998,117.6
+Serbia and Montenegro,Wheat,1999,119.2
+Serbia and Montenegro,Wheat,2000,61.6
+Serbia and Montenegro,Wheat,2001,111.5
+Serbia and Montenegro,Wheat,2002,113.7
+Serbia and Montenegro,Wheat,2003,121.2
+Serbia and Montenegro,Wheat,2004,118.8
+Serbia and Montenegro,Wheat,2005,103.7
+Sierra Leone,Rice,2011,551.8
+Sierra Leone,Rice,2012,552.5
+Sierra Leone,Rice,2013,738.6
+Sierra Leone,Rice,2014,707.3
+Sierra Leone,Rice,2015,629.8
+Sierra Leone,Rice,2016,724.2
+Sierra Leone,Rice,2017,609.4
+Sierra Leone,Rice,2018,568.9
+Sierra Leone,Rice,2019,550.2
+Sierra Leone,Rice,2020,560.4
+Sierra Leone,Rice,2021,529.8
+Sierra Leone,Rice,2022,414.2
+Sierra Leone,Rice,2023,261.9
+Slovakia,Wheat,1993,114.7
+Slovakia,Wheat,1994,108.5
+Slovakia,Wheat,1995,109.1
+Slovakia,Wheat,1996,122.7
+Slovakia,Wheat,1997,126.2
+Slovakia,Wheat,1998,116.8
+Slovakia,Wheat,1999,95.1
+Slovakia,Wheat,2000,89.2
+Slovakia,Wheat,2001,94.5
+Slovakia,Wheat,2002,97.7
+Slovakia,Wheat,2003,117.2
+Slovakia,Wheat,2004,137.8
+Slovakia,Wheat,2005,120.8
+Slovakia,Wheat,2006,131.3
+Slovakia,Wheat,2007,221.5
+Slovakia,Wheat,2008,266.4
+Slovakia,Wheat,2009,159.9
+Slovakia,Wheat,2010,195.8
+Slovakia,Wheat,2011,273.6
+Slovakia,Wheat,2012,263.9
+Slovakia,Wheat,2013,231.6
+Slovakia,Wheat,2014,206
+Slovakia,Wheat,2015,169.4
+Slovakia,Wheat,2016,139.6
+Slovakia,Wheat,2017,163.3
+Slovakia,Wheat,2018,183.9
+Slovakia,Wheat,2019,177.1
+Slovakia,Wheat,2020,173.9
+Slovakia,Wheat,2021,227.9
+Slovakia,Wheat,2022,323.6
+Slovakia,Wheat,2023,218.9
+Slovenia,Wheat,1992,214.2
+Slovenia,Wheat,1993,204.8
+Slovenia,Wheat,1994,193.8
+Slovenia,Wheat,1995,224.6
+Slovenia,Wheat,1996,240.3
+Slovenia,Wheat,1997,206.7
+Slovenia,Wheat,1998,194
+Slovenia,Wheat,1999,132
+Slovenia,Wheat,2000,139.8
+Slovenia,Wheat,2001,117.5
+Slovenia,Wheat,2002,128.4
+Slovenia,Wheat,2003,158.4
+Slovenia,Wheat,2004,147.7
+Slovenia,Wheat,2005,131.7
+Slovenia,Wheat,2006,136.8
+Slovenia,Wheat,2007,233.9
+Slovenia,Wheat,2008,261.3
+Slovenia,Wheat,2009,165.7
+Slovenia,Wheat,2010,179.7
+Slovenia,Wheat,2011,268.4
+Slovenia,Wheat,2012,251.3
+Slovenia,Wheat,2013,240.3
+Slovenia,Wheat,2014,224.4
+Slovenia,Wheat,2015,186.7
+Slovenia,Wheat,2016,148
+Slovenia,Wheat,2017,174
+Slovenia,Wheat,2018,188.2
+Slovenia,Wheat,2019,182.7
+Slovenia,Wheat,2020,169.3
+Slovenia,Wheat,2021,222.1
+Slovenia,Wheat,2022,331.2
+Slovenia,Wheat,2023,199.1
+South Africa,Rice,2004,372.2
+South Africa,Rice,2005,343.3
+South Africa,Rice,2006,375
+South Africa,Rice,2007,440.7
+South Africa,Rice,2008,424.5
+South Africa,Rice,2009,428
+South Africa,Rice,2010,487
+South Africa,Rice,2011,551.5
+South Africa,Rice,2012,550.5
+South Africa,Rice,2013,488.5
+South Africa,Rice,2014,475.7
+South Africa,Rice,2015,428.4
+South Africa,Rice,2016,432.3
+South Africa,Rice,2017,479.1
+South Africa,Rice,2018,492.2
+South Africa,Rice,2019,448.8
+South Africa,Rice,2020,448.7
+South Africa,Rice,2021,487.7
+South Africa,Rice,2022,454.2
+South Africa,Rice,2023,398.1
+South Africa,Wheat,1991,224.9
+South Africa,Wheat,1992,250
+South Africa,Wheat,1993,230.4
+South Africa,Wheat,1994,212.6
+South Africa,Wheat,1995,218.6
+South Africa,Wheat,1996,210.5
+South Africa,Wheat,1997,177.5
+South Africa,Wheat,1998,146.2
+South Africa,Wheat,1999,157.3
+South Africa,Wheat,2000,167.9
+South Africa,Wheat,2001,165.2
+South Africa,Wheat,2002,149.1
+South Africa,Wheat,2003,188.8
+South Africa,Wheat,2004,168.9
+South Africa,Wheat,2005,162.6
+South Africa,Wheat,2006,225.1
+South Africa,Wheat,2007,355.7
+South Africa,Wheat,2008,279.3
+South Africa,Wheat,2009,189.8
+South Africa,Wheat,2010,316.1
+South Africa,Wheat,2011,326.4
+South Africa,Wheat,2012,354.9
+South Africa,Wheat,2013,298.3
+South Africa,Wheat,2014,281.3
+South Africa,Wheat,2015,295.6
+South Africa,Wheat,2016,251.9
+South Africa,Wheat,2017,276.7
+South Africa,Wheat,2018,283
+South Africa,Wheat,2019,282.8
+South Africa,Wheat,2020,295.5
+South Africa,Wheat,2021,351.4
+South Africa,Wheat,2022,387.7
+South Africa,Wheat,2023,331.9
+Spain,Rice,1991,407
+Spain,Rice,1992,429.4
+Spain,Rice,1993,419
+Spain,Rice,1994,446.9
+Spain,Rice,1995,479.3
+Spain,Rice,1996,440.9
+Spain,Rice,1997,356.5
+Spain,Rice,1998,323.1
+Spain,Rice,1999,295.1
+Spain,Rice,2000,252.8
+Spain,Rice,2001,249.7
+Spain,Rice,2002,258.8
+Spain,Rice,2003,310.4
+Spain,Rice,2004,258.3
+Spain,Rice,2005,237.5
+Spain,Rice,2006,273.7
+Spain,Rice,2007,371.5
+Spain,Rice,2008,542.3
+Spain,Rice,2009,418.6
+Spain,Rice,2010,340.8
+Spain,Rice,2011,383.8
+Spain,Rice,2012,355.4
+Spain,Rice,2013,365.3
+Spain,Rice,2014,375.9
+Spain,Rice,2015,307
+Spain,Rice,2016,332.7
+Spain,Rice,2017,327.7
+Spain,Rice,2018,344.7
+Spain,Rice,2019,341.6
+Spain,Rice,2020,362.1
+Spain,Rice,2021,448
+Spain,Rice,2022,497
+Spain,Rice,2023,563
+Spain,Wheat,1991,266.1
+Spain,Wheat,1992,261.3
+Spain,Wheat,1993,210.4
+Spain,Wheat,1994,200.3
+Spain,Wheat,1995,226.6
+Spain,Wheat,1996,203.7
+Spain,Wheat,1997,172.4
+Spain,Wheat,1998,157.3
+Spain,Wheat,1999,144.5
+Spain,Wheat,2000,119.7
+Spain,Wheat,2001,131.6
+Spain,Wheat,2002,126.1
+Spain,Wheat,2003,155.8
+Spain,Wheat,2004,176.3
+Spain,Wheat,2005,174.1
+Spain,Wheat,2006,174.7
+Spain,Wheat,2007,287.8
+Spain,Wheat,2008,320.7
+Spain,Wheat,2009,222.7
+Spain,Wheat,2010,231.1
+Spain,Wheat,2011,319.9
+Spain,Wheat,2012,318.5
+Spain,Wheat,2013,283.3
+Spain,Wheat,2014,278.2
+Spain,Wheat,2015,224.5
+Spain,Wheat,2016,187.8
+Spain,Wheat,2017,209.1
+Spain,Wheat,2018,217.4
+Spain,Wheat,2019,213.9
+Spain,Wheat,2020,221.5
+Spain,Wheat,2021,299.1
+Spain,Wheat,2022,381.4
+Spain,Wheat,2023,299
+Sri Lanka,Rice,1991,174.8
+Sri Lanka,Rice,1992,183.9
+Sri Lanka,Rice,1993,169.7
+Sri Lanka,Rice,1994,161.5
+Sri Lanka,Rice,1995,151.6
+Sri Lanka,Rice,1996,181.8
+Sri Lanka,Rice,1997,183.6
+Sri Lanka,Rice,1998,160.6
+Sri Lanka,Rice,1999,178.4
+Sri Lanka,Rice,2000,159.9
+Sri Lanka,Rice,2001,139.6
+Sri Lanka,Rice,2002,143.6
+Sri Lanka,Rice,2003,128.8
+Sri Lanka,Rice,2004,155.6
+Sri Lanka,Rice,2005,159.4
+Sri Lanka,Rice,2006,133.7
+Sri Lanka,Rice,2007,162.8
+Sri Lanka,Rice,2008,295.3
+Sri Lanka,Rice,2009,294.4
+Sri Lanka,Rice,2010,263.3
+Sri Lanka,Rice,2011,264.6
+Sri Lanka,Rice,2012,236
+Sri Lanka,Rice,2013,243.5
+Sri Lanka,Rice,2014,306.8
+Sri Lanka,Rice,2015,290.8
+Sri Lanka,Rice,2016,264.5
+Sri Lanka,Rice,2017,320.8
+Sri Lanka,Rice,2018,296.1
+Sri Lanka,Rice,2019,233.2
+Sri Lanka,Rice,2020,266.1
+Sri Lanka,Rice,2021,305.5
+Sri Lanka,Rice,2022,340.6
+Sri Lanka,Rice,2023,286.2
+Sudan,Wheat,2012,639.5
+Sudan,Wheat,2013,547.2
+Sudan (former),Rice,2000,388.9
+Sudan (former),Rice,2001,386.5
+Sudan (former),Rice,2002,379.8
+Sudan (former),Rice,2004,443
+Sudan (former),Rice,2005,504.2
+Sudan (former),Rice,2006,605.2
+Sudan (former),Rice,2007,694.4
+Sudan (former),Rice,2008,1162.6
+Sudan (former),Rice,2009,848.2
+Sudan (former),Rice,2010,914.2
+Sudan (former),Rice,2011,1062.5
+Sudan (former),Wheat,1991,201.6
+Sudan (former),Wheat,1992,141.1
+Sudan (former),Wheat,1993,83.7
+Sudan (former),Wheat,1994,230.2
+Sudan (former),Wheat,1995,143.4
+Sudan (former),Wheat,1996,200.2
+Sudan (former),Wheat,1997,211.5
+Sudan (former),Wheat,1998,274.5
+Sudan (former),Wheat,1999,252.9
+Sudan (former),Wheat,2000,271.9
+Sudan (former),Wheat,2001,247.6
+Sudan (former),Wheat,2002,186
+Sudan (former),Wheat,2003,250.5
+Sudan (former),Wheat,2004,307.1
+Sudan (former),Wheat,2005,359.7
+Sudan (former),Wheat,2006,261.3
+Sudan (former),Wheat,2007,341
+Sudan (former),Wheat,2008,569.9
+Sudan (former),Wheat,2009,506.6
+Sudan (former),Wheat,2010,539
+Sudan (former),Wheat,2011,650.9
+Suriname,Rice,1991,103.5
+Suriname,Rice,1992,154.7
+Suriname,Rice,1993,549
+Suriname,Rice,1994,286.3
+Suriname,Rice,1995,169.4
+Suriname,Rice,1996,179.5
+Suriname,Rice,1997,149.4
+Suriname,Rice,1998,149.4
+Suriname,Rice,1999,173.8
+Suriname,Rice,2000,211.7
+Suriname,Rice,2001,130.8
+Suriname,Rice,2002,121.4
+Suriname,Rice,2003,96.9
+Suriname,Rice,2004,102.4
+Suriname,Rice,2005,117.1
+Suriname,Rice,2006,123.9
+Suriname,Rice,2007,142.1
+Suriname,Rice,2008,335.2
+Suriname,Rice,2009,204
+Suriname,Rice,2010,233.1
+Suriname,Rice,2011,290.7
+Suriname,Rice,2012,260.6
+Suriname,Rice,2013,245.5
+Suriname,Rice,2014,215.2
+Suriname,Rice,2015,158
+Suriname,Rice,2016,131.7
+Suriname,Rice,2017,164.3
+Suriname,Rice,2018,151.4
+Suriname,Rice,2019,151.5
+Suriname,Rice,2020,220.2
+Suriname,Rice,2021,261
+Suriname,Rice,2022,345.9
+Suriname,Rice,2023,332
+Sweden,Wheat,1991,196.3
+Sweden,Wheat,1992,198.2
+Sweden,Wheat,1993,135.8
+Sweden,Wheat,1994,141.3
+Sweden,Wheat,1995,166
+Sweden,Wheat,1996,165.5
+Sweden,Wheat,1997,136.7
+Sweden,Wheat,1998,125.7
+Sweden,Wheat,1999,123.1
+Sweden,Wheat,2000,106.2
+Sweden,Wheat,2001,100.2
+Sweden,Wheat,2002,99.9
+Sweden,Wheat,2003,126
+Sweden,Wheat,2004,132.1
+Sweden,Wheat,2005,121.7
+Sweden,Wheat,2006,140.1
+Sweden,Wheat,2007,256.5
+Sweden,Wheat,2008,271.6
+Sweden,Wheat,2009,148.9
+Sweden,Wheat,2010,224.8
+Sweden,Wheat,2011,277.2
+Sweden,Wheat,2012,280.4
+Sweden,Wheat,2013,259.4
+Sweden,Wheat,2014,212.8
+Sweden,Wheat,2015,167.4
+Sweden,Wheat,2016,150.1
+Sweden,Wheat,2017,151.1
+Sweden,Wheat,2018,213.3
+Sweden,Wheat,2019,157.4
+Sweden,Wheat,2020,169.6
+Sweden,Wheat,2021,237.1
+Sweden,Wheat,2022,319
+Sweden,Wheat,2023,272.4
+Switzerland,Rice,2018,1022.6
+Switzerland,Rice,2019,1006.2
+Switzerland,Rice,2020,1065.1
+Switzerland,Rice,2021,1094.3
+Switzerland,Rice,2022,1047.3
+Switzerland,Rice,2023,1113
+Switzerland,Wheat,1991,670.2
+Switzerland,Wheat,1992,705.4
+Switzerland,Wheat,1993,642.9
+Switzerland,Wheat,1994,673.4
+Switzerland,Wheat,1995,718
+Switzerland,Wheat,1996,575.2
+Switzerland,Wheat,1997,529.2
+Switzerland,Wheat,1998,504.2
+Switzerland,Wheat,1999,486
+Switzerland,Wheat,2000,381.9
+Switzerland,Wheat,2001,320.6
+Switzerland,Wheat,2002,357.4
+Switzerland,Wheat,2003,400.3
+Switzerland,Wheat,2004,419
+Switzerland,Wheat,2005,391.9
+Switzerland,Wheat,2006,393.2
+Switzerland,Wheat,2007,444
+Switzerland,Wheat,2008,489.3
+Switzerland,Wheat,2009,403.4
+Switzerland,Wheat,2010,448.7
+Switzerland,Wheat,2011,520.2
+Switzerland,Wheat,2012,506.6
+Switzerland,Wheat,2013,514.6
+Switzerland,Wheat,2014,478.1
+Switzerland,Wheat,2015,482.1
+Switzerland,Wheat,2016,491.2
+Switzerland,Wheat,2017,463.1
+Switzerland,Wheat,2018,462.2
+Switzerland,Wheat,2019,464.9
+Switzerland,Wheat,2020,500.6
+Switzerland,Wheat,2021,555.9
+Switzerland,Wheat,2022,579.2
+Switzerland,Wheat,2023,608.8
+Tajikistan,Rice,2000,319.3
+Tajikistan,Rice,2001,387.8
+Tajikistan,Rice,2002,583.5
+Tajikistan,Rice,2003,544.5
+Tajikistan,Rice,2004,474
+Tajikistan,Rice,2005,647.5
+Tajikistan,Rice,2006,816.8
+Tajikistan,Rice,2007,269.5
+Tajikistan,Rice,2008,426.4
+Tajikistan,Rice,2009,410.4
+Tajikistan,Rice,2010,456.7
+Tajikistan,Rice,2011,650.7
+Tajikistan,Rice,2012,844.3
+Tajikistan,Rice,2013,718.4
+Tajikistan,Rice,2014,668.9
+Tajikistan,Rice,2015,448.3
+Tajikistan,Rice,2016,319.4
+Tajikistan,Rice,2017,558.8
+Tajikistan,Rice,2018,462.8
+Tajikistan,Rice,2019,438.7
+Tajikistan,Rice,2020,421.5
+Tajikistan,Rice,2021,405.1
+Tajikistan,Rice,2022,432.3
+Tajikistan,Rice,2023,449.4
+Tajikistan,Wheat,2000,179.7
+Tajikistan,Wheat,2001,213.3
+Tajikistan,Wheat,2002,143.3
+Tajikistan,Wheat,2003,136.9
+Tajikistan,Wheat,2004,190.9
+Tajikistan,Wheat,2005,196.5
+Tajikistan,Wheat,2006,193.7
+Tajikistan,Wheat,2007,133.7
+Tajikistan,Wheat,2008,320.6
+Tajikistan,Wheat,2009,241.4
+Tajikistan,Wheat,2010,456.7
+Tajikistan,Wheat,2011,520.6
+Tajikistan,Wheat,2012,295.5
+Tajikistan,Wheat,2013,303.7
+Tajikistan,Wheat,2014,304.1
+Tajikistan,Wheat,2015,246.9
+Tajikistan,Wheat,2016,176
+Tajikistan,Wheat,2017,199.3
+Tajikistan,Wheat,2018,181.3
+Tajikistan,Wheat,2019,197.7
+Tajikistan,Wheat,2020,181.6
+Tajikistan,Wheat,2021,154.4
+Tajikistan,Wheat,2022,149.8
+Tajikistan,Wheat,2023,153.8
+Thailand,Rice,1991,160.2
+Thailand,Rice,1992,150.5
+Thailand,Rice,1993,127
+Thailand,Rice,1994,153.2
+Thailand,Rice,1995,165.8
+Thailand,Rice,1996,204.8
+Thailand,Rice,1997,212.2
+Thailand,Rice,1998,139.2
+Thailand,Rice,1999,128.4
+Thailand,Rice,2000,108.5
+Thailand,Rice,2001,108.6
+Thailand,Rice,2002,117.6
+Thailand,Rice,2003,134.2
+Thailand,Rice,2004,165.4
+Thailand,Rice,2005,172.1
+Thailand,Rice,2006,180.3
+Thailand,Rice,2007,326.5
+Thailand,Rice,2008,290.8
+Thailand,Rice,2009,257.8
+Thailand,Rice,2010,270.1
+Thailand,Rice,2011,335.4
+Thailand,Rice,2012,318.1
+Thailand,Rice,2013,256.9
+Thailand,Rice,2014,240.6
+Thailand,Rice,2015,264.8
+Thailand,Rice,2016,228.7
+Thailand,Rice,2017,261.3
+Thailand,Rice,2018,306.3
+Thailand,Rice,2019,345.5
+Thailand,Rice,2020,294
+Thailand,Rice,2021,270.6
+Thailand,Rice,2022,308.5
+Thailand,Rice,2023,335.4
+Thailand,Wheat,2007,189.4
+Thailand,Wheat,2008,201.5
+Thailand,Wheat,2009,200.9
+Thailand,Wheat,2010,222.9
+Thailand,Wheat,2011,237.3
+Thailand,Wheat,2012,238.4
+Thailand,Wheat,2013,246.9
+Thailand,Wheat,2014,238.4
+Thailand,Wheat,2015,231.1
+Thailand,Wheat,2016,229.1
+Thailand,Wheat,2017,243.4
+Thailand,Wheat,2018,261
+Thailand,Wheat,2019,277.1
+Thailand,Wheat,2020,280.4
+Thailand,Wheat,2021,279.8
+Thailand,Wheat,2022,260.1
+Thailand,Wheat,2023,264.8
+Timor-Leste,Rice,2008,900
+Timor-Leste,Rice,2009,1000
+Timor-Leste,Rice,2010,1069.5
+Timor-Leste,Rice,2011,1138.1
+Timor-Leste,Rice,2012,1198.2
+Timor-Leste,Rice,2013,1249.9
+Timor-Leste,Rice,2014,1294.1
+Timor-Leste,Rice,2015,1331.7
+Timor-Leste,Rice,2016,1363.7
+Timor-Leste,Rice,2017,1391.3
+Timor-Leste,Rice,2018,1415.4
+Timor-Leste,Rice,2019,1415.1
+Timor-Leste,Rice,2020,1490
+Timor-Leste,Rice,2021,1457.4
+Timor-Leste,Rice,2022,1351.8
+Timor-Leste,Rice,2023,1260.2
+Togo,Rice,1991,283.6
+Togo,Rice,1992,351.4
+Togo,Rice,1993,233.1
+Togo,Rice,1994,178.3
+Togo,Rice,1995,232.4
+Togo,Rice,1996,287.4
+Togo,Rice,1997,239.9
+Togo,Rice,1998,254.3
+Togo,Rice,1999,220.9
+Togo,Rice,2000,165.7
+Togo,Rice,2001,182.8
+Togo,Rice,2002,188
+Togo,Rice,2003,191
+Togo,Rice,2004,215.8
+Togo,Rice,2005,257.8
+Togo,Rice,2006,250.5
+Togo,Rice,2007,252.5
+Togo,Rice,2008,375.2
+Togo,Rice,2009,341
+Togo,Rice,2010,286.7
+Togo,Rice,2011,368.7
+Togo,Rice,2012,356.5
+Togo,Rice,2013,398.8
+Togo,Rice,2014,420.7
+Togo,Rice,2015,371.8
+Togo,Rice,2016,388.1
+Togo,Rice,2017,301.4
+Togo,Rice,2018,361.9
+Togo,Rice,2019,300.4
+Togo,Rice,2020,298.8
+Togo,Rice,2021,360.7
+Togo,Rice,2022,362.3
+Togo,Rice,2023,363.7
+Trinidad and Tobago,Rice,1991,451.8
+Trinidad and Tobago,Rice,1992,461.2
+Trinidad and Tobago,Rice,1993,360.7
+Trinidad and Tobago,Rice,1994,295.4
+Trinidad and Tobago,Rice,1995,250.5
+Trinidad and Tobago,Rice,1996,274.8
+Trinidad and Tobago,Rice,1997,263.9
+Trinidad and Tobago,Rice,1998,293.7
+Trinidad and Tobago,Rice,1999,301.6
+Trinidad and Tobago,Rice,2000,265.1
+Trinidad and Tobago,Rice,2001,279.1
+Trinidad and Tobago,Rice,2002,257.7
+Trinidad and Tobago,Rice,2003,611.6
+Trinidad and Tobago,Rice,2004,904.5
+Trinidad and Tobago,Rice,2005,362.1
+Trinidad and Tobago,Rice,2006,302.3
+Trinidad and Tobago,Rice,2007,298.3
+Trinidad and Tobago,Rice,2008,318
+Trinidad and Tobago,Rice,2009,441.1
+Trinidad and Tobago,Rice,2010,437.6
+Trinidad and Tobago,Rice,2011,454
+Trinidad and Tobago,Rice,2012,452.6
+Trinidad and Tobago,Rice,2013,457.9
+Trinidad and Tobago,Rice,2014,466.5
+Trinidad and Tobago,Rice,2015,459.4
+Trinidad and Tobago,Rice,2016,431.9
+Trinidad and Tobago,Rice,2017,427.8
+Trinidad and Tobago,Rice,2018,406.2
+Trinidad and Tobago,Rice,2019,423.4
+Trinidad and Tobago,Rice,2020,438.5
+Trinidad and Tobago,Rice,2021,433.5
+Trinidad and Tobago,Rice,2022,429.4
+Trinidad and Tobago,Rice,2023,437
+Tunisia,Wheat,1991,265
+Tunisia,Wheat,1992,294
+Tunisia,Wheat,1993,259
+Tunisia,Wheat,1994,257
+Tunisia,Wheat,1995,290.8
+Tunisia,Wheat,1996,292.8
+Tunisia,Wheat,1997,257.7
+Tunisia,Wheat,1998,250.3
+Tunisia,Wheat,1999,240.3
+Tunisia,Wheat,2000,215.2
+Tunisia,Wheat,2001,205
+Tunisia,Wheat,2002,207.5
+Tunisia,Wheat,2003,229
+Tunisia,Wheat,2004,236.9
+Tunisia,Wheat,2005,235.1
+Tunisia,Wheat,2006,229.1
+Tunisia,Wheat,2007,245.8
+Tunisia,Wheat,2008,324.6
+Tunisia,Wheat,2009,318.5
+Tunisia,Wheat,2010,300.4
+Tunisia,Wheat,2011,305.4
+Tunisia,Wheat,2012,275.3
+Tunisia,Wheat,2013,264.7
+Tunisia,Wheat,2014,282.7
+Tunisia,Wheat,2015,348.5
+Tunisia,Wheat,2016,298.9
+Tunisia,Wheat,2017,275.7
+Tunisia,Wheat,2018,261.8
+Tunisia,Wheat,2019,258.3
+Tunisia,Wheat,2020,254.6
+Tunisia,Wheat,2021,287.7
+Tunisia,Wheat,2022,382.5
+Tunisia,Wheat,2023,388.1
+Türkiye,Rice,1991,658.7
+Türkiye,Rice,1992,772.4
+Türkiye,Rice,1993,659
+Türkiye,Rice,1994,435.4
+Türkiye,Rice,1995,444.6
+Türkiye,Rice,1996,485.4
+Türkiye,Rice,1997,423.2
+Türkiye,Rice,1998,444.7
+Türkiye,Rice,1999,407.9
+Türkiye,Rice,2000,398.7
+Türkiye,Rice,2001,305.5
+Türkiye,Rice,2002,372.7
+Türkiye,Rice,2003,446.4
+Türkiye,Rice,2004,512.9
+Türkiye,Rice,2005,543.3
+Türkiye,Rice,2006,518
+Türkiye,Rice,2007,575.6
+Türkiye,Rice,2008,865.8
+Türkiye,Rice,2009,807.1
+Türkiye,Rice,2010,775.9
+Türkiye,Rice,2011,577
+Türkiye,Rice,2012,536.4
+Türkiye,Rice,2013,566
+Türkiye,Rice,2014,825.3
+Türkiye,Rice,2015,627.5
+Türkiye,Rice,2016,505
+Türkiye,Rice,2017,526.5
+Türkiye,Rice,2018,493.1
+Türkiye,Rice,2019,541
+Türkiye,Rice,2020,550.6
+Türkiye,Rice,2021,486.6
+Türkiye,Rice,2022,632
+Türkiye,Rice,2023,751.3
+Türkiye,Wheat,1991,163.1
+Türkiye,Wheat,1992,167
+Türkiye,Wheat,1993,180.9
+Türkiye,Wheat,1994,133.3
+Türkiye,Wheat,1995,190.8
+Türkiye,Wheat,1996,225
+Türkiye,Wheat,1997,203
+Türkiye,Wheat,1998,194.4
+Türkiye,Wheat,1999,171.3
+Türkiye,Wheat,2000,159.5
+Türkiye,Wheat,2001,126.9
+Türkiye,Wheat,2002,164.3
+Türkiye,Wheat,2003,222.4
+Türkiye,Wheat,2004,254
+Türkiye,Wheat,2005,267.9
+Türkiye,Wheat,2006,248.5
+Türkiye,Wheat,2007,322.4
+Türkiye,Wheat,2008,438.7
+Türkiye,Wheat,2009,328.4
+Türkiye,Wheat,2010,351.4
+Türkiye,Wheat,2011,351.1
+Türkiye,Wheat,2012,336
+Türkiye,Wheat,2013,348.2
+Türkiye,Wheat,2014,337.7
+Türkiye,Wheat,2015,285.3
+Türkiye,Wheat,2016,265.8
+Türkiye,Wheat,2017,242.2
+Türkiye,Wheat,2018,199.6
+Türkiye,Wheat,2019,214.1
+Türkiye,Wheat,2020,214.3
+Türkiye,Wheat,2021,230.7
+Türkiye,Wheat,2022,326
+Türkiye,Wheat,2023,310.4
+Turkmenistan,Rice,1997,763.1
+Turkmenistan,Rice,1998,566.2
+Turkmenistan,Rice,1999,1087.7
+Turkmenistan,Rice,2000,1163.8
+Turkmenistan,Rice,2001,1618.7
+Turkmenistan,Rice,2002,1547.1
+Turkmenistan,Rice,2004,1659.9
+Turkmenistan,Rice,2005,1632
+Turkmenistan,Rice,2006,1593.8
+Turkmenistan,Rice,2007,1736
+Turkmenistan,Rice,2008,1198.2
+Turkmenistan,Rice,2009,847.1
+Turkmenistan,Rice,2010,866.7
+Turkmenistan,Rice,2011,978.1
+Turkmenistan,Rice,2012,1059
+Turkmenistan,Rice,2013,1071.2
+Turkmenistan,Rice,2014,1077.4
+Turkmenistan,Rice,2015,717.2
+Turkmenistan,Rice,2016,673
+Turkmenistan,Rice,2017,662.6
+Turkmenistan,Rice,2018,670.6
+Turkmenistan,Rice,2019,727.6
+Turkmenistan,Rice,2020,770.9
+Turkmenistan,Rice,2021,878
+Turkmenistan,Rice,2022,1120.3
+Turkmenistan,Rice,2023,1087.4
+Turkmenistan,Wheat,2004,686.5
+Turkmenistan,Wheat,2005,675
+Turkmenistan,Wheat,2006,659.2
+Turkmenistan,Wheat,2007,718
+Turkmenistan,Wheat,2008,495.6
+Turkmenistan,Wheat,2009,350.4
+Turkmenistan,Wheat,2010,358.4
+Turkmenistan,Wheat,2011,404.5
+Turkmenistan,Wheat,2012,438
+Turkmenistan,Wheat,2013,443
+Turkmenistan,Wheat,2014,445.6
+Turkmenistan,Wheat,2015,296.6
+Turkmenistan,Wheat,2016,278.3
+Turkmenistan,Wheat,2017,274.1
+Turkmenistan,Wheat,2018,277.3
+Turkmenistan,Wheat,2019,287.6
+Turkmenistan,Wheat,2020,295.2
+Turkmenistan,Wheat,2021,342.2
+Turkmenistan,Wheat,2022,470.6
+Turkmenistan,Wheat,2023,506.5
+Ukraine,Rice,1994,296.1
+Ukraine,Rice,1995,257.3
+Ukraine,Rice,1996,260.7
+Ukraine,Rice,1997,211.1
+Ukraine,Rice,1998,160.8
+Ukraine,Rice,1999,153.5
+Ukraine,Rice,2000,130.1
+Ukraine,Rice,2001,121.7
+Ukraine,Rice,2002,145.7
+Ukraine,Rice,2003,143.1
+Ukraine,Rice,2004,171.5
+Ukraine,Rice,2005,198.6
+Ukraine,Rice,2006,195
+Ukraine,Rice,2007,209.7
+Ukraine,Rice,2008,444.3
+Ukraine,Rice,2009,371.3
+Ukraine,Rice,2010,295.9
+Ukraine,Rice,2011,324.4
+Ukraine,Rice,2012,294.2
+Ukraine,Rice,2013,313.5
+Ukraine,Rice,2014,387.1
+Ukraine,Rice,2015,339.9
+Ukraine,Rice,2016,247.9
+Ukraine,Rice,2017,288.1
+Ukraine,Rice,2018,290.8
+Ukraine,Rice,2019,305.6
+Ukraine,Rice,2020,321.4
+Ukraine,Rice,2021,330.1
+Ukraine,Rice,2022,406.4
+Ukraine,Rice,2023,701.9
+Ukraine,Wheat,1994,119.4
+Ukraine,Wheat,1995,74.8
+Ukraine,Wheat,1996,92.4
+Ukraine,Wheat,1997,95.6
+Ukraine,Wheat,1998,64.5
+Ukraine,Wheat,1999,48.4
+Ukraine,Wheat,2000,89.5
+Ukraine,Wheat,2001,71.9
+Ukraine,Wheat,2002,58.2
+Ukraine,Wheat,2003,119.1
+Ukraine,Wheat,2004,92.7
+Ukraine,Wheat,2005,81
+Ukraine,Wheat,2006,104.4
+Ukraine,Wheat,2007,157.8
+Ukraine,Wheat,2008,143
+Ukraine,Wheat,2009,101.7
+Ukraine,Wheat,2010,136.9
+Ukraine,Wheat,2011,167.3
+Ukraine,Wheat,2012,194
+Ukraine,Wheat,2013,171.1
+Ukraine,Wheat,2014,157.4
+Ukraine,Wheat,2015,128
+Ukraine,Wheat,2016,128.7
+Ukraine,Wheat,2017,143.4
+Ukraine,Wheat,2018,168.6
+Ukraine,Wheat,2019,157.7
+Ukraine,Wheat,2020,186.1
+Ukraine,Wheat,2021,235.8
+Ukraine,Wheat,2022,188.5
+Ukraine,Wheat,2023,146.1
+United Kingdom of Great Britain and Northern Ireland,Wheat,1991,206.3
+United Kingdom of Great Britain and Northern Ireland,Wheat,1992,214.1
+United Kingdom of Great Britain and Northern Ireland,Wheat,1993,171
+United Kingdom of Great Britain and Northern Ireland,Wheat,1994,162.2
+United Kingdom of Great Britain and Northern Ireland,Wheat,1995,183.1
+United Kingdom of Great Britain and Northern Ireland,Wheat,1996,176.3
+United Kingdom of Great Britain and Northern Ireland,Wheat,1997,155.5
+United Kingdom of Great Britain and Northern Ireland,Wheat,1998,140.8
+United Kingdom of Great Britain and Northern Ireland,Wheat,1999,131.1
+United Kingdom of Great Britain and Northern Ireland,Wheat,2000,113.5
+United Kingdom of Great Britain and Northern Ireland,Wheat,2001,116.6
+United Kingdom of Great Britain and Northern Ireland,Wheat,2002,104.9
+United Kingdom of Great Britain and Northern Ireland,Wheat,2003,137.1
+United Kingdom of Great Britain and Northern Ireland,Wheat,2004,157.5
+United Kingdom of Great Britain and Northern Ireland,Wheat,2005,132.7
+United Kingdom of Great Britain and Northern Ireland,Wheat,2006,149
+United Kingdom of Great Britain and Northern Ireland,Wheat,2007,258.1
+United Kingdom of Great Britain and Northern Ireland,Wheat,2008,279.4
+United Kingdom of Great Britain and Northern Ireland,Wheat,2009,180.7
+United Kingdom of Great Britain and Northern Ireland,Wheat,2010,204
+United Kingdom of Great Britain and Northern Ireland,Wheat,2011,293.2
+United Kingdom of Great Britain and Northern Ireland,Wheat,2012,304.9
+United Kingdom of Great Britain and Northern Ireland,Wheat,2013,290.8
+United Kingdom of Great Britain and Northern Ireland,Wheat,2014,256.7
+United Kingdom of Great Britain and Northern Ireland,Wheat,2015,189.4
+United Kingdom of Great Britain and Northern Ireland,Wheat,2016,162
+United Kingdom of Great Britain and Northern Ireland,Wheat,2017,184.9
+United Kingdom of Great Britain and Northern Ireland,Wheat,2018,217
+United Kingdom of Great Britain and Northern Ireland,Wheat,2019,188.7
+United Kingdom of Great Britain and Northern Ireland,Wheat,2020,212.5
+United Kingdom of Great Britain and Northern Ireland,Wheat,2021,275.7
+United Kingdom of Great Britain and Northern Ireland,Wheat,2022,330.7
+United Kingdom of Great Britain and Northern Ireland,Wheat,2023,262.8
+United Republic of Tanzania,Rice,2012,404.1
+United Republic of Tanzania,Rice,2013,401.4
+United Republic of Tanzania,Rice,2014,397.4
+United Republic of Tanzania,Rice,2015,333.7
+United Republic of Tanzania,Rice,2016,311
+United Republic of Tanzania,Rice,2017,332.4
+United Republic of Tanzania,Rice,2018,335.1
+United Republic of Tanzania,Rice,2019,343.3
+United Republic of Tanzania,Rice,2020,368
+United Republic of Tanzania,Rice,2021,406.5
+United Republic of Tanzania,Rice,2022,349.4
+United Republic of Tanzania,Rice,2023,334.6
+United Republic of Tanzania,Wheat,2012,432.8
+United Republic of Tanzania,Wheat,2013,442.3
+United Republic of Tanzania,Wheat,2014,458.1
+United Republic of Tanzania,Wheat,2015,407.3
+United Republic of Tanzania,Wheat,2016,392.4
+United Republic of Tanzania,Wheat,2017,419.4
+United Republic of Tanzania,Wheat,2018,422.8
+United Republic of Tanzania,Wheat,2019,419.7
+United Republic of Tanzania,Wheat,2020,433.6
+United Republic of Tanzania,Wheat,2021,450.3
+United Republic of Tanzania,Wheat,2022,456.8
+United Republic of Tanzania,Wheat,2023,444.8
+United States of America,Rice,1991,167
+United States of America,Rice,1992,130
+United States of America,Rice,1993,176
+United States of America,Rice,1994,149
+United States of America,Rice,1995,202
+United States of America,Rice,1996,212
+United States of America,Rice,1997,221
+United States of America,Rice,1998,196
+United States of America,Rice,1999,131
+United States of America,Rice,2000,124
+United States of America,Rice,2001,94
+United States of America,Rice,2002,99
+United States of America,Rice,2003,178
+United States of America,Rice,2004,162
+United States of America,Rice,2005,169
+United States of America,Rice,2006,220
+United States of America,Rice,2007,282
+United States of America,Rice,2008,370
+United States of America,Rice,2009,317
+United States of America,Rice,2010,280
+United States of America,Rice,2011,320
+United States of America,Rice,2012,333
+United States of America,Rice,2013,359
+United States of America,Rice,2014,295
+United States of America,Rice,2015,269
+United States of America,Rice,2016,229
+United States of America,Rice,2017,284
+United States of America,Rice,2018,278
+United States of America,Rice,2019,287
+United States of America,Rice,2020,295
+United States of America,Rice,2021,346.1
+United States of America,Rice,2022,427.7
+United States of America,Rice,2023,405.7
+United States of America,Wheat,1991,107
+United States of America,Wheat,1992,119
+United States of America,Wheat,1993,120
+United States of America,Wheat,1994,127
+United States of America,Wheat,1995,167
+United States of America,Wheat,1996,175
+United States of America,Wheat,1997,124
+United States of America,Wheat,1998,97
+United States of America,Wheat,1999,91
+United States of America,Wheat,2000,96
+United States of America,Wheat,2001,102
+United States of America,Wheat,2002,131
+United States of America,Wheat,2003,125
+United States of America,Wheat,2004,125
+United States of America,Wheat,2005,126
+United States of America,Wheat,2006,157
+United States of America,Wheat,2007,238
+United States of America,Wheat,2008,249
+United States of America,Wheat,2009,179
+United States of America,Wheat,2010,209
+United States of America,Wheat,2011,266
+United States of America,Wheat,2012,286
+United States of America,Wheat,2013,252
+United States of America,Wheat,2014,220
+United States of America,Wheat,2015,180
+United States of America,Wheat,2016,143
+United States of America,Wheat,2017,173
+United States of America,Wheat,2018,189
+United States of America,Wheat,2019,167
+United States of America,Wheat,2020,184
+United States of America,Wheat,2021,268.2
+United States of America,Wheat,2022,330.7
+United States of America,Wheat,2023,264.6
+Uruguay,Rice,1991,160.1
+Uruguay,Rice,1992,158.5
+Uruguay,Rice,1993,160.6
+Uruguay,Rice,1994,197.9
+Uruguay,Rice,1995,182.1
+Uruguay,Rice,1996,207
+Uruguay,Rice,1997,206.1
+Uruguay,Rice,1998,245
+Uruguay,Rice,1999,188.8
+Uruguay,Rice,2000,106
+Uruguay,Rice,2001,106
+Uruguay,Rice,2002,116
+Uruguay,Rice,2003,184.2
+Uruguay,Rice,2004,160
+Uruguay,Rice,2005,141.2
+Uruguay,Rice,2006,155.2
+Uruguay,Rice,2007,180.4
+Uruguay,Rice,2008,328.2
+Uruguay,Rice,2009,240.8
+Uruguay,Rice,2010,246
+Uruguay,Rice,2011,243.9
+Uruguay,Rice,2012,258.9
+Uruguay,Rice,2013,264.6
+Uruguay,Rice,2014,265.1
+Uruguay,Rice,2015,217.4
+Uruguay,Rice,2016,204.7
+Uruguay,Rice,2017,192.9
+Uruguay,Rice,2018,159.1
+Uruguay,Rice,2019,188
+Uruguay,Rice,2020,214.7
+Uruguay,Rice,2021,238.4
+Uruguay,Rice,2022,235
+Uruguay,Rice,2023,238.5
+Uruguay,Wheat,1991,114.3
+Uruguay,Wheat,1992,124
+Uruguay,Wheat,1993,131.2
+Uruguay,Wheat,1994,131.8
+Uruguay,Wheat,1995,152.1
+Uruguay,Wheat,1996,205.3
+Uruguay,Wheat,1997,130.2
+Uruguay,Wheat,1998,119
+Uruguay,Wheat,1999,103.8
+Uruguay,Wheat,2000,113.2
+Uruguay,Wheat,2001,121.9
+Uruguay,Wheat,2002,73.6
+Uruguay,Wheat,2003,147.8
+Uruguay,Wheat,2004,146
+Uruguay,Wheat,2005,138
+Uruguay,Wheat,2006,160
+Uruguay,Wheat,2007,257.6
+Uruguay,Wheat,2008,324.5
+Uruguay,Wheat,2009,220.3
+Uruguay,Wheat,2010,217.5
+Uruguay,Wheat,2011,280.6
+Uruguay,Wheat,2012,262.5
+Uruguay,Wheat,2013,310.9
+Uruguay,Wheat,2014,248.7
+Uruguay,Wheat,2015,188.2
+Uruguay,Wheat,2016,153.5
+Uruguay,Wheat,2017,184
+Uruguay,Wheat,2018,182.5
+Uruguay,Wheat,2019,217.9
+Uruguay,Wheat,2020,208
+Uruguay,Wheat,2021,250.9
+Uruguay,Wheat,2022,313.4
+Uruguay,Wheat,2023,344.5
+Uzbekistan,Rice,2022,464
+Uzbekistan,Rice,2023,1107.8
+Uzbekistan,Wheat,2022,122.1
+Uzbekistan,Wheat,2023,288.2
+Venezuela (Bolivarian Republic of),Rice,1991,212.6
+Venezuela (Bolivarian Republic of),Rice,1992,177.7
+Venezuela (Bolivarian Republic of),Rice,1993,148.6
+Venezuela (Bolivarian Republic of),Rice,1994,191.3
+Venezuela (Bolivarian Republic of),Rice,1995,265.9
+Venezuela (Bolivarian Republic of),Rice,1996,280.7
+Venezuela (Bolivarian Republic of),Rice,1997,287.6
+Venezuela (Bolivarian Republic of),Rice,1998,278.7
+Venezuela (Bolivarian Republic of),Rice,1999,252.4
+Venezuela (Bolivarian Republic of),Rice,2000,210.6
+Venezuela (Bolivarian Republic of),Rice,2001,224
+Venezuela (Bolivarian Republic of),Rice,2002,170.7
+Venezuela (Bolivarian Republic of),Rice,2003,235
+Venezuela (Bolivarian Republic of),Rice,2004,240.1
+Venezuela (Bolivarian Republic of),Rice,2005,232.2
+Venezuela (Bolivarian Republic of),Rice,2006,232.3
+Venezuela (Bolivarian Republic of),Rice,2007,249.6
+Venezuela (Bolivarian Republic of),Rice,2008,365
+Venezuela (Bolivarian Republic of),Rice,2009,395.9
+Venezuela (Bolivarian Republic of),Rice,2010,472.5
+Venezuela (Bolivarian Republic of),Rice,2011,412.7
+Venezuela (Bolivarian Republic of),Rice,2012,526.9
+Venezuela (Bolivarian Republic of),Rice,2013,479.5
+Venezuela (Bolivarian Republic of),Rice,2014,795.6
+Venezuela (Bolivarian Republic of),Wheat,2004,185.5
+Venezuela (Bolivarian Republic of),Wheat,2005,230.4
+Venezuela (Bolivarian Republic of),Wheat,2006,244.8
+Venezuela (Bolivarian Republic of),Wheat,2007,279
+Venezuela (Bolivarian Republic of),Wheat,2008,444.8
+Venezuela (Bolivarian Republic of),Wheat,2009,507.9
+Venezuela (Bolivarian Republic of),Wheat,2010,549.6
+Venezuela (Bolivarian Republic of),Wheat,2011,415
+Venezuela (Bolivarian Republic of),Wheat,2012,390.7
+Venezuela (Bolivarian Republic of),Wheat,2013,471.3
+Venezuela (Bolivarian Republic of),Wheat,2014,805.4
+Viet Nam,Rice,1991,89.3
+Viet Nam,Rice,1992,86.8
+Viet Nam,Rice,1993,89.2
+Viet Nam,Rice,1994,98.8
+Viet Nam,Rice,1995,134
+Viet Nam,Rice,1996,137.1
+Viet Nam,Rice,1997,127.6
+Viet Nam,Rice,1998,127.5
+Viet Nam,Rice,1999,123.3
+Viet Nam,Rice,2000,123.3
+Viet Nam,Rice,2001,111.3
+Viet Nam,Rice,2002,116.5
+Viet Nam,Rice,2003,125.2
+Viet Nam,Rice,2004,144.4
+Viet Nam,Rice,2005,166.7
+Viet Nam,Rice,2006,155.3
+Viet Nam,Rice,2007,198.2
+Viet Nam,Rice,2008,286.5
+Viet Nam,Rice,2009,295.6
+Viet Nam,Rice,2010,289.5
+Viet Nam,Rice,2011,315.8
+Viet Nam,Rice,2012,299.3
+Viet Nam,Rice,2013,294.1
+Viet Nam,Rice,2014,304.8
+Viet Nam,Rice,2015,287.1
+Viet Nam,Rice,2016,289.1
+Viet Nam,Rice,2017,284.6
+Viet Nam,Rice,2018,287.8
+Viet Nam,Rice,2019,281
+Viet Nam,Rice,2020,292.2
+Viet Nam,Rice,2021,329.6
+Viet Nam,Rice,2022,311.4
+Viet Nam,Rice,2023,326.7
+Yemen,Wheat,1991,198.7
+Yemen,Wheat,1992,182.3
+Yemen,Wheat,1993,158
+Yemen,Wheat,1994,171.2
+Yemen,Wheat,1995,151.4
+Yemen,Wheat,1996,150.8
+Yemen,Wheat,1997,162.4
+Yemen,Wheat,1998,169.3
+Yemen,Wheat,1999,192.7
+Yemen,Wheat,2000,216.4
+Yemen,Wheat,2001,237.2
+Yemen,Wheat,2002,236.9
+Yemen,Wheat,2003,284.5
+Yemen,Wheat,2004,308.5
+Yemen,Wheat,2005,411.2
+Yemen,Wheat,2006,411
+Yemen,Wheat,2007,470.4
+Yemen,Wheat,2008,663.4
+Yemen,Wheat,2009,746
+Yemen,Wheat,2010,578.4
+Yemen,Wheat,2011,652.6
+Yemen,Wheat,2012,690
+Yemen,Wheat,2013,752.8
+Yemen,Wheat,2014,827.8
+Yemen,Wheat,2015,840.4
+Yemen,Wheat,2016,697.4
+Yemen,Wheat,2017,736.7
+Yemen,Wheat,2018,1015.8
+Yemen,Wheat,2019,739.6
+Yemen,Wheat,2020,531
+Yemen,Wheat,2021,714.7
+Yemen,Wheat,2022,848.9
+Yemen,Wheat,2023,1073.8
+Zambia,Rice,2010,1589.8
+Zambia,Rice,2011,1593.1
+Zambia,Rice,2012,1636.3
+Zambia,Rice,2013,1669.7
+Zambia,Rice,2014,1511.8
+Zambia,Rice,2015,1164.1
+Zambia,Rice,2016,1163.7
+Zambia,Rice,2017,915.9
+Zambia,Rice,2018,1352.5
+Zambia,Rice,2019,1180.4
+Zambia,Rice,2020,1031.9
+Zambia,Rice,2021,1216.9
+Zambia,Rice,2022,1446.9
+Zambia,Rice,2023,1312
+Zimbabwe,Rice,2021,841.3
+Zimbabwe,Rice,2022,358
+Zimbabwe,Rice,2023,876.9
+Zimbabwe,Wheat,2010,466
+Zimbabwe,Wheat,2011,466
+Zimbabwe,Wheat,2012,446
+Zimbabwe,Wheat,2013,466
+Zimbabwe,Wheat,2014,466
+Zimbabwe,Wheat,2015,500
+Zimbabwe,Wheat,2016,500
+Zimbabwe,Wheat,2017,500
+Zimbabwe,Wheat,2018,621.5
+Zimbabwe,Wheat,2021,421
+Zimbabwe,Wheat,2022,179.1
